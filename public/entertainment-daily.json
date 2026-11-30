@@ -2867,15 +2867,15 @@
   "weeklyHot": {
     "weekStart": "2026-11-30",
     "weekEnd": "2026-12-06",
-    "checkedAt": "2026-11-30T16:13:24+08:00",
-    "updatedAt": "2026-11-30T16:13:24+08:00",
-    "lastSuccessfulAt": "2026-11-30T16:13:24+08:00",
+    "checkedAt": "2026-12-01T07:23:44+08:00",
+    "updatedAt": "2026-12-01T07:23:44+08:00",
+    "lastSuccessfulAt": "2026-12-01T07:23:44+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-11-30T16:13:24+08:00",
+        "checkedAt": "2026-12-01T07:23:44+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -2889,7 +2889,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-11-30T16:13:24+08:00",
+        "checkedAt": "2026-12-01T07:23:44+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -2903,8 +2903,8 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-11-30T16:13:24+08:00",
-        "itemCount": 1,
+        "checkedAt": "2026-12-01T07:23:44+08:00",
+        "itemCount": 2,
         "provider": "Google News",
         "attempts": [
           {
@@ -2918,6 +2918,17 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
+      {
+        "id": "weekly-b96ec3810f2e445d",
+        "title": "綜藝天王罹患大腸癌！抗病半年終回歸 宣布12月5日直播重返螢光幕 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMingNBVV95cUxQQmpaeDg1UFZRVDh5V3FCVEJyakkzSGdUWGNsbzh6ZFlqZUVVakM4QUt5M0h4Rzh3QmF5UmtVUkpFSGwwR001ZEJQWURvQnh2NFZHWGM5OHdTUk5QMmlIa2g0YXQ1ZW51WUxad0hJOTRJUW5TamZmUzN5ejJuNmNFbC1mdjBtM18yQ25VcUZsLTFfaFI2cUtuNlF3TTM3VTVMLURlNnhEZ2U5ek5LWkhWLXhwZDl0RVN4MzlQMjJ6dmhycDc3aEFRaEJsXzhweFhaMU9IRVB3dHkydVNDNl95emVOZUdFWVAtRDJQXzZaa1VIYm56WmtLRnBGMTdHa2JPcUdZSXRPRURNOHoxLUEzS3phMWFhNzA1SkdwWjZvTm53amhabDFDS1lkVGw4X3VCOUNFYzdhWHdVeXd4anFuOFNRSm92RFBfYmxLbUNwSDNZdjU2ZnEyTzY3V3N6ZnlJU0N5M1hNV1lLS3hzNUt4NU1FaHQ3UzVvQTZvNDVBT052cnpXNVpCVWVqZEtUZUYzaF8zNG05dERGZktLdVE?oc=5",
+        "observedAt": "2026-12-01T00:36:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
       {
         "id": "weekly-fc675bfac5ebf90b",
         "title": "李敬揆、金容萬睽違18年再同台 新綜藝《어른왕자》今晚10點首播 - www.diarypoint.com",
