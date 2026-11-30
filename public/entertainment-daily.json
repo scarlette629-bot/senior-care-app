@@ -2867,15 +2867,15 @@
   "weeklyHot": {
     "weekStart": "2026-11-30",
     "weekEnd": "2026-12-06",
-    "checkedAt": "2026-11-30T10:59:56+08:00",
-    "updatedAt": "2026-11-30T10:59:56+08:00",
-    "lastSuccessfulAt": "2026-11-30T10:59:56+08:00",
+    "checkedAt": "2026-11-30T16:13:24+08:00",
+    "updatedAt": "2026-11-30T16:13:24+08:00",
+    "lastSuccessfulAt": "2026-11-30T16:13:24+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-11-30T10:59:56+08:00",
+        "checkedAt": "2026-11-30T16:13:24+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -2889,7 +2889,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-11-30T10:59:56+08:00",
+        "checkedAt": "2026-11-30T16:13:24+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -2903,8 +2903,8 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-11-30T10:59:56+08:00",
-        "itemCount": 0,
+        "checkedAt": "2026-11-30T16:13:24+08:00",
+        "itemCount": 1,
         "provider": "Google News",
         "attempts": [
           {
@@ -2917,7 +2917,19 @@
     ],
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
-    "items": []
+    "items": [
+      {
+        "id": "weekly-fc675bfac5ebf90b",
+        "title": "李敬揆、金容萬睽違18年再同台 新綜藝《어른왕자》今晚10點首播 - www.diarypoint.com",
+        "type": "綜藝",
+        "source": "www.diarypoint.com",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQTVoMENhbkRCbXpRb3BJTEMyc1NBMjJDdFF0MGFqWG84UlJ5Tk9ERURLaWdCVU1wSXFVSld4eHhpZGJRQkFQaXAzM0JXbkhMU0JLVDRwaVFGRGpqVFh1UFlRQWMxNy14REl6OUxMWEtkN1dtSzRKY0V2d3J0V1k5N1lxOFhLN24tQzkyZi1IUGdQek1ITDc3YklkQjNsaEVfMXNmSmtjUzNDUXRhQTZlWUpiUDBkRDY4bnBNWk94cEREQQ?oc=5",
+        "observedAt": "2026-11-30T05:31:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      }
+    ]
   },
   "weeklyStreaming": {
     "weekStart": "2026-11-30",
