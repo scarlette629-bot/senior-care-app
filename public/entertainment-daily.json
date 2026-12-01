@@ -2860,15 +2860,15 @@
   "weeklyHot": {
     "weekStart": "2026-11-30",
     "weekEnd": "2026-12-06",
-    "checkedAt": "2026-12-01T18:16:06+08:00",
-    "updatedAt": "2026-12-01T18:16:06+08:00",
-    "lastSuccessfulAt": "2026-12-01T18:16:06+08:00",
+    "checkedAt": "2026-12-02T00:00:14+08:00",
+    "updatedAt": "2026-12-02T00:00:14+08:00",
+    "lastSuccessfulAt": "2026-12-02T00:00:14+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-01T18:16:06+08:00",
+        "checkedAt": "2026-12-02T00:00:14+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -2882,7 +2882,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-01T18:16:06+08:00",
+        "checkedAt": "2026-12-02T00:00:14+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -2896,8 +2896,8 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-01T18:16:06+08:00",
-        "itemCount": 4,
+        "checkedAt": "2026-12-02T00:00:14+08:00",
+        "itemCount": 8,
         "provider": "Google News",
         "attempts": [
           {
@@ -2912,12 +2912,45 @@
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
       {
+        "id": "weekly-be5d8c4bc871e8d2",
+        "title": "憲哥喊捐2千萬拱參選 沈玉琳稱綜藝人生較快活「兩千萬我也有啦 」 - 噓！星聞",
+        "type": "綜藝",
+        "source": "噓！星聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CdlRxajVKejNhU0xLS1dwNkJUdlllSnBXZnR6QzNxYktHRmRSX0ZYSDM3MVJUcEs1cmM0QjJiTkhhdTRSZEtkeGF6TmFaR0dqaXh5dFJxa1Z0aW5TR05V0gFfQVVfeXFMTkJ2VHFqNUp6M2FTTEtLV3A2QlR2WWVKcFdmdHpDM3FiS0dGZFJfRlhIMzcxUlRwSzVyYzRCMmJOSGF1NFJkS2R4YXpOYVpHR2ppeHl0UnFrVnRpblNHTlU?oc=5",
+        "observedAt": "2026-12-01T19:36:43+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-8c8ab846c16ae95e",
+        "title": "真要從政？沈玉琳反拱「羅署長」參選 喊綜藝人生較快活 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPdlNGc3B3T1VLd2U5TDZRZzg0NnpRVW9fZWhKZzRxVEQzVDRUX2dVemdtSzBPYVhFVVQ3dmNBcUoxdzNyRmpHRVhuY0J1SGRfN2hXbDdTVXpqQW9JMGNabG9Nc2h2Z080akhoa2Y3TS1NT0J1S3hsYmNZRmVCdHVZS3N0dTFYOGdZaFlCWGhmNWhDUzlldnlyUlA3SmpsNU1HOVZPaHkybzBvTmJJTHpFR0VGbzZGNzVTeW5Vdk42THRwQ2p4UlBkQmM0YktkQ25YTVUzOTFPanpLd2tadVhleDVPd1A1TEg2a0lmN01yY3FhNmFfNHM5WlU3anc2cUhWbTdVSk53b211eUNva28tVms4LW55MEUzRXB0dWo0TF9kMUJVX3djSVVESHdRaDVweHVRWG5UNlZGWURPSGxVa0VpaC1XZ3ZncDRjRFB3QW0wN2x3cVUtNkRsSGFXeUNl?oc=5",
+        "observedAt": "2026-12-01T18:25:12+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-2120c44e83eb9fd7",
         "title": "綜藝天王2度開刀宣布復出！回歸日期曝光 粉絲激動喊：終於等到了 - Yahoo新聞",
         "type": "綜藝",
         "source": "Yahoo新聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMinANBVV95cUxQcmZYakZyMTdzd3haSTRJUXBfNWlBdVhEekxxNVZuYVVhRnR0U214bnpUenhVaTJqdHBfbjB3T2VyOUxBbHRQMWp5ajdSeV92d2FNMnNzMlV3cGswS3JzU3VnT0FUd2p5MW1nelk2eE9ud1hlUlFGUE5RRXNPek93TTMwSzBGR1FST2ZQcFBlWWdWTTJ2Zjk1T1o5Tjl1NzBGNWw1bmlmd0ZXUUZ1d1BYdG5aMWxycHl4RXdnYXZjcnh0eGdZT0ZZMGxWUzRWbEM1Q0JhWk5IcDhnUXVsRGMzN0t5d0tkX1hYTmRacE5EUGY2RWtlOGxobXljNDBVYXgwUFRjaGkxZE1HLTlzOGxXb3VqaURTendOVEdhNElwNkpTZ19pWjRnRmcxN3RmXzhXTTdWSnRScFF0cl9rbEhqTi1sc1RISkdIM0dVUWZpU0JhUXp6NHp0a0dFQ1F2cUViMUJlcG1URG15RWhndHkxa3A5amNQR1B0aVY5eE8xanFGZ2hacTNLZmRxUWhoNlE5TTNLTTZ6QnU0azY0?oc=5",
         "observedAt": "2026-12-01T15:10:57+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-a1f5adaabaa7ac7a",
+        "title": "金宇彬新劇《天賦》12/5 開播！申敏兒爆他在家喊「娜菲爾」，上綜藝玩遊戲慌到求饒 - JUKSY 街星",
+        "type": "綜藝",
+        "source": "JUKSY 街星",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZTEk0b0xQcUNvVWRZWE5WZXNuVWQxWGJvRHEtVktySkRUNjcwUEllbVJhaDZHZ3Bvbl9tQ1pWSVhMWjRRem5fZWFaOTU?oc=5",
+        "observedAt": "2026-12-01T08:41:38+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -2934,12 +2967,23 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-20cf544f05908a41",
-        "title": "談沈伯洋性向遭炎上！蘿莉塔失言牽連《百變智多星》 節目急切割 | 綜藝 | 娛樂 - NOWnews今日新聞",
+        "id": "weekly-ff19a0595ac2b87f",
+        "title": "不只議論沈伯洋性向！蘿莉塔點名綜藝節目 主持人不忍發聲 - 娛樂星聞",
         "type": "綜藝",
-        "source": "NOWnews今日新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kSGt2eHNURUowU0JsQU84b2NNY2ZxaXBtUTNVSnhGaGRzRGZyTHJLVUIyaGhkNU1jb2dYbmRfVEw0VG1sSmUybVk4MjZVblZVSHc?oc=5",
-        "observedAt": "2026-11-30T07:17:47+08:00",
+        "source": "娛樂星聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sbmZUZkZVSVQ1YWtfa3h1RnU3LVBaek5XSlUyTzVlekxaLU1DSzdac1htY3JKRmtmXy1UNFZKU1A4UXRiYmIwNC1YRjRESXNxY0FmTHVNbkprTnlxQ3NtX3IwUUZUSWxyUXhB?oc=5",
+        "observedAt": "2026-11-30T14:22:15+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-0047e046dc79f9de",
+        "title": "【動畫說時事】蘿莉塔談沈伯洋性向失言延燒 綜藝節目合作喊卡 代言品牌相繼切割 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQTEZ6RVRhbnV0cHBHUWRGbGowMkpGY3NjNEwtVmlvdzZiYjFSVGJ2bWpTeXdaRW9XNFFqNW0wVVg4RWhiMlJ1UW1IS3VWZ3pmRXNRSjktZ2pyX0FkNlExOXhKb3BLREl6c29Kd2xvR0pOSnVSc0NxVGp4ZWpDcTdiNzhOaV8wYXcwRnlCYXFjUF9wS1JNLTR2MmpMYzFhVXV0cW1hMkpYU2dTSDI4OGFvcV9FQUJxcEVmbmF0ZWFNX2lody1PYUw5LVFncVdQYktXaWEtZFg4MjdsNjlwRm9jbmtqU3VLQ0JFcUhsTnhyclN3RTc5R1d5b1g4TTV4NXJnYXR5bkVsX21LMWk0UUIxNVRCZkpjUDBoQjdyaXlYVVJhWFNKSTZtRXdkVlRxRnpjMlUwejM2WE1ZVy10ZTFVczNDanV1ek1oMmFvQ2E3WUVrNDhDX0xPQ3VrZmU5ZE93VmRlMXpGYmVEd2FTcEVuS01TQ2pQOHdmMUNtY0tRRzRLSldOdm1EcXBOT2xzS1B0cWNRc2EyZzR3NlJQUEx5a1BmOElUTmM0bFdkQk91ZEl3bzFuN1RGLTNOTTcwUkwzYTZPa1ZlSFVqRFFGTHRRQ2lVYUQ5Mmdmb0ZxQkdzLUtxenc4Ny1pUGV6bEhFTzA?oc=5",
+        "observedAt": "2026-11-30T11:19:31+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
