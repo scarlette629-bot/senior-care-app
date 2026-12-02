@@ -89,5 +89,37 @@
     "releaseSourceUrl": "https://news.tvbs.com.tw/entertainment/drama/4039672",
     "releaseStatus": "released",
     "availabilityNote": "首播及上架日依播出報導；實際播放狀態請開啟平台確認。"
+  },
+  {
+    "id": "recent-cn-melody-mango",
+    "title": "古樂風華錄",
+    "type": "陸劇",
+    "platform": "芒果TV",
+    "cast": "李一桐、陳鑫海",
+    "description": "樂師越央央與樂靈少熠從敵對走向合作，尋找神秘樂譜並化解兩族危機。",
+    "url": "https://w.mgtv.com/b/906941/24819044.html?lang=zh-tc",
+    "source": "芒果TV官方定檔及LINE TV官方作品頁",
+    "verified": true,
+    "releasePrecision": "day",
+    "releaseDate": "2026-11-29",
+    "releaseSourceUrl": "https://w.mgtv.com/b/906941/24819044.html?lang=zh-tc",
+    "releaseStatus": "released",
+    "availabilityNote": "日期為中國大陸首播；台灣上架日期依平台為準。"
+  },
+  {
+    "id": "recent-cn-melody-line",
+    "title": "古樂風華錄",
+    "type": "陸劇",
+    "platform": "LINE TV",
+    "cast": "李一桐、陳鑫海",
+    "description": "樂師越央央與樂靈少熠從敵對走向合作，尋找神秘樂譜並化解兩族危機。",
+    "url": "https://www.linetv.tw/drama/23834/eps/1",
+    "source": "芒果TV官方定檔及LINE TV官方作品頁",
+    "verified": true,
+    "releasePrecision": "day",
+    "releaseDate": "2026-11-29",
+    "releaseSourceUrl": "https://w.mgtv.com/b/906941/24819044.html?lang=zh-tc",
+    "releaseStatus": "released",
+    "availabilityNote": "日期為中國大陸首播；台灣上架日期依平台為準。"
   }
 ]
