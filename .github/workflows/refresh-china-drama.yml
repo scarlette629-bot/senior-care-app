@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - .github/workflows/refresh-china-drama.yml
+      - scripts/update_entertainment.py
   schedule:
     - cron: '20 0,2,4 * * *' # 08:20, 10:20, 12:20 Asia/Taipei
   workflow_dispatch:
@@ -17,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Check Python syntax
+        run: python3 -m py_compile scripts/update_entertainment.py
       - name: Update entertainment and new China drama titles
         run: python3 scripts/update_entertainment.py
       - name: Validate daily China drama feed
@@ -37,7 +40,11 @@ jobs:
           titles={x["title"] for x in feed["items"]}
           assert len(titles)==len(feed["items"]), "Duplicate mainland drama names"
           print("Known-title classification tests passed")
+          assert feed.get("status") in ("success","partial","failed"), "Missing source health"
+          assert feed.get("sources"), "Missing source checks"
+          assert all(x.get("headline") for x in feed["items"]), "Missing origin evidence"
           print("China drama feed generated; titles:",len(feed["items"]))
+          if feed["status"] != "success": print("::warning::China drama source health: "+feed["status"])
           PY
       - name: Publish updated drama feed with concurrent-write retries
         run: |
@@ -62,9 +69,16 @@ jobs:
           current.write_text(json.dumps(latest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
           PY
             git add public/entertainment-daily.json
-            if git diff --cached --quiet; then exit 0; fi
+            if git diff --cached --quiet; then break; fi
             git commit -m "data: refresh China drama titles safely"
-            if git push origin HEAD:main; then exit 0; fi
+            if git push origin HEAD:main; then break; fi
+            if [ "$attempt" = 5 ]; then exit 1; fi
           done
-          echo "::error::Unable to publish drama updates after five attempts"
-          exit 1
+      - name: Check source health after publishing fallback
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          feed=json.loads(Path("public/entertainment-daily.json").read_text())["chinaDramaNewTitles"]
+          assert feed["status"] == "success", "One or more drama news sources failed; fallback published"
+          PY
