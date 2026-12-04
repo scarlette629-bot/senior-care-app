@@ -29,7 +29,7 @@ export function selectPlatformReleaseLeads(feed,interests=[],now=Date.now()) {
   for(const item of feed?.recommendations||[]) if(item?.verified===true&&item.type) {
     for(const title of [item.title,...(item.aliases||[])]) if(title) {known.set(title,item.type);knownTitles.add(title.normalize('NFKC').replace(/\s/g,'').toLowerCase());}
   }
-  known.set('我們的藍調時光','韓劇');known.set('信號','韓劇');known.set('艾蜜莉在巴黎','歐美劇');known.set('哈利波特','歐美劇');known.set('哈利波特－神秘的魔法石','歐美劇');
+  known.set('信號','韓劇');known.set('艾蜜莉在巴黎','歐美劇');known.set('哈利波特','歐美劇');known.set('哈利波特－神秘的魔法石','歐美劇');
   const movieTitles=new Set(['一一','後來，有個克里夫','沙丘','國寶']);
   const rows=feed?.seriesDiscovery?.releaseCandidates?.length
     ? feed.seriesDiscovery.releaseCandidates
