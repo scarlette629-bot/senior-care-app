@@ -34,8 +34,14 @@ export function selectPlatformReleaseLeads(feed,interests=[],now=Date.now()) {
   const rows=feed?.seriesDiscovery?.releaseCandidates?.length
     ? feed.seriesDiscovery.releaseCandidates
     : (feed?.seriesDiscovery?.releaseNews||[]).flatMap(row=>{
-        const matches=[...String(row.headline||'').matchAll(/《([^》]{2,40})》/g)];
-        return (matches.length?matches:[null]).map(match=>({...row,title:match?match[1]:null,type:'待分類'}));
+        const headline=String(row.headline||'');
+        const matches=[...headline.matchAll(/《([^》]{2,40})》/g)];
+        if(matches.length)return matches.map(match=>({...row,title:match[1],type:'待分類'}));
+        if(row.platform==='芒果TV') {
+          const list=headline.match(/(?:必睇|推薦|片單)[:：]\s*(.+?)(?:\s+-\s+|$)/);
+          if(list)return list[1].split(/[/／、]/).map(title=>title.trim()).filter(title=>title.length>=2&&title.length<=40).map(title=>({...row,title,type:/劇集片單|陸劇|國產劇|中國劇/.test(headline)?'陸劇':'待分類'}));
+        }
+        return [{...row,title:null,type:'待分類'}];
       });
   const categoryPatterns=[['陸劇',/陸劇|中國大陸|中國劇|國產劇|国产剧/],['韓劇',/韓劇|韓國劇/],['台劇',/台劇|臺劇|台灣影集|臺灣影集/],['日劇',/日劇|日本影集/],['歐美劇',/歐美劇|美劇|英劇|歐美影集/],['綜藝',/綜藝|真人秀|實境節目/]];
   const seriesCue=/第[一二三四五六七八九十0-9]+季|季回歸|最終季|影集|劇集|電視劇|新劇|韓劇|陸劇|台劇|臺劇|日劇|歐美劇|美劇|英劇/;
