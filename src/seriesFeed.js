@@ -24,6 +24,31 @@ export function selectUpcomingSeries(feed,filter='mine',interests=[],now=Date.no
   const seen=new Set();
   return (feed?.recommendations||[]).filter(x=>x?.verified===true&&x.title&&x.platform&&x.description&&interests.includes(x.type)&&(!interests.includes(filter)||x.type===filter)&&!isDubbedEdition(x)&&freshSeries(x,now)&&/^https:\/\//.test(x.releaseSourceUrl||x.url||'')&&(x.releaseStatus==='upcoming'||(x.releasePrecision==='day'&&x.releaseDate>today))).sort((a,b)=>String(a.releaseDate||'9999').localeCompare(String(b.releaseDate||'9999'))).filter(x=>{const key=x.title.normalize('NFKC').replace(/\s/g,'')+'|'+x.platform;if(seen.has(key))return false;seen.add(key);return true;});
 }
+export function selectPlatformReleaseLeads(feed,interests=[],now=Date.now()) {
+  const known=new Map();
+  for(const item of feed?.recommendations||[]) if(item?.verified===true&&item.type) {
+    for(const title of [item.title,...(item.aliases||[])]) if(title) known.set(title,item.type);
+  }
+  const rows=feed?.seriesDiscovery?.releaseCandidates?.length
+    ? feed.seriesDiscovery.releaseCandidates
+    : (feed?.seriesDiscovery?.releaseNews||[]).flatMap(row=>{
+        const titles=[...String(row.headline||'').matchAll(/《([^》]{2,40})》/g)].map(x=>x[1]);
+        return (titles.length?titles:[null]).map(title=>({...row,title,type:'待分類'}));
+      });
+  const seen=new Set(),out=[];
+  for(const row of rows) {
+    const published=Date.parse(row.publishedAt||'');
+    const age=now-published;
+    if(!Number.isFinite(published)||age<0||age>30*86400000)continue;
+    const type=known.get(row.title)||row.type||'待分類';
+    if(type!=='待分類'&&!interests.includes(type))continue;
+    const key=String(row.title||row.headline||'').normalize('NFKC').replace(/\\s/g,'')+'|'+String(row.platform||'');
+    if(seen.has(key))continue;
+    seen.add(key);
+    out.push({...row,type,verified:false});
+  }
+  return out.sort((a,b)=>String(b.publishedAt||'').localeCompare(String(a.publishedAt||'')));
+}
 export function selectDailySeries(feed, filter='mine', interests=[], now=Date.now()) {
   const eligible=(feed?.recommendations||[]).filter(x=>interests.includes(x?.type)&&x?.verified===true&&x.title&&!isDubbedEdition(x)&&x.platform&&x.description&&freshSeries(x,now)&&dailySeriesEligible(x,now));
   const unique=new Map();
