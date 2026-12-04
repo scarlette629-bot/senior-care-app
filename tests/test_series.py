@@ -102,6 +102,7 @@ class PlatformReleaseLeadTests(unittest.TestCase):
         leads=s.build_release_candidates(rows,[])
         self.assertEqual([x['title'] for x in leads],['夢響年代','信號',None])
         self.assertEqual(leads[0]['type'],'韓劇')
+        self.assertNotIn('沙丘',[x['title'] for x in leads])
         self.assertFalse(leads[0]['verified'])
         self.assertEqual(leads[-1]['platform'],'WeTV')
         self.assertIsNone(leads[-1]['title'])
