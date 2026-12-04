@@ -4405,15 +4405,15 @@
   "weeklyHot": {
     "weekStart": "2026-11-30",
     "weekEnd": "2026-12-06",
-    "checkedAt": "2026-12-04T18:51:00+08:00",
-    "updatedAt": "2026-12-04T18:51:00+08:00",
-    "lastSuccessfulAt": "2026-12-04T18:51:00+08:00",
+    "checkedAt": "2026-12-05T03:02:05+08:00",
+    "updatedAt": "2026-12-05T03:02:05+08:00",
+    "lastSuccessfulAt": "2026-12-05T03:02:05+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-04T18:51:00+08:00",
+        "checkedAt": "2026-12-05T03:02:05+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -4427,7 +4427,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-04T18:51:00+08:00",
+        "checkedAt": "2026-12-05T03:02:05+08:00",
         "itemCount": 5,
         "provider": "Google News",
         "attempts": [
@@ -4441,7 +4441,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-04T18:51:00+08:00",
+        "checkedAt": "2026-12-05T03:02:05+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -4456,17 +4456,6 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
-      {
-        "id": "weekly-44d521fc063a8e95",
-        "title": "Angelababy沒戲演、沒綜藝可上！被Lisa瘋馬秀害慘曝心境 - 壹蘋新聞網",
-        "type": "綜藝",
-        "source": "壹蘋新聞網",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeG16NDIyV2JOd2tyQjMzYzFkZk5PaWJ1WUh3UFZTZkV5eVA0SXdjcEp2RnR5WHB1X1NKQUM4aXJKV2Q3am83N1pXbVFZZjdIMXFiXzBqRkRocm9SODZmYzRWTkQ2blNPSkw2NlBxSE9Fd0d1VkhFczBSay0tZGdESUpBdnBQbWl5Z3c?oc=5",
-        "observedAt": "2026-12-04T16:15:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
       {
         "id": "weekly-b1da064365175011",
         "title": "Netflix台劇《我們的藍調時光》好看嗎？與韓版差異解析周渝民最帥大叔賣內衣、修電扇超接地氣！ - Yahoo新聞",
@@ -4512,17 +4501,6 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-2c3ee034c5891c64",
-        "title": "《綜藝一級棒》擦身金鐘獎！ 康康不忍質問評審「真實對話流出」 - 中時新聞網",
-        "type": "綜藝",
-        "source": "中時新聞網",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03MExYX1VsNURMTlAtYmZwZ28wbE9vZTdYWWFnZmd3YWprcE1XaEdUUFhrV0ZCaDRmV2o0S1NwZlpaRVVhQzhRRU5uVEc0cXZtcF9ueWh2dTd6NENiaTZhR2xrNVJCWnZsLTdNQ0l3?oc=5",
-        "observedAt": "2026-12-03T12:12:10+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
         "id": "weekly-15d927e0c61e6e18",
         "title": "陳意涵《新手上路》楊謹華《急診室的奇蹟》都輸了！台灣人近期最愛戲劇TOP10：奇幻宮廷劇逆襲奪冠、 看一集就淪陷 - 風傳媒",
         "type": "台劇",
@@ -4534,22 +4512,11 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-0d1fd7f54d4abef2",
-        "title": "討論牆 | 陳亞蘭推歌仔戲實境綜藝節目(圖) - LINE TODAY",
-        "type": "綜藝",
-        "source": "LINE TODAY",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByN1phaGgySVBiNi1SUWNjYXJVS3NxME9TbzJkb01mQ3VhdnVSZFJpMnp0NDdSQW92NkFMbEMtanptV21RWUdueTVESEJraFgySFBqOUtoTmpoRWlHMnZTaGs3dDA?oc=5",
-        "observedAt": "2026-12-02T23:19:05+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-5431908c9ee8ad13",
+        "id": "weekly-799ca1aacabc3f94",
         "title": "《急診室的奇蹟》追完了？盤點7部醫生作家神作台劇，從《白色巨塔》到《暴走女外科》20年間部部精采！ - udn 女子漾",
         "type": "台劇",
         "source": "udn 女子漾",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ucHg0bXpNbG9lUTdQXy1reVpGVUpGSi0zS3FIeV9Ib2FWYTd0YmU1dmgxQ1N0RnZyUldhbFpXbk9qUXJWN0R0V0R6VlBRNGlORFVGTk5BNFkzdGxUT1VEcjFB0gFiQVVfeXFMTm5weDRtek1sb2VRN1BfLWt5WkZVSkZKLTNLcUh5X0hvYVZhN3RiZTV2aDFDU3RGdnJSV2FsWlduT2pRclY3RHRXRHpWUFE0aU5EVUZOTkE0WTN0bFRPVURyMUE?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5NWlUUi0wbV9wVmZsMmpDblotaW5NOUlHbDBiSDdBRzlsSnRiblNNZ2lGaVhKcFViV0N3ZUxPS0x0VzA5ZDlRZFZiZW9JSUZJcUdqaVowVlNIWFdaT01vSUlGVDZ6UWd1NGVIb0lva1U3bTRMaUg3UXlPRnBhUdIBYkFVX3lxTE5ucHg0bXpNbG9lUTdQXy1reVpGVUpGSi0zS3FIeV9Ib2FWYTd0YmU1dmgxQ1N0RnZyUldhbFpXbk9qUXJWN0R0V0R6VlBRNGlORFVGTk5BNFkzdGxUT1VEcjFB?oc=5",
         "observedAt": "2026-12-02T13:49:52+08:00",
         "isWeiboMention": false,
         "verified": false,
@@ -4589,12 +4556,45 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
+        "id": "weekly-849ac4f6e3cdcafa",
+        "title": "《綜藝大集合》紅到國外！美國鐵粉直奔現場見胡瓜 霸氣加碼「這金額」紅包送藝人 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMinANBVV95cUxQdG9oa2xVOG1hajd3aHltendBQlYwbGFRRmNCMzhTbllmZndMRjg1YWw3NDV1SUNmWGNVWi1aa011QmlNem9lOW1COHlmeGZKd3Z6enU5UDFIaWR3VVI5YnRuNl9SdXVhYktLb0w4b0N4eU5uekU3TlJreWxGVzc2OWFwMXhSY3N6YThPdU5RZWhZM3dXNVRQcnFuX1hnYjNoOU9KUGEwaFpwMkxsdzdRbm5iOWVIZ1V2LU9OZWZWWXA5VV9LOXk2XzRHNDdDYjVmM050RXNNV09MYUU5enQ2bjdYblVFZ3hrWnFXZDdvR0JadmNyVTBIMlpzdEFhckZRa0x6YUhzNmlWZ19vak0xdnhQdDRPVlV4U2RMdEIyWmdnVzM3NFZnYko3TG00RmtBVzRJR3ZGcGU4WlNTUWw2UGVjNnVhd2MyaFZsZ0NvNFNsNmlKZUdkOWhTb0c3NE9DNHpvamdjLTdRTmpRUVVmQU9kVV81MHhJbU9ieVNKVlhIdzhrbHhheVN0a2Z2OEZzbTZKNFYzQlVYTWF2?oc=5",
+        "observedAt": "2026-12-01T16:00:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-2120c44e83eb9fd7",
         "title": "綜藝天王2度開刀宣布復出！回歸日期曝光 粉絲激動喊：終於等到了 - Yahoo新聞",
         "type": "綜藝",
         "source": "Yahoo新聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMinANBVV95cUxQcmZYakZyMTdzd3haSTRJUXBfNWlBdVhEekxxNVZuYVVhRnR0U214bnpUenhVaTJqdHBfbjB3T2VyOUxBbHRQMWp5ajdSeV92d2FNMnNzMlV3cGswS3JzU3VnT0FUd2p5MW1nelk2eE9ud1hlUlFGUE5RRXNPek93TTMwSzBGR1FST2ZQcFBlWWdWTTJ2Zjk1T1o5Tjl1NzBGNWw1bmlmd0ZXUUZ1d1BYdG5aMWxycHl4RXdnYXZjcnh0eGdZT0ZZMGxWUzRWbEM1Q0JhWk5IcDhnUXVsRGMzN0t5d0tkX1hYTmRacE5EUGY2RWtlOGxobXljNDBVYXgwUFRjaGkxZE1HLTlzOGxXb3VqaURTendOVEdhNElwNkpTZ19pWjRnRmcxN3RmXzhXTTdWSnRScFF0cl9rbEhqTi1sc1RISkdIM0dVUWZpU0JhUXp6NHp0a0dFQ1F2cUViMUJlcG1URG15RWhndHkxa3A5amNQR1B0aVY5eE8xanFGZ2hacTNLZmRxUWhoNlE5TTNLTTZ6QnU0azY0?oc=5",
         "observedAt": "2026-12-01T15:10:57+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-b96ec3810f2e445d",
+        "title": "綜藝天王罹患大腸癌！抗病半年終回歸 宣布12月5日直播重返螢光幕 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMingNBVV95cUxQQmpaeDg1UFZRVDh5V3FCVEJyakkzSGdUWGNsbzh6ZFlqZUVVakM4QUt5M0h4Rzh3QmF5UmtVUkpFSGwwR001ZEJQWURvQnh2NFZHWGM5OHdTUk5QMmlIa2g0YXQ1ZW51WUxad0hJOTRJUW5TamZmUzN5ejJuNmNFbC1mdjBtM18yQ25VcUZsLTFfaFI2cUtuNlF3TTM3VTVMLURlNnhEZ2U5ek5LWkhWLXhwZDl0RVN4MzlQMjJ6dmhycDc3aEFRaEJsXzhweFhaMU9IRVB3dHkydVNDNl95emVOZUdFWVAtRDJQXzZaa1VIYm56WmtLRnBGMTdHa2JPcUdZSXRPRURNOHoxLUEzS3phMWFhNzA1SkdwWjZvTm53amhabDFDS1lkVGw4X3VCOUNFYzdhWHdVeXd4anFuOFNRSm92RFBfYmxLbUNwSDNZdjU2ZnEyTzY3V3N6ZnlJU0N5M1hNV1lLS3hzNUt4NU1FaHQ3UzVvQTZvNDVBT052cnpXNVpCVWVqZEtUZUYzaF8zNG05dERGZktLdVE?oc=5",
+        "observedAt": "2026-12-01T00:36:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-0047e046dc79f9de",
+        "title": "【動畫說時事】蘿莉塔談沈伯洋性向失言延燒 綜藝節目合作喊卡 代言品牌相繼切割 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQTEZ6RVRhbnV0cHBHUWRGbGowMkpGY3NjNEwtVmlvdzZiYjFSVGJ2bWpTeXdaRW9XNFFqNW0wVVg4RWhiMlJ1UW1IS3VWZ3pmRXNRSjktZ2pyX0FkNlExOXhKb3BLREl6c29Kd2xvR0pOSnVSc0NxVGp4ZWpDcTdiNzhOaV8wYXcwRnlCYXFjUF9wS1JNLTR2MmpMYzFhVXV0cW1hMkpYU2dTSDI4OGFvcV9FQUJxcEVmbmF0ZWFNX2lody1PYUw5LVFncVdQYktXaWEtZFg4MjdsNjlwRm9jbmtqU3VLQ0JFcUhsTnhyclN3RTc5R1d5b1g4TTV4NXJnYXR5bkVsX21LMWk0UUIxNVRCZkpjUDBoQjdyaXlYVVJhWFNKSTZtRXdkVlRxRnpjMlUwejM2WE1ZVy10ZTFVczNDanV1ek1oMmFvQ2E3WUVrNDhDX0xPQ3VrZmU5ZE93VmRlMXpGYmVEd2FTcEVuS01TQ2pQOHdmMUNtY0tRRzRLSldOdm1EcXBOT2xzS1B0cWNRc2EyZzR3NlJQUEx5a1BmOElUTmM0bFdkQk91ZEl3bzFuN1RGLTNOTTcwUkwzYTZPa1ZlSFVqRFFGTHRRQ2lVYUQ5Mmdmb0ZxQkdzLUtxenc4Ny1pUGV6bEhFTzA?oc=5",
+        "observedAt": "2026-11-30T11:19:31+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
