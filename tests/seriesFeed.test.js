@@ -146,3 +146,28 @@ test('Taiwan drama news rejects Korean, Mainland and Hong Kong titles mislabeled
  assert.deepEqual(selectDailySeries(feed,'台劇',['台劇'],now).candidates.map(x=>x.title),['真正台灣新劇']);
  assert.equal(selectDailySeries(feed,'台劇',['韓劇'],now).candidates.length,0);
 });
+
+
+import { selectPlatformReleaseLeads } from '../src/seriesFeed.js';
+test('monthly platform sources are surfaced as unverified leads, not promoted to confirmed dramas',()=>{
+ const now=Date.parse('2026-12-04T12:00:00+08:00');
+ const feed={recommendations:[{title:'已核實陸劇',aliases:['已核實陸劇別名'],type:'陸劇',verified:true}],
+  seriesDiscovery:{releaseCandidates:[
+   {title:'新陸劇線索',type:'陸劇',platform:'WeTV',headline:'WeTV 12月新劇《新陸劇線索》',sourceUrl:'https://example.com/wetv',publishedAt:'2026-12-03T12:00:00+08:00',verified:false},
+   {title:'韓劇線索',type:'韓劇',platform:'Netflix',headline:'Netflix 12月片單《韓劇線索》',sourceUrl:'https://example.com/netflix',publishedAt:'2026-12-03T12:00:00+08:00',verified:false},
+   {title:'過期線索',type:'陸劇',platform:'優酷',sourceUrl:'https://example.com/old',publishedAt:'2026-10-01T12:00:00+08:00'},
+   {title:'已核實陸劇',type:'陸劇',platform:'WeTV',sourceUrl:'https://example.com/duplicate',publishedAt:'2026-12-03T12:00:00+08:00'}
+  ]}};
+ const leads=selectPlatformReleaseLeads(feed,['陸劇'],now);
+ assert.deepEqual(leads.map(x=>x.title),['新陸劇線索','已核實陸劇']);
+ assert.ok(leads.every(x=>x.verified===false));
+ assert.deepEqual(selectPlatformReleaseLeads(feed,['韓劇'],now).map(x=>x.title),['韓劇線索']);
+});
+test('monthly source headlines remain visible when the backend has not generated release candidates yet',()=>{
+ const now=Date.parse('2026-12-04T12:00:00+08:00');
+ const feed={seriesDiscovery:{releaseNews:[
+  {platform:'Netflix',headline:'Netflix 12月片單：《夢響年代》壓軸登場',sourceUrl:'https://example.com/news',publishedAt:'2026-12-03T12:00:00+08:00'}
+ ]}};
+ const leads=selectPlatformReleaseLeads(feed,['陸劇'],now);
+ assert.equal(leads.length,1);assert.equal(leads[0].title,'夢響年代');assert.equal(leads[0].type,'待分類');
+});
