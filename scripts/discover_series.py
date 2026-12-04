@@ -574,7 +574,6 @@ def build_release_candidates(rows, recommendations=()):
         if item.get('verified') is True and item.get('type') in KINDS:
             for title in [item.get('title'), *item.get('aliases', [])]:
                 if title: known[title]=item['type']
-    # Correct well-known titles if a broad news search mislabeled their origin.
     known.update({'信號':'韓劇','艾蜜莉在巴黎':'歐美劇','哈利波特':'歐美劇','哈利波特－神秘的魔法石':'歐美劇'})
     movie_titles={'一一','後來，有個克里夫','沙丘','國寶'}
     category_patterns=(
@@ -592,16 +591,24 @@ def build_release_candidates(rows, recommendations=()):
     for row in rows or []:
         headline=row.get('headline') or ''
         matches=list(re.finditer(r'《([^》]{2,40})》',headline))
-        if not matches:
-            # Keep only platform headlines that clearly refer to series, not movie-only roundups.
+        entries=[]
+        if matches:
+            for match in matches:
+                entries.append((match.group(1),headline[max(0,match.start()-12):min(len(headline),match.end()+24)]))
+        elif row.get('platform')=='芒果TV':
+            # Mango TV monthly drama lists often separate titles with slashes rather than book-title brackets.
+            list_match=re.search(r'(?:必睇|推薦|片單)[:：]\s*(.+?)(?:\s+-\s+|$)',headline)
+            names=[x.strip(' ：:，,。 ') for x in re.split(r'[/／、]',list_match.group(1))] if list_match else []
+            entries.extend((name,headline) for name in names if 2<=len(name)<=40)
+        if not entries:
             if not series_cue.search(headline) or re.search(r'電影片單|電影推薦',headline):
                 continue
-            matches=[None]
-        for match in matches:
-            title=match.group(1) if match else None
-            context=(headline[max(0,match.start()-12):min(len(headline),match.end()+24)] if match else headline)
+            entries=[(None,headline)]
+        for title,context in entries:
             if title in movie_titles:continue
             kind=known.get(title) if title else None
+            if not kind and row.get('platform')=='芒果TV' and re.search(r'劇集片單|陸劇|國產劇|中國劇',headline):
+                kind='陸劇'
             if title and not kind and (movie_cue.search(context) or not series_cue.search(context)):
                 continue
             if not kind:
