@@ -568,32 +568,43 @@ def discover(previous, now, load=get):
 
 
 def build_release_candidates(rows, recommendations=()):
-    """Expose title-level leads from monthly platform sources without treating them as verified releases."""
+    """Expose title-level drama/series leads from platform roundups without treating them as verified releases."""
     known={}
     for item in recommendations:
         if item.get('verified') is True and item.get('type') in KINDS:
             for title in [item.get('title'), *item.get('aliases', [])]:
                 if title: known[title]=item['type']
+    # Correct well-known titles if a broad news search mislabeled their origin.
+    known.update({'我們的藍調時光':'韓劇','信號':'韓劇','艾蜜莉在巴黎':'歐美劇','哈利波特':'歐美劇'})
     category_patterns=(
         ('陸劇',r'陸劇|中國大陸|中國劇|國產劇|国产剧'),
-        ('韓劇',r'韓劇|韓國劇|韓劇'),
+        ('韓劇',r'韓劇|韓國劇'),
         ('台劇',r'台劇|臺劇|台灣影集|臺灣影集'),
         ('日劇',r'日劇|日本影集'),
         ('歐美劇',r'歐美劇|美劇|英劇|歐美影集'),
         ('綜藝',r'綜藝|真人秀|實境節目'),
     )
+    series_cue=re.compile(r'第[一二三四五六七八九十0-9]+季|季回歸|最終季|影集|劇集|電視劇|新劇|韓劇|陸劇|台劇|臺劇|日劇|歐美劇|美劇|英劇')
+    movie_cue=re.compile(r'電影|神片|院線|票房')
     result=[]
     seen=set()
     for row in rows or []:
         headline=row.get('headline') or ''
-        titles=re.findall(r'《([^》]{2,40})》',headline)
-        if not titles:
-            titles=[None]
-        for title in titles:
+        matches=list(re.finditer(r'《([^》]{2,40})》',headline))
+        if not matches:
+            # Keep only platform headlines that clearly refer to series, not movie-only roundups.
+            if not series_cue.search(headline) or re.search(r'電影片單|電影推薦',headline):
+                continue
+            matches=[None]
+        for match in matches:
+            title=match.group(1) if match else None
+            context=(headline[max(0,match.start()-12):min(len(headline),match.end()+24)] if match else headline)
             kind=known.get(title) if title else None
+            if title and not kind and (movie_cue.search(context) or not series_cue.search(context)):
+                continue
             if not kind:
                 for label,pattern in category_patterns:
-                    if re.search(pattern,headline,re.I):
+                    if re.search(pattern,context,re.I):
                         kind=label
                         break
             key=((title or headline).strip(),row.get('platform',''))
@@ -607,7 +618,7 @@ def build_release_candidates(rows, recommendations=()):
                 'source':row.get('source','公開片單來源'),
                 'sourceUrl':row.get('sourceUrl',''),
                 'publishedAt':row.get('publishedAt',''),
-                'status':'平台片單／新聞線索，尚未核實作品類型及台灣上架日期',
+                'status':'平台影集片單線索，尚未核實作品資訊及台灣上架日期',
                 'verified':False,
             })
     return result
