@@ -172,3 +172,12 @@ test('monthly source headlines remain visible when the backend has not generated
  const leads=selectPlatformReleaseLeads(feed,['韓劇'],now);
  assert.equal(leads.length,1);assert.equal(leads[0].title,'夢響年代');assert.equal(leads[0].type,'韓劇');
 });
+
+
+test('frontend fallback extracts Mango TV slash-separated upcoming drama titles',()=>{
+ const now=Date.parse('2026-12-04T12:00:00+08:00');
+ const feed={seriesDiscovery:{releaseNews:[{platform:'芒果TV',headline:'芒果TV2027劇集片單推薦｜15部必睇：鹹魚飛升/何不同舟渡/鳳不棲/恰逢春 - UHK 港生活',sourceUrl:'https://example.com/mango',publishedAt:'2026-12-03T12:00:00+08:00'}]}};
+ const leads=selectPlatformReleaseLeads(feed,['陸劇'],now);
+ assert.deepEqual(leads.map(x=>x.title),['鹹魚飛升','何不同舟渡','鳳不棲','恰逢春']);
+ assert.ok(leads.every(x=>x.type==='陸劇'&&x.verified===false));
+});
