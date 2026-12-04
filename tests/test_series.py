@@ -95,13 +95,13 @@ class SeriesTests(unittest.TestCase):
 class PlatformReleaseLeadTests(unittest.TestCase):
     def test_monthly_platform_sources_become_visible_unverified_title_leads(self):
         rows=[
-            {'platform':'Netflix','headline':'Netflix 12月片單：《夢響年代》壓軸登場','source':'新聞','sourceUrl':'https://example.com/netflix','publishedAt':'2026-12-03T10:00:00+08:00'},
+            {'platform':'Netflix','headline':'Netflix 12月韓劇片單：《夢響年代》年度新劇壓軸登場','source':'新聞','sourceUrl':'https://example.com/netflix','publishedAt':'2026-12-03T10:00:00+08:00'},
             {'platform':'HBO Max','headline':'HBO Max新片單：《信號》第2季回歸','source':'新聞','sourceUrl':'https://example.com/hbo','publishedAt':'2026-12-03T11:00:00+08:00'},
-            {'platform':'WeTV','headline':'WeTV 12月上架推薦','source':'新聞','sourceUrl':'https://example.com/wetv','publishedAt':'2026-12-03T12:00:00+08:00'},
+            {'platform':'WeTV','headline':'WeTV 12月新劇影集推薦','source':'新聞','sourceUrl':'https://example.com/wetv','publishedAt':'2026-12-03T12:00:00+08:00'},
         ]
         leads=s.build_release_candidates(rows,[])
         self.assertEqual([x['title'] for x in leads],['夢響年代','信號',None])
-        self.assertEqual(leads[0]['type'],'待分類')
+        self.assertEqual(leads[0]['type'],'韓劇')
         self.assertFalse(leads[0]['verified'])
         self.assertEqual(leads[-1]['platform'],'WeTV')
         self.assertIsNone(leads[-1]['title'])
