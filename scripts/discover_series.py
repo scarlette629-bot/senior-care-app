@@ -41,7 +41,7 @@ def classify_candidates(items):
         result.append({**item, 'type': kind,
                        'aliases': ['穀雨'] if title == '谷雨' else item.get('aliases', [])})
     return result
-CATALOGUES = ('https://www.netflix.com/tw/browse/genre/434295', 'https://www.netflix.com/tw/browse/genre/83')
+CATALOGUES = ('https://www.netflix.com/tw/browse/genre/434295', 'https://www.netflix.com/tw/browse/genre/83', 'https://www.netflix.com/tw/browse/genre/2173895', 'https://www.netflix.com/tw/browse/genre/83222507')
 DISCOVERY = Path('public/series-discovery.json')
 MANGO_URL = 'https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1'
 
@@ -192,7 +192,7 @@ def parse_wetv(page, title_id, now):
         raise ValueError('WeTV official series metadata unavailable or redirected')
     region=episode.get('countryOfOrigin',{})
     region=region.get('name','') if isinstance(region,dict) else str(region)
-    kind=next((v for k,v in [('內地','陸劇'),('中國','陸劇'),('台灣','台劇'),('臺灣','台劇'),('韓國','韓劇'),('日本','日劇')] if k in region),None)
+    kind=next((v for k,v in [('內地','陸劇'),('内地','陸劇'),('中國','陸劇'),('中国','陸劇'),('台灣','台劇'),('臺灣','台劇'),('韓國','韓劇'),('日本','日劇')] if k in region),None)
     if not kind:
         return None  # Do not classify Thai series as Mainland drama.
     title=text(series.get('name',''))
@@ -208,6 +208,11 @@ def parse_wetv(page, title_id, now):
                 if re.fullmatch(r'20\d{2}(?:-\d{2}-\d{2}(?:T.*)?)?',value):
                     year=int(value[:4]);break
             if year is not None:break
+    if year is None:
+        # Current WeTV pages also render year and origin as a pipe-separated line.
+        display=text(page)
+        match=re.search(r'(20\d{2})\s*\|\s*(?:內地|内地|中國|中国|台灣|臺灣|韩国|韓國|日本)',display)
+        if match:year=int(match.group(1))
     if year is None:
         raise ValueError('WeTV catalogue year missing; official metadata has no reliable year')
     if year!=now.year:
@@ -330,7 +335,7 @@ def discover_sbs(previous, now, load=get):
 # Official platform watchlists are distinct from confirmed premieres. These
 # pages may advertise catalogued / upcoming works without a release date.
 IQIYI_DRAMA_URL='https://www.iq.com/drama?lang=zh_tw'
-IQIYI_BACKUP_URLS=('https://www.iq.com/ranking?lang=zh_tw','https://www.iq.com/?lang=zh_tw')
+IQIYI_BACKUP_URLS=('https://www.iq.com/wiki/zh_tw/ranking?area=1698686453347133%3B%3B&channel=2&sort=4&type=2822520805974533%3B','https://www.iq.com/ranking?lang=zh_tw','https://www.iq.com/?lang=zh_tw','https://pca.iq.com/?lang=zh_tw')
 HBO_PRESS_URL='https://www.hbomax.com/tw/zh/series'
 MANGO_DRAMA_URL='https://pianku.api.mgtv.com/rider/list/pcweb/v3?platform=pcweb&channelId=2&pn=1&pc=80&sort=c2'
 
@@ -352,7 +357,7 @@ def official_link_titles(page, base, allowed_host, required_path, max_items=24):
                 url=urllib.parse.urljoin(base,self.href)
                 parsed=urllib.parse.urlparse(url)
                 title=' '.join(''.join(self.parts).split())
-                if parsed.scheme=='https' and parsed.hostname in (allowed_host,allowed_host.removeprefix('www.')) and required_path in parsed.path and 2<=len(title)<=100:
+                if parsed.scheme=='https' and parsed.hostname in ((allowed_host,allowed_host.removeprefix('www.'),'pca.iq.com') if allowed_host=='www.iq.com' else (allowed_host,allowed_host.removeprefix('www.'))) and required_path in parsed.path and 2<=len(title)<=100:
                     self.rows.append({'title':title,'sourceUrl':url})
                 self.href=None;self.parts=[]
     parser=Links();parser.feed(page)
@@ -417,7 +422,7 @@ def check_official_platforms(now, load=get):
             if not links:raise ValueError('; '.join(errors) or 'No official title links')
             if platform=='HBO Max':
                 links=[row for row in links if re.search(r'/tw/zh/(?:series|show|title|detail)/[^/]+',urllib.parse.urlparse(row['sourceUrl']).path)
-                    and not re.fullmatch(r'(電影|劇集與節目|品牌|親子|探索內容|公司資訊|首頁|登入|會員|Movies|Series|Home)(?:\\1)?',row['title'],re.I)]
+                    and not re.fullmatch(r'(電影|劇集與節目|品牌|親子|探索內容|公司資訊|首頁|登入|會員|Movies|Series|Home)(?:\1)?',row['title'],re.I)]
                 if not links:raise ValueError('Only navigation links found; no verified HBO series titles')
             if platform=='愛奇藝':
                 links=[row for row in links if not re.search(r'配音版|粵語版',row['title'])]
