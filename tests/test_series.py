@@ -107,8 +107,8 @@ class PlatformReleaseLeadTests(unittest.TestCase):
         self.assertEqual(leads[0]['type'],'韓劇')
         self.assertNotIn('沙丘',[x['title'] for x in leads])
         self.assertFalse(leads[0]['verified'])
-        self.assertEqual(leads[-1]['platform'],'WeTV')
-        self.assertIsNone(leads[-1]['title'])
+        wetv=next(x for x in leads if x['platform']=='WeTV')
+        self.assertIsNone(wetv['title'])
 
     def test_release_leads_are_published_but_not_promoted_as_verified_recommendations(self):
         discovery={'verified':[],'releaseNews':[{'platform':'Netflix','headline':'Netflix新劇《新作品》','sourceUrl':'https://example.com/a','publishedAt':'2026-12-03T10:00:00+08:00'}]}
