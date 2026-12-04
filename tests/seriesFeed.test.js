@@ -166,7 +166,7 @@ test('monthly platform sources are surfaced as unverified leads, not promoted to
 test('monthly source headlines remain visible when the backend has not generated release candidates yet',()=>{
  const now=Date.parse('2026-12-04T12:00:00+08:00');
  const feed={seriesDiscovery:{releaseNews:[
-  {platform:'Netflix',headline:'Netflix 12月片單：《夢響年代》壓軸登場',sourceUrl:'https://example.com/news',publishedAt:'2026-12-03T12:00:00+08:00'}
+  {platform:'Netflix',headline:'Netflix 12月韓劇片單：《夢響年代》年度新劇壓軸登場',sourceUrl:'https://example.com/news',publishedAt:'2026-12-03T12:00:00+08:00'}
  ]}};
  const leads=selectPlatformReleaseLeads(feed,['陸劇'],now);
  assert.equal(leads.length,1);assert.equal(leads[0].title,'夢響年代');assert.equal(leads[0].type,'待分類');
