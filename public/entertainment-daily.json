@@ -2932,15 +2932,15 @@
   "weeklyHot": {
     "weekStart": "2026-11-30",
     "weekEnd": "2026-12-06",
-    "checkedAt": "2026-12-04T05:14:15+08:00",
-    "updatedAt": "2026-12-04T05:14:15+08:00",
-    "lastSuccessfulAt": "2026-12-04T05:14:15+08:00",
+    "checkedAt": "2026-12-04T09:02:51+08:00",
+    "updatedAt": "2026-12-04T09:02:51+08:00",
+    "lastSuccessfulAt": "2026-12-04T09:02:51+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-04T05:14:15+08:00",
+        "checkedAt": "2026-12-04T09:02:51+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -2954,8 +2954,8 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-04T05:14:15+08:00",
-        "itemCount": 2,
+        "checkedAt": "2026-12-04T09:02:51+08:00",
+        "itemCount": 4,
         "provider": "Google News",
         "attempts": [
           {
@@ -2968,7 +2968,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-04T05:14:15+08:00",
+        "checkedAt": "2026-12-04T09:02:51+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -3006,12 +3006,23 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
+        "id": "weekly-5431908c9ee8ad13",
+        "title": "《急診室的奇蹟》追完了？盤點7部醫生作家神作台劇，從《白色巨塔》到《暴走女外科》20年間部部精采！ - udn 女子漾",
+        "type": "台劇",
+        "source": "udn 女子漾",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ucHg0bXpNbG9lUTdQXy1reVpGVUpGSi0zS3FIeV9Ib2FWYTd0YmU1dmgxQ1N0RnZyUldhbFpXbk9qUXJWN0R0V0R6VlBRNGlORFVGTk5BNFkzdGxUT1VEcjFB0gFiQVVfeXFMTm5weDRtek1sb2VRN1BfLWt5WkZVSkZKLTNLcUh5X0hvYVZhN3RiZTV2aDFDU3RGdnJSV2FsWlduT2pRclY3RHRXRHpWUFE0aU5EVUZOTkE0WTN0bFRPVURyMUE?oc=5",
+        "observedAt": "2026-12-02T13:49:52+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-dc1998a4a97e1cef",
         "title": "被吳宗憲拱參選沈玉琳：綜藝人生悠遊自在| NOW娛樂 - NOWnews今日新聞",
         "type": "綜藝",
         "source": "NOWnews今日新聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VaUxmZkVRUkJmS2tUaUhmSUlCbkdpNzhrZW5tdjRWbTNTdElBZUJRQ1dxYkhzRHJ2UUpjVkdXVHJlVHBQZkJ2M2EzTQ?oc=5",
-        "observedAt": "2026-12-02T12:11:24+08:00",
+        "observedAt": "2026-12-02T10:27:13+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -3039,23 +3050,23 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-9b0aac6f9a28baa9",
-        "title": "世界的形狀｜台灣綜藝｜娛樂｜口碑聲量排行 - 網路溫度計 DailyView",
-        "type": "綜藝",
-        "source": "網路溫度計 DailyView",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xNE16Y0h1RVB5NFVrWFlZVkE4SUs5bUtaYVZjZ3MzSXJtNFVramZULUpTRUpfV0RiRWVHc1FSN1pCOFY1anlBTW91UlU2VkU?oc=5",
+        "id": "weekly-c595d2237b441057",
+        "title": "哪些台劇有大尺度情慾場面？12部火辣性愛重口味台劇盤點，《人浮於愛》禁忌偷情、《今夜一起為愛鼓掌》 - Cosmopolitan",
+        "type": "台劇",
+        "source": "Cosmopolitan",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWVyWWRGU09KQmxkTUhBRHROcUJqeS1SekNPVG9jVmZvclZXZzNyMHFMLVVGbERhZjVoZHFVMVBmaFczbDRaU3FWLXNuSFlrM0liZjlRTldnNGFMUzNZNkFadkI3LVB5eVFUMVM1ZGxPYlhfdGF0dVlfYmt3WFZCNw?oc=5",
         "observedAt": "2026-12-01T16:00:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-2120c44e83eb9fd7",
-        "title": "綜藝天王2度開刀宣布復出！回歸日期曝光 粉絲激動喊：終於等到了 - Yahoo新聞",
+        "id": "weekly-9b0aac6f9a28baa9",
+        "title": "世界的形狀｜台灣綜藝｜娛樂｜口碑聲量排行 - 網路溫度計 DailyView",
         "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMinANBVV95cUxQcmZYakZyMTdzd3haSTRJUXBfNWlBdVhEekxxNVZuYVVhRnR0U214bnpUenhVaTJqdHBfbjB3T2VyOUxBbHRQMWp5ajdSeV92d2FNMnNzMlV3cGswS3JzU3VnT0FUd2p5MW1nelk2eE9ud1hlUlFGUE5RRXNPek93TTMwSzBGR1FST2ZQcFBlWWdWTTJ2Zjk1T1o5Tjl1NzBGNWw1bmlmd0ZXUUZ1d1BYdG5aMWxycHl4RXdnYXZjcnh0eGdZT0ZZMGxWUzRWbEM1Q0JhWk5IcDhnUXVsRGMzN0t5d0tkX1hYTmRacE5EUGY2RWtlOGxobXljNDBVYXgwUFRjaGkxZE1HLTlzOGxXb3VqaURTendOVEdhNElwNkpTZ19pWjRnRmcxN3RmXzhXTTdWSnRScFF0cl9rbEhqTi1sc1RISkdIM0dVUWZpU0JhUXp6NHp0a0dFQ1F2cUViMUJlcG1URG15RWhndHkxa3A5amNQR1B0aVY5eE8xanFGZ2hacTNLZmRxUWhoNlE5TTNLTTZ6QnU0azY0?oc=5",
-        "observedAt": "2026-12-01T15:04:00+08:00",
+        "source": "網路溫度計 DailyView",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xNE16Y0h1RVB5NFVrWFlZVkE4SUs5bUtaYVZjZ3MzSXJtNFVramZULUpTRUpfV0RiRWVHc1FSN1pCOFY1anlBTW91UlU2VkU?oc=5",
+        "observedAt": "2026-12-01T16:00:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -3089,6 +3100,17 @@
         "source": "Yahoo新聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQTEZ6RVRhbnV0cHBHUWRGbGowMkpGY3NjNEwtVmlvdzZiYjFSVGJ2bWpTeXdaRW9XNFFqNW0wVVg4RWhiMlJ1UW1IS3VWZ3pmRXNRSjktZ2pyX0FkNlExOXhKb3BLREl6c29Kd2xvR0pOSnVSc0NxVGp4ZWpDcTdiNzhOaV8wYXcwRnlCYXFjUF9wS1JNLTR2MmpMYzFhVXV0cW1hMkpYU2dTSDI4OGFvcV9FQUJxcEVmbmF0ZWFNX2lody1PYUw5LVFncVdQYktXaWEtZFg4MjdsNjlwRm9jbmtqU3VLQ0JFcUhsTnhyclN3RTc5R1d5b1g4TTV4NXJnYXR5bkVsX21LMWk0UUIxNVRCZkpjUDBoQjdyaXlYVVJhWFNKSTZtRXdkVlRxRnpjMlUwejM2WE1ZVy10ZTFVczNDanV1ek1oMmFvQ2E3WUVrNDhDX0xPQ3VrZmU5ZE93VmRlMXpGYmVEd2FTcEVuS01TQ2pQOHdmMUNtY0tRRzRLSldOdm1EcXBOT2xzS1B0cWNRc2EyZzR3NlJQUEx5a1BmOElUTmM0bFdkQk91ZEl3bzFuN1RGLTNOTTcwUkwzYTZPa1ZlSFVqRFFGTHRRQ2lVYUQ5Mmdmb0ZxQkdzLUtxenc4Ny1pUGV6bEhFTzA?oc=5",
         "observedAt": "2026-11-30T11:19:31+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-fc675bfac5ebf90b",
+        "title": "李敬揆、金容萬睽違18年再同台 新綜藝《어른왕자》今晚10點首播 - www.diarypoint.com",
+        "type": "綜藝",
+        "source": "www.diarypoint.com",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQTVoMENhbkRCbXpRb3BJTEMyc1NBMjJDdFF0MGFqWG84UlJ5Tk9ERURLaWdCVU1wSXFVSld4eHhpZGJRQkFQaXAzM0JXbkhMU0JLVDRwaVFGRGpqVFh1UFlRQWMxNy14REl6OUxMWEtkN1dtSzRKY0V2d3J0V1k5N1lxOFhLN24tQzkyZi1IUGdQek1ITDc3YklkQjNsaEVfMXNmSmtjUzNDUXRhQTZlWUpiUDBkRDY4bnBNWk94cEREQQ?oc=5",
+        "observedAt": "2026-11-30T05:31:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
