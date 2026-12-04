@@ -25,9 +25,9 @@ export function selectUpcomingSeries(feed,filter='mine',interests=[],now=Date.no
   return (feed?.recommendations||[]).filter(x=>x?.verified===true&&x.title&&x.platform&&x.description&&interests.includes(x.type)&&(!interests.includes(filter)||x.type===filter)&&!isDubbedEdition(x)&&freshSeries(x,now)&&/^https:\/\//.test(x.releaseSourceUrl||x.url||'')&&(x.releaseStatus==='upcoming'||(x.releasePrecision==='day'&&x.releaseDate>today))).sort((a,b)=>String(a.releaseDate||'9999').localeCompare(String(b.releaseDate||'9999'))).filter(x=>{const key=x.title.normalize('NFKC').replace(/\s/g,'')+'|'+x.platform;if(seen.has(key))return false;seen.add(key);return true;});
 }
 export function selectPlatformReleaseLeads(feed,interests=[],now=Date.now()) {
-  const known=new Map();
+  const known=new Map(),knownTitles=new Set();
   for(const item of feed?.recommendations||[]) if(item?.verified===true&&item.type) {
-    for(const title of [item.title,...(item.aliases||[])]) if(title) known.set(title,item.type);
+    for(const title of [item.title,...(item.aliases||[])]) if(title) {known.set(title,item.type);knownTitles.add(title.normalize('NFKC').replace(/\\s/g,'').toLowerCase());}
   }
   const rows=feed?.seriesDiscovery?.releaseCandidates?.length
     ? feed.seriesDiscovery.releaseCandidates
@@ -40,6 +40,8 @@ export function selectPlatformReleaseLeads(feed,interests=[],now=Date.now()) {
     const published=Date.parse(row.publishedAt||'');
     const age=now-published;
     if(!Number.isFinite(published)||age<0||age>30*86400000)continue;
+    const normalizedTitle=String(row.title||'').normalize('NFKC').replace(/\\s/g,'').toLowerCase();
+    if(row.title&&knownTitles.has(normalizedTitle))continue;
     const type=known.get(row.title)||row.type||'待分類';
     if(type!=='待分類'&&!interests.includes(type))continue;
     const key=String(row.title||row.headline||'').normalize('NFKC').replace(/\\s/g,'')+'|'+String(row.platform||'');
