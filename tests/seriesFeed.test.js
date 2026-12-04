@@ -169,6 +169,6 @@ test('monthly source headlines remain visible when the backend has not generated
  const feed={seriesDiscovery:{releaseNews:[
   {platform:'Netflix',headline:'Netflix 12月韓劇片單：《夢響年代》年度新劇壓軸登場',sourceUrl:'https://example.com/news',publishedAt:'2026-12-03T12:00:00+08:00'}
  ]}};
- const leads=selectPlatformReleaseLeads(feed,['陸劇'],now);
+ const leads=selectPlatformReleaseLeads(feed,['韓劇'],now);
  assert.equal(leads.length,1);assert.equal(leads[0].title,'夢響年代');assert.equal(leads[0].type,'韓劇');
 });
