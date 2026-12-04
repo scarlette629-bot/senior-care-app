@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - scripts/discover_series.py
+      - data/series-recent-reviewed.json
+      - data/series-release-evidence.json
       - .github/workflows/series-daily.yml
   schedule:
     - cron: '30 22,0,2 * * *' # 06:30, 08:30, 10:30 Asia/Taipei; morning backup attempts
