@@ -26,3 +26,8 @@
 同一每日 06:30 工作流程新增芒果TV官方最新綜藝片庫 API（`MANGO_URL`）。取最新 80 筆，僅保留官方 `updateInfo` 中日期在最近 30 天的節目；該日期寫入 `latestEpisodeDate`，不冒充首播日期。來源失敗時顯示 partial，保留原核對時間最長七天；過期節目仍由前端每日篩除。沒有官方主持欄位時明確指向官方頁，不補造姓名。
 
 日劇、綜藝仍依興趣篩選；純球類沒有片單，混合興趣仍賽程置頂。v1.05 與 localStorage 不修改。
+
+
+## Monthly platform release-source flow (2026-12-04)
+
+Monthly platform roundup sources are published to `seriesDiscovery.releaseNews`, then normalized into `seriesDiscovery.releaseCandidates` by `build_release_candidates`. These are visible in the v1.06 daily series area as **platform list leads pending verification**. They must remain `verified: false` until a title-specific official page and release evidence are confirmed; movie-only roundup titles are filtered out, and already verified titles are not repeated. Official catalogue links are surfaced separately with release dates explicitly marked as unverified.
