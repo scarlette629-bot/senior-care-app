@@ -29,28 +29,38 @@ export function selectPlatformReleaseLeads(feed,interests=[],now=Date.now()) {
   for(const item of feed?.recommendations||[]) if(item?.verified===true&&item.type) {
     for(const title of [item.title,...(item.aliases||[])]) if(title) {known.set(title,item.type);knownTitles.add(title.normalize('NFKC').replace(/\s/g,'').toLowerCase());}
   }
+  known.set('我們的藍調時光','韓劇');known.set('信號','韓劇');known.set('艾蜜莉在巴黎','歐美劇');known.set('哈利波特','歐美劇');
   const rows=feed?.seriesDiscovery?.releaseCandidates?.length
     ? feed.seriesDiscovery.releaseCandidates
     : (feed?.seriesDiscovery?.releaseNews||[]).flatMap(row=>{
-        const titles=[...String(row.headline||'').matchAll(/《([^》]{2,40})》/g)].map(x=>x[1]);
-        return (titles.length?titles:[null]).map(title=>({...row,title,type:'待分類'}));
+        const matches=[...String(row.headline||'').matchAll(/《([^》]{2,40})》/g)];
+        return (matches.length?matches:[null]).map(match=>({...row,title:match?match[1]:null,type:'待分類'}));
       });
+  const categoryPatterns=[['陸劇',/陸劇|中國大陸|中國劇|國產劇|国产剧/],['韓劇',/韓劇|韓國劇/],['台劇',/台劇|臺劇|台灣影集|臺灣影集/],['日劇',/日劇|日本影集/],['歐美劇',/歐美劇|美劇|英劇|歐美影集/],['綜藝',/綜藝|真人秀|實境節目/]];
+  const seriesCue=/第[一二三四五六七八九十0-9]+季|季回歸|最終季|影集|劇集|電視劇|新劇|韓劇|陸劇|台劇|臺劇|日劇|歐美劇|美劇|英劇/;
+  const movieCue=/電影|神片|院線|票房/;
   const seen=new Set(),out=[];
   for(const row of rows) {
-    const published=Date.parse(row.publishedAt||'');
-    const age=now-published;
+    const published=Date.parse(row.publishedAt||''),age=now-published;
     if(!Number.isFinite(published)||age<0||age>30*86400000)continue;
-    const normalizedTitle=String(row.title||'').normalize('NFKC').replace(/\s/g,'').toLowerCase();
-    if(row.title&&knownTitles.has(normalizedTitle))continue;
-    const type=known.get(row.title)||row.type||'待分類';
+    const headline=String(row.headline||''),title=row.title||null;
+    const at=title?headline.indexOf('《'+title+'》'):-1;
+    const context=at>=0?headline.slice(Math.max(0,at-12),Math.min(headline.length,at+title.length+26)):headline;
+    const normalizedTitle=String(title||'').normalize('NFKC').replace(/\s/g,'').toLowerCase();
+    if(title&&knownTitles.has(normalizedTitle))continue;
+    let type=known.get(title)||null;
+    if(title&&!type&&(movieCue.test(context)||!seriesCue.test(context)))continue;
+    if(!type)type=categoryPatterns.find(([,pattern])=>pattern.test(context))?.[0]||row.type||'待分類';
+    if(!title&&!seriesCue.test(headline))continue;
     if(type!=='待分類'&&!interests.includes(type))continue;
-    const key=String(row.title||row.headline||'').normalize('NFKC').replace(/\s/g,'')+'|'+String(row.platform||'');
+    const key=String(title||headline).normalize('NFKC').replace(/\s/g,'')+'|'+String(row.platform||'');
     if(seen.has(key))continue;
     seen.add(key);
     out.push({...row,type,verified:false});
   }
   return out.sort((a,b)=>String(b.publishedAt||'').localeCompare(String(a.publishedAt||'')));
 }
+
 export function selectDailySeries(feed, filter='mine', interests=[], now=Date.now()) {
   const eligible=(feed?.recommendations||[]).filter(x=>interests.includes(x?.type)&&x?.verified===true&&x.title&&!isDubbedEdition(x)&&x.platform&&x.description&&freshSeries(x,now)&&dailySeriesEligible(x,now));
   const unique=new Map();
