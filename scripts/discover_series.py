@@ -575,7 +575,7 @@ def build_release_candidates(rows, recommendations=()):
             for title in [item.get('title'), *item.get('aliases', [])]:
                 if title: known[title]=item['type']
     # Correct well-known titles if a broad news search mislabeled their origin.
-    known.update({'我們的藍調時光':'韓劇','信號':'韓劇','艾蜜莉在巴黎':'歐美劇','哈利波特':'歐美劇','哈利波特－神秘的魔法石':'歐美劇'})
+    known.update({'信號':'韓劇','艾蜜莉在巴黎':'歐美劇','哈利波特':'歐美劇','哈利波特－神秘的魔法石':'歐美劇'})
     movie_titles={'一一','後來，有個克里夫','沙丘','國寶'}
     category_patterns=(
         ('陸劇',r'陸劇|中國大陸|中國劇|國產劇|国产剧'),
