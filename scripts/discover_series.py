@@ -200,9 +200,16 @@ def parse_wetv(page, title_id, now):
     if not title or len(description)<15:
         raise ValueError('WeTV title or synopsis missing')
     match=re.search(r'class="play-info__text"[^>]*>\s*<span>\s*<span>(20\d{2})</span>',page)
-    if not match:
-        raise ValueError('WeTV catalogue year missing')
-    year=int(match.group(1))
+    year=int(match.group(1)) if match else None
+    if year is None:
+        for node in (series,):
+            for field in ('datePublished','dateCreated','startDate','releaseDate','copyrightYear'):
+                value=str(node.get(field,''))
+                if re.fullmatch(r'20\d{2}(?:-\d{2}-\d{2}(?:T.*)?)?',value):
+                    year=int(value[:4]);break
+            if year is not None:break
+    if year is None:
+        raise ValueError('WeTV catalogue year missing; official metadata has no reliable year')
     if year!=now.year:
         return None
     url='https://wetv.vip/zh-tw/play/'+title_id
@@ -351,7 +358,7 @@ def official_link_titles(page, base, allowed_host, required_path, max_items=24):
     parser=Links();parser.feed(page)
     # Some official cards are hydrated from embedded JSON, which encodes
     # album links as JSON strings rather than HTML anchors.
-    if not parser.rows:
+    if not parser.rows and allowed_host in ('www.iq.com','iq.com'):
         decoded=html.unescape(page).replace('\\\\/','/').replace('\\u002F','/')
         for match in re.finditer(r'(?:https?:)?//(?:www\\.)?iq\\.com/album/[^\\s"<>\\\\]{6,200}',decoded):
             url=match.group(0).rstrip('.,;)')
@@ -409,9 +416,12 @@ def check_official_platforms(now, load=get):
                     errors.append(f'{urllib.parse.urlparse(source_url).path}: {source_error}')
             if not links:raise ValueError('; '.join(errors) or 'No official title links')
             if platform=='HBO Max':
-                links=[row for row in links if row['sourceUrl'].split('?')[0].rstrip('/')!=url and
-                    not re.fullmatch(r'(?:電影|劇集與節目|首頁|登入|會員|Movies|Series|Home)',row['title'],re.I)]
+                links=[row for row in links if re.search(r'/tw/zh/(?:series|show|title|detail)/[^/]+',urllib.parse.urlparse(row['sourceUrl']).path)
+                    and not re.fullmatch(r'(電影|劇集與節目|品牌|親子|探索內容|公司資訊|首頁|登入|會員|Movies|Series|Home)(?:\\1)?',row['title'],re.I)]
                 if not links:raise ValueError('Only navigation links found; no verified HBO series titles')
+            if platform=='愛奇藝':
+                links=[row for row in links if not re.search(r'配音版|粵語版',row['title'])]
+            if not links:raise ValueError('No usable official title links')
             checks.append({'platform':platform,'url':checked_url,'status':'success','checkedAt':stamp,'titleCount':len(links)})
             for row in links:
                 if platform=='愛奇藝' and ('配音版' in row['title'] or '粵語版' in row['title']):continue
@@ -482,6 +492,29 @@ def discover(previous, now, load=get):
     platform_checks,platform_updates=check_official_platforms(now,load)
     result['platformChecks']=platform_checks
     result['platformUpdates']=platform_updates
+    # Monthly release news is a separate evidence queue, never a verified premiere.
+    result['releaseNews']=[]
+    for platform in ('WeTV','愛奇藝','騰訊視頻','優酷','芒果TV','Netflix','HBO Max'):
+        query=f'{platform} {now.year}年{now.month}月 (新劇 OR 片單 OR 首播 OR 上架) when:14d'
+        url='https://news.google.com/rss/search?'+urllib.parse.urlencode({'q':query,'hl':'zh-TW','gl':'TW','ceid':'TW:zh-Hant'})
+        try:
+            root=ET.fromstring(load(url))
+            if root.tag!='rss' or root.find('channel') is None:raise ValueError('Invalid RSS')
+            count=0
+            for story in root.findall('./channel/item'):
+                headline=story.findtext('title') or ''
+                link=story.findtext('link') or ''
+                try: published=email.utils.parsedate_to_datetime(story.findtext('pubDate') or '').astimezone(TZ)
+                except (ValueError,TypeError):continue
+                if not now-dt.timedelta(days=14)<=published<=now or not link.startswith('https://'):continue
+                if platform.lower() not in headline.lower():continue
+                if not re.search(r'新劇|片單|首播|上架|定檔',headline):continue
+                result['releaseNews'].append({'platform':platform,'headline':headline,'sourceUrl':link,'source':story.findtext('source') or '公開新聞','publishedAt':published.isoformat(timespec='seconds'),'status':'待核實作品及日期'})
+                count+=1
+                if count>=8:break
+            result['sources'].append({'url':url,'platform':platform,'kind':'release-news','status':'success','checkedAt':stamp,'titleCount':count})
+        except Exception as exc:
+            result['sources'].append({'url':url,'platform':platform,'kind':'release-news','status':'error','checkedAt':stamp,'error':str(exc)[:180]})
     result['platformChecks'].append({'platform':'芒果TV','url':MANGO_URL,'status':next((x['status'] for x in result['sources'] if x['url']==MANGO_URL),'error'),'checkedAt':stamp,'titleCount':len(mango) if any(x['url']==MANGO_URL and x['status']=='success' for x in result['sources']) else 0})
     for kind in KINDS:
         query = kind + ' (新劇 OR 新上架 OR 開播 OR 首播 OR 定檔) (Netflix OR Disney OR HBO OR 愛奇藝 OR 騰訊 OR WeTV OR 芒果TV) when:7d'
@@ -509,6 +542,7 @@ def discover(previous, now, load=get):
         except Exception as exc:
             result['sources'].append({'url': url, 'type': kind, 'status': 'error', 'checkedAt': stamp, 'error': str(exc)[:180]})
     result['candidates'] = classify_candidates(result['candidates'])
+    result['platformStatus']='success' if all(x['status']=='success' for x in result['platformChecks']) else 'partial'
     result['lastSuccessfulAt'] = stamp if result['sources'] and all(s['status'] == 'success' for s in result['sources']) else previous.get('lastSuccessfulAt')
     result['status'] = 'success' if result['lastSuccessfulAt'] == stamp else 'partial' if any(s['status'] == 'success' for s in result['sources']) else 'failed'
     return result
