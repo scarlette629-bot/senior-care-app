@@ -566,6 +566,52 @@ def discover(previous, now, load=get):
     return result
 
 
+
+def build_release_candidates(rows, recommendations=()):
+    """Expose title-level leads from monthly platform sources without treating them as verified releases."""
+    known={}
+    for item in recommendations:
+        if item.get('verified') is True and item.get('type') in KINDS:
+            for title in [item.get('title'), *item.get('aliases', [])]:
+                if title: known[title]=item['type']
+    category_patterns=(
+        ('陸劇',r'陸劇|中國大陸|中國劇|國產劇|国产剧'),
+        ('韓劇',r'韓劇|韓國劇|韓劇'),
+        ('台劇',r'台劇|臺劇|台灣影集|臺灣影集'),
+        ('日劇',r'日劇|日本影集'),
+        ('歐美劇',r'歐美劇|美劇|英劇|歐美影集'),
+        ('綜藝',r'綜藝|真人秀|實境節目'),
+    )
+    result=[]
+    seen=set()
+    for row in rows or []:
+        headline=row.get('headline') or ''
+        titles=re.findall(r'《([^》]{2,40})》',headline)
+        if not titles:
+            titles=[None]
+        for title in titles:
+            kind=known.get(title) if title else None
+            if not kind:
+                for label,pattern in category_patterns:
+                    if re.search(pattern,headline,re.I):
+                        kind=label
+                        break
+            key=((title or headline).strip(),row.get('platform',''))
+            if key in seen:continue
+            seen.add(key)
+            result.append({
+                'title':title,
+                'type':kind or '待分類',
+                'platform':row.get('platform',''),
+                'headline':headline,
+                'source':row.get('source','公開片單來源'),
+                'sourceUrl':row.get('sourceUrl',''),
+                'publishedAt':row.get('publishedAt',''),
+                'status':'平台片單／新聞線索，尚未核實作品類型及台灣上架日期',
+                'verified':False,
+            })
+    return result
+
 def merge(feed, discovery, now, reviewed=None):
     manual = [x for x in feed.get('recommendations', []) if not x.get('autoDiscovered')]
     recent_path=Path(__file__).resolve().parents[1]/'data/series-recent-reviewed.json'
@@ -582,6 +628,7 @@ def merge(feed, discovery, now, reviewed=None):
     feed['recommendations'] = [apply_release_evidence(item,evidence.get(item['id'].removeprefix('netflix-auto-'))) for item in manual + auto]
     feed['seriesDiscovery'] = {k: v for k, v in discovery.items() if k != 'verified'}
     feed['seriesDiscovery']['candidates'] = classify_candidates(discovery.get('candidates', []))
+    feed['seriesDiscovery']['releaseCandidates'] = build_release_candidates(discovery.get('releaseNews', []), feed['recommendations'])
     feed['seriesDiscovery']['verifiedCount'] = len(auto)
     old_keys={(x.get('title'),x.get('platform')) for x in feed.get('seriesDiscoveryLastSnapshot', [])}
     current_snapshot=[{'title':x.get('title'),'platform':x.get('platform'),'type':x.get('type')} for x in auto]
