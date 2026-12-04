@@ -159,7 +159,7 @@ test('monthly platform sources are surfaced as unverified leads, not promoted to
    {title:'已核實陸劇',type:'陸劇',platform:'WeTV',sourceUrl:'https://example.com/duplicate',publishedAt:'2026-12-03T12:00:00+08:00'}
   ]}};
  const leads=selectPlatformReleaseLeads(feed,['陸劇'],now);
- assert.deepEqual(leads.map(x=>x.title),['新陸劇線索','已核實陸劇']);
+ assert.deepEqual(leads.map(x=>x.title),['新陸劇線索']);
  assert.ok(leads.every(x=>x.verified===false));
  assert.deepEqual(selectPlatformReleaseLeads(feed,['韓劇'],now).map(x=>x.title),['韓劇線索']);
 });
