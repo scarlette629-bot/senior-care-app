@@ -609,7 +609,8 @@ def build_release_candidates(rows, recommendations=()):
                     if re.search(pattern,context,re.I):
                         kind=label
                         break
-            key=((title or headline).strip(),row.get('platform',''))
+            canonical='哈利波特' if title and title.startswith('哈利波特') else title
+            key=((canonical or headline).strip(),row.get('platform',''))
             if key in seen:continue
             seen.add(key)
             result.append({
