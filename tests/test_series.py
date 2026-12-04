@@ -100,7 +100,7 @@ class PlatformReleaseLeadTests(unittest.TestCase):
             {'platform':'WeTV','headline':'WeTV 12月上架推薦','source':'新聞','sourceUrl':'https://example.com/wetv','publishedAt':'2026-12-03T12:00:00+08:00'},
         ]
         leads=s.build_release_candidates(rows,[])
-        self.assertEqual([x['title'] for x in leads],['夢響年代','信號','信號'])
+        self.assertEqual([x['title'] for x in leads],['夢響年代','信號',None])
         self.assertEqual(leads[0]['type'],'待分類')
         self.assertFalse(leads[0]['verified'])
         self.assertEqual(leads[-1]['platform'],'WeTV')
