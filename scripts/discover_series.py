@@ -26,9 +26,20 @@ def classify_candidates(items):
     result = []
     for item in items:
         title = item.get('title')
-        kind = TITLE_KINDS.get(title, item.get('type'))
+        known = {**TITLE_KINDS}
+        reviewed_path = Path(__file__).resolve().parents[1]/'data/series-recent-reviewed.json'
+        if reviewed_path.exists():
+            for row in json.loads(reviewed_path.read_text()):
+                if row.get('verified') is True and row.get('type') in KINDS:
+                    for name in [row.get('title'), *row.get('aliases', [])]:
+                        if name: known[name] = row['type']
+        kind = known.get(title, item.get('type'))
         headline = item.get('headline') or ''
-        if kind == '台劇' and not (
+        # A clearly identified mainland title overrides the search category,
+        # but a mixed-country headline alone cannot establish origin.
+        if title not in known and re.search(r'陸劇|國產劇|中国大陆|中國大陸', headline) and not re.search(r'韓劇|韓國|日劇|泰劇|港劇|台劇|臺劇|歐美劇', headline) and '《'+str(title)+'》' in headline:
+            kind = '陸劇'
+        if kind == '台劇' and title not in known and not (
             item.get('originVerified') is True
             and item.get('originCountry') in ('TW', 'Taiwan', '台灣', '臺灣')
         ) and not (
@@ -37,6 +48,8 @@ def classify_candidates(items):
             and '《' + str(title) + '》' in headline
         ):
             # Preserve the lead as uncategorized rather than falsely claiming 台劇.
+            kind = '待核對'
+        if kind == '陸劇' and title not in known and re.search(r'韓劇|韓國|日劇|泰劇|港劇|台劇|臺劇|歐美劇', headline):
             kind = '待核對'
         result.append({**item, 'type': kind,
                        'aliases': ['穀雨'] if title == '谷雨' else item.get('aliases', [])})
