@@ -155,6 +155,7 @@ test('monthly platform sources are surfaced as unverified leads, not promoted to
   seriesDiscovery:{releaseCandidates:[
    {title:'新陸劇線索',type:'陸劇',platform:'WeTV',headline:'WeTV 12月新劇《新陸劇線索》',sourceUrl:'https://example.com/wetv',publishedAt:'2026-12-03T12:00:00+08:00',verified:false},
    {title:'韓劇線索',type:'韓劇',platform:'Netflix',headline:'Netflix 12月片單《韓劇線索》',sourceUrl:'https://example.com/netflix',publishedAt:'2026-12-03T12:00:00+08:00',verified:false},
+   {title:'沙丘',type:'待分類',platform:'Netflix',headline:'GQ片單：《沙丘》與《國寶》影集電影看不完',sourceUrl:'https://example.com/movie',publishedAt:'2026-12-03T12:30:00+08:00',verified:false},
    {title:'過期線索',type:'陸劇',platform:'優酷',sourceUrl:'https://example.com/old',publishedAt:'2026-10-01T12:00:00+08:00'},
    {title:'已核實陸劇',type:'陸劇',platform:'WeTV',sourceUrl:'https://example.com/duplicate',publishedAt:'2026-12-03T12:00:00+08:00'}
   ]}};
