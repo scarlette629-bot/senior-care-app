@@ -121,7 +121,7 @@ jobs:
           grep -q 'chinaPriority.map' "$RUNNER_TEMP/wecare-v106-source/src/App.jsx"
           grep -q 'chinaRemaining.map' "$RUNNER_TEMP/wecare-v106-source/src/App.jsx"
           grep -q 'selectPlatformReleaseLeads' "$RUNNER_TEMP/wecare-v106-source/src/App.jsx"
-          grep -q '新增平台片源線索' "$RUNNER_TEMP/wecare-v106-source/src/App.jsx"
+          grep -q '新增平台片單來源線索' "$RUNNER_TEMP/wecare-v106-source/src/App.jsx"
           grep -q 'HBO Max' "$RUNNER_TEMP/wecare-v106-source/src/App.jsx"
           grep -q '立即重新讀取陸劇資料' "$RUNNER_TEMP/wecare-v106-source/src/App.jsx"
           test -s "$RUNNER_TEMP/wecare-v106-source/public/weekly-hot-history.json"
