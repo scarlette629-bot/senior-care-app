@@ -98,6 +98,7 @@ class PlatformReleaseLeadTests(unittest.TestCase):
             {'platform':'Netflix','headline':'Netflix 12月韓劇片單：《夢響年代》年度新劇壓軸登場','source':'新聞','sourceUrl':'https://example.com/netflix','publishedAt':'2026-12-03T10:00:00+08:00'},
             {'platform':'HBO Max','headline':'HBO Max新片單：《信號》第2季回歸','source':'新聞','sourceUrl':'https://example.com/hbo','publishedAt':'2026-12-03T11:00:00+08:00'},
             {'platform':'WeTV','headline':'WeTV 12月新劇影集推薦','source':'新聞','sourceUrl':'https://example.com/wetv','publishedAt':'2026-12-03T12:00:00+08:00'},
+            {'platform':'Netflix','headline':'GQ片單：《沙丘》與《國寶》影集電影看不完','source':'新聞','sourceUrl':'https://example.com/gq','publishedAt':'2026-12-03T13:00:00+08:00'},
         ]
         leads=s.build_release_candidates(rows,[])
         self.assertEqual([x['title'] for x in leads],['夢響年代','信號',None])
