@@ -18,12 +18,18 @@ export function isTaiwanDramaCandidate(item) {
     && !/韓劇|韓星|韓國|韓幣|港劇|台慶劇|TVB|陸劇|中國大陸/.test(headline)
     && headline.includes('《'+item.title+'》');
 }
+// Scheduled titles remain separate until their premiere is confirmed.
+export function selectUpcomingSeries(feed,filter='mine',interests=[],now=Date.now()) {
+  const today=new Date(now+8*3600000).toISOString().slice(0,10);
+  const seen=new Set();
+  return (feed?.recommendations||[]).filter(x=>x?.verified===true&&x.title&&x.platform&&x.description&&interests.includes(x.type)&&(!interests.includes(filter)||x.type===filter)&&!isDubbedEdition(x)&&freshSeries(x,now)&&/^https:\/\//.test(x.releaseSourceUrl||x.url||'')&&(x.releaseStatus==='upcoming'||(x.releasePrecision==='day'&&x.releaseDate>today))).sort((a,b)=>String(a.releaseDate||'9999').localeCompare(String(b.releaseDate||'9999'))).filter(x=>{const key=x.title.normalize('NFKC').replace(/\s/g,'')+'|'+x.platform;if(seen.has(key))return false;seen.add(key);return true;});
+}
 export function selectDailySeries(feed, filter='mine', interests=[], now=Date.now()) {
   const eligible=(feed?.recommendations||[]).filter(x=>interests.includes(x?.type)&&x?.verified===true&&x.title&&!isDubbedEdition(x)&&x.platform&&x.description&&freshSeries(x,now)&&dailySeriesEligible(x,now));
   const unique=new Map();
   for(const item of eligible){const titleKey=item.title.normalize('NFKC').replace(/\s/g,'').toLowerCase();const key=item.type==='陸劇'?titleKey+'|'+item.platform:titleKey;if(!unique.has(key)||item.platform==='SBS')unique.set(key,item);}
   const all=[...unique.values()];
-  const knownTitles=new Set(all.flatMap(item=>[item.title,...(item.aliases||[])]).map(title=>title.normalize("NFKC").replace(/\s/g,"").toLowerCase()));
+  const knownTitles=new Set([...all,...selectUpcomingSeries(feed,filter,interests,now)].flatMap(item=>[item.title,...(item.aliases||[])]).map(title=>title.normalize("NFKC").replace(/\s/g,"").toLowerCase()));
   const matches=x=>interests.includes(x.type)&&(!interests.includes(filter)||x.type===filter);
   const ranked=all.filter(matches).sort((a,b)=>{
     // An official dated premiere takes priority over catalogue-only titles.
@@ -46,7 +52,7 @@ export function selectDailySeries(feed, filter='mine', interests=[], now=Date.no
   const platformGroups=[...grouped].map(([platform,items])=>({platform,items}));
   const items=platformGroups.flatMap(group=>group.items);
   const candidateMap=new Map();
-  const typeByTitle=new Map((feed?.recommendations||[]).map(x=>[x.title,x.type]));
+  const typeByTitle=new Map((feed?.recommendations||[]).filter(x=>x.verified===true).flatMap(x=>[x.title,...(x.aliases||[])].map(t=>[t,x.type])));
   typeByTitle.set('尚公主','陸劇');
   typeByTitle.set('小城良方','陸劇');
   typeByTitle.set('嫁金釵','陸劇');
@@ -70,6 +76,7 @@ export function recentPremiere(item,now=Date.now()) {
 }
 // Unknown premiere dates stay visible; never use the check time as a release date.
 export function dailySeriesEligible(item, now=Date.now()) {
+  if(item?.releaseStatus==='upcoming')return false;
   const raw=item?.type==='綜藝'&&item.latestEpisodeDate ? item.latestEpisodeDate : item?.releaseDate;
   const today=new Date(now+8*3600000).toISOString().slice(0,10);
   if(/^\d{4}-\d{2}-\d{2}$/.test(raw||'')) {
