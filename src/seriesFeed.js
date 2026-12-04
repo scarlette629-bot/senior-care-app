@@ -54,7 +54,8 @@ export function selectPlatformReleaseLeads(feed,interests=[],now=Date.now()) {
     if(!type)type=categoryPatterns.find(([,pattern])=>pattern.test(context))?.[0]||row.type||'待分類';
     if(!title&&!seriesCue.test(headline))continue;
     if(type!=='待分類'&&!interests.includes(type))continue;
-    const key=String(title||headline).normalize('NFKC').replace(/\s/g,'')+'|'+String(row.platform||'');
+    const canonical=title&&title.startsWith('哈利波特')?'哈利波特':title;
+    const key=String(canonical||headline).normalize('NFKC').replace(/\s/g,'')+'|'+String(row.platform||'');
     if(seen.has(key))continue;
     seen.add(key);
     out.push({...row,type,verified:false});
