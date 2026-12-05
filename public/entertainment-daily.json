@@ -4626,15 +4626,15 @@
   "weeklyHot": {
     "weekStart": "2026-11-30",
     "weekEnd": "2026-12-06",
-    "checkedAt": "2026-12-05T11:11:14+08:00",
-    "updatedAt": "2026-12-05T11:11:14+08:00",
-    "lastSuccessfulAt": "2026-12-05T11:11:14+08:00",
+    "checkedAt": "2026-12-05T15:40:43+08:00",
+    "updatedAt": "2026-12-05T15:40:43+08:00",
+    "lastSuccessfulAt": "2026-12-05T15:40:43+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-05T11:11:14+08:00",
+        "checkedAt": "2026-12-05T15:40:43+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -4648,7 +4648,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-05T11:11:14+08:00",
+        "checkedAt": "2026-12-05T15:40:43+08:00",
         "itemCount": 5,
         "provider": "Google News",
         "attempts": [
@@ -4662,7 +4662,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-05T11:11:14+08:00",
+        "checkedAt": "2026-12-05T15:40:43+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -4677,6 +4677,17 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
+      {
+        "id": "weekly-7851025a438360d9",
+        "title": "2026聖誕片單推介｜Disney+獨家直播AAA盛典、Jisoo 亮相新綜藝 - HK01",
+        "type": "綜藝",
+        "source": "HK01",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQMEhveTJHRHpSbEtMNVVObkptSGl3Z3NuZUIwQXFPNkRIS3AxOTk5VHdyRGtMWXBWZUdLVERVM19FaEYxSk5PNGtCalNSVlM1UHhVOHl5bV9pZC01ai1xRlh6WmNQaWpuMFFQYWtIbWM1c1BMNEIySlFCLVdQOFVEY2ZfdC1va0diRVlIRWVaRDdaUDVqdjd0RHlnRzRiN2FUbUhnR25DWG42bnY5ODExdXRDY3pwcXdhVkc4YzZ0dGo4UTM4Um83QllEekptektCZG5HTXY2R1RpSkM5QmlpRXVvbXRwZVFxdHl5Z09QbG1EaDdubW9maFl2UExIT0dCR3Y1U3hES1A5S1MwclFQSV9FMmpqd01ZcmczOGZDR05Sb1FoU0NKdGpfVXZLVHVvOFVnZnBGZ21HRTFoTE5iZ2RGeC1kVC1wSHpFRTlTc0lqRzNvVFppcmNPNW1DQ0E?oc=5",
+        "observedAt": "2026-12-05T10:00:44+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
       {
         "id": "weekly-b1da064365175011",
         "title": "Netflix台劇《我們的藍調時光》好看嗎？與韓版差異解析周渝民最帥大叔賣內衣、修電扇超接地氣！ - Yahoo新聞",
@@ -4793,17 +4804,6 @@
         "type": "綜藝",
         "source": "網路溫度計 DailyView",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xNE16Y0h1RVB5NFVrWFlZVkE4SUs5bUtaYVZjZ3MzSXJtNFVramZULUpTRUpfV0RiRWVHc1FSN1pCOFY1anlBTW91UlU2VkU?oc=5",
-        "observedAt": "2026-12-01T16:00:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-849ac4f6e3cdcafa",
-        "title": "《綜藝大集合》紅到國外！美國鐵粉直奔現場見胡瓜 霸氣加碼「這金額」紅包送藝人 - Yahoo新聞",
-        "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMinANBVV95cUxQdG9oa2xVOG1hajd3aHltendBQlYwbGFRRmNCMzhTbllmZndMRjg1YWw3NDV1SUNmWGNVWi1aa011QmlNem9lOW1COHlmeGZKd3Z6enU5UDFIaWR3VVI5YnRuNl9SdXVhYktLb0w4b0N4eU5uekU3TlJreWxGVzc2OWFwMXhSY3N6YThPdU5RZWhZM3dXNVRQcnFuX1hnYjNoOU9KUGEwaFpwMkxsdzdRbm5iOWVIZ1V2LU9OZWZWWXA5VV9LOXk2XzRHNDdDYjVmM050RXNNV09MYUU5enQ2bjdYblVFZ3hrWnFXZDdvR0JadmNyVTBIMlpzdEFhckZRa0x6YUhzNmlWZ19vak0xdnhQdDRPVlV4U2RMdEIyWmdnVzM3NFZnYko3TG00RmtBVzRJR3ZGcGU4WlNTUWw2UGVjNnVhd2MyaFZsZ0NvNFNsNmlKZUdkOWhTb0c3NE9DNHpvamdjLTdRTmpRUVVmQU9kVV81MHhJbU9ieVNKVlhIdzhrbHhheVN0a2Z2OEZzbTZKNFYzQlVYTWF2?oc=5",
         "observedAt": "2026-12-01T16:00:00+08:00",
         "isWeiboMention": false,
         "verified": false,
