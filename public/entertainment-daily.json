@@ -4591,17 +4591,17 @@
     }
   ],
   "weeklyHot": {
-    "weekStart": "2026-11-30",
-    "weekEnd": "2026-12-06",
-    "checkedAt": "2026-12-06T15:27:11+08:00",
-    "updatedAt": "2026-12-06T15:27:11+08:00",
-    "lastSuccessfulAt": "2026-12-06T15:27:11+08:00",
+    "weekStart": "2026-12-07",
+    "weekEnd": "2026-12-13",
+    "checkedAt": "2026-12-07T02:43:18+08:00",
+    "updatedAt": "2026-12-07T02:43:18+08:00",
+    "lastSuccessfulAt": "2026-12-07T02:43:18+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-06T15:27:11+08:00",
+        "checkedAt": "2026-12-07T02:43:18+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -4615,8 +4615,8 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-06T15:27:11+08:00",
-        "itemCount": 7,
+        "checkedAt": "2026-12-07T02:43:18+08:00",
+        "itemCount": 0,
         "provider": "Google News",
         "attempts": [
           {
@@ -4629,8 +4629,8 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-06T15:27:11+08:00",
-        "itemCount": 8,
+        "checkedAt": "2026-12-07T02:43:18+08:00",
+        "itemCount": 0,
         "provider": "Google News",
         "attempts": [
           {
@@ -4643,173 +4643,7 @@
     ],
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
-    "items": [
-      {
-        "id": "weekly-84df4ae4b959fe37",
-        "title": "Netflix 韓國實境綜藝《黑白大廚 2》冠軍崔康祿的烹煮哲學：誠實料理，品嘗人生百味 - 迷誠品",
-        "type": "綜藝",
-        "source": "迷誠品",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wU0ZoM0piaURNLUFGcExGTkF2VFREZmtPSGVsd01IT0ZGLXhYU0hselZkSDFSSVU5SWhIUEN0bGI4LWRabVZUaV9PcmNnR2l5LUF0N05rUkNRdm5MMFY0?oc=5",
-        "observedAt": "2026-12-06T02:43:03+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-63afc115991402ac",
-        "title": "台劇升級新契機！Netflix攜手創作者解析「職人劇」提升影視產業兩大關鍵 - Zeek玩家誌",
-        "type": "台劇",
-        "source": "Zeek玩家誌",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RaGVtSTc0eWJPNjVrdXFZeE5qQVZJTjBuZklsc0hlMExHMHY2aUNVaVl4WmRNcjhMVDZrYjVMTHREMWtDRVo5Ty1NVEJRTnBkaWc?oc=5",
-        "observedAt": "2026-12-05T21:20:55+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-e22338c95e180f86",
-        "title": "台劇《微醺大飯店》好看嗎？8大亮點：李國毅、邵雨薇捲入港都愛恨情仇，「她」穿越改寫眾人命運？ - ELLE",
-        "type": "台劇",
-        "source": "ELLE",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMnBaaWthX2NGLUg4X1QzRHZueVpVXy1vXzJJVnFrZ3ZpUnhiUzNNSkk5d3FIUVZQSFBMTkNWcVFxS0pLd0NJOFM3QUI4bTlYVXpHUjh4NkFfdnE5WkY0TG1QSFdRS25DR3BKQzRMQ2ViR21Hb2tOVnFLZnFROC11bkJn?oc=5",
-        "observedAt": "2026-12-05T14:12:24+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-b1da064365175011",
-        "title": "Netflix台劇《我們的藍調時光》好看嗎？與韓版差異解析周渝民最帥大叔賣內衣、修電扇超接地氣！ - Yahoo新聞",
-        "type": "台劇",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiygRBVV95cUxNRU5LT0tfOE9tdDhQN1hhSk10a3BmRDlNNnJ3Qjl3NzV1YktUUTFjOWR5WVd4VzR5QXFLR3FVcXZYOEIwRUJIcm5POExmUTVlbEhJVGJXUHdpVy01Um93UjZUZll0X1h4anpBeTdkOUpyd1R1TWNRdWdvZHU5bnNRelFsSE5KTzhyLUhlb0dzbXg3blNmQURma2ZFYmxYaWF4ZDdJVnkxQ1B1Y2ZNQ3h2UWkxSnlpbXROeUJpZDE2ZzZydWFoNkt6dmdYcXl3RGZ1cC01Z295aXlueVppTmd0MGpYeEhIam1NZDJDUnpuanF1V012R1Z5UXI2SHhGYXpIUDJHZzdYclhQX3BFLWJlbWhYUFVsMXRFNGp1TFIydnJzTzh0U2Z4cmdaZ2hWSUtta0V0NHF5ckhQZld2V0ZRTFRyNy16T2EwWjh0YkJGQm1qZ085VTM3ZGFKazR0OVNkaEYtU0dDVzVOcEpLLXBGRXcwWDFqZ2l5N0pINjhDN3lGTzJtUUhiM3BaODJjemNoLVVETlVNZnYzVFJwNHRmUXJmWE5ybmFqdWpISlZ5UGlZVk00MW01Y1Z2NFVGSmtQenNYT2paSHlNb2xnRVd4X1VPakNpaGZDOUUtWWdBOVlSTjZTV2RIQ0c1eTktcUpFd3ZEOFhjQmp3NVdLdDFzaHljWGlfcHJoMG9vdnNNRE1mZFFJcWtZTWNyejJ1UDhoemRuSEtUR29rWWpFSG9DYVZBYlJZbU9FQzN4N1V3YlpQUHp4MGx1bTR3?oc=5",
-        "observedAt": "2026-12-04T16:13:46+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-7f3986ddf3c69888",
-        "title": "羅PD全新旅遊綜藝開播即登收視冠軍！三組跨世代好友共85 年交情掀熱話 - 巴士的報",
-        "type": "綜藝",
-        "source": "巴士的報",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPSXRVb29uSE94bzRpS0VwLTdMdWFTaDloNHRTR19VUnc5b1Fkd1FfSk55Y2RuM2x1aEZ3RHhrT1kxMjNJQWYtM0R2NUVQNUNHaVV2Z1VmOUtrNXFEVFpEZHkzS2oyRF92cFdFclROU2NiUmI1ck9qUXJ5YThQcVNkS3pLaVl2STNMRnFUODE3Vmt5WlNsZkFZUEhtcmdKX2F4bng2WlZhdU9hLXBsblNpVlZKMFBuWGJDdG43ZEs0Zk85bC1mRlV4YVdnOWY4SDV1Tm84eTZrTUNCS0phY21vMEpBaldfMFNIdUpUMU5SM0VURXNiVnNJSlFfaElfRXJCclZGbFNBelQxUWhEbnR6ck1Da3VyNXJxX244ZWJrSkJjMEFRZmt3OC1vZG9MNWdqRXhNMWV5d3hmbndYanFWQ0V3WjVhMWFpd0ZHeWJNNVBpbll5RW1jUGkyNG5aYm1lclh2NmNNQmdFSHpidm5SZg?oc=5",
-        "observedAt": "2026-12-04T15:30:47+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-5f8fcdda98e168df",
-        "title": "新台韓實境綜藝節目登場！千千揭宋智孝「私下真面目」 驚人暖舉曝 - Yahoo新聞",
-        "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQem81dUs0andZc3h0SExJMDNOU3hUSHhUS1gtWS1kUTNTTXFtYldDV25aeXJwdTVyYjNDTzIybllBOC1YaGd3bnJia2dqQlNYZzR2U3dIZ3BOUldJNEppQmd5OFc5V2JRNVBFZVl2Y19rMm11dlNDNXVpOW1BcHdTNmg0dDBoMkV2c2dfczJjUm8zUFFWWF9MSGpyQ1ZhQTZJYV9XX1VORzBfbUhSSjB5c2o0YktIQ3Facko3M1ozVF9NdXJCTjBJOHpwU1pYbHFsMnd3ZnJTVU1hYXpXckdSV2c3ZE9GVkVaLUJ1d2JDcl8xbHBEMmFuR0lRSjIyTm0xeF8xcWgzOGVIcGpUbW5WZlhjLTRZMmhIT29xbnZabS1WYjBGa0tzVGpmWERWaWNMbG5ULWVnTDJzVFpmQUdsM0pZWTdsMkp0VlJRZ2RFZzVIYm13dE9YYnNKLWZfNEJISk5lOC1vYkEzQXZXYlNXQjZVN2pWeE5LVUZ2eUtwbmRxV3FHTG1ZQzRoRFZ2ZjBST2RsMlhsZ3djWlU?oc=5",
-        "observedAt": "2026-12-04T15:19:47+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-6d8300441fcc5b76",
-        "title": "錢國維不談金融聊台劇 細數長子新戲進度 - 財訊",
-        "type": "台劇",
-        "source": "財訊",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnOHcwUjMyVUduVXhKSGYxNVdMYXFiT0lsX0JiaWtCNDBQTW1mM09Lb0RpSlRUVlV2VDN0aFk0ZnRGYzJTRm1PbU0xZjlqVTYwVTg2OFNaS3FNUENOeUZVY1B3Rk9pTl9mX0pNal9qbjBBak9IWnBSSDEwUQ?oc=5",
-        "observedAt": "2026-12-03T17:10:15+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-2c3ee034c5891c64",
-        "title": "《綜藝一級棒》擦身金鐘獎！ 康康不忍質問評審「真實對話流出」 - 中時新聞網",
-        "type": "綜藝",
-        "source": "中時新聞網",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03MExYX1VsNURMTlAtYmZwZ28wbE9vZTdYWWFnZmd3YWprcE1XaEdUUFhrV0ZCaDRmV2o0S1NwZlpaRVVhQzhRRU5uVEc0cXZtcF9ueWh2dTd6NENiaTZhR2xrNVJCWnZsLTdNQ0l3?oc=5",
-        "observedAt": "2026-12-03T12:12:10+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-15d927e0c61e6e18",
-        "title": "陳意涵《新手上路》楊謹華《急診室的奇蹟》都輸了！台灣人近期最愛戲劇TOP10：奇幻宮廷劇逆襲奪冠、 看一集就淪陷 - 風傳媒",
-        "type": "台劇",
-        "source": "風傳媒",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXeGtGMW1WQzBZY0kzTWRlVjByTEZ5bHJOZlVJYjdHRGJ1eWJMVVJaSTBtYkhMamQzbHo5V3Jod2Y0VGptRnpkNjFhdmNhTmdB?oc=5",
-        "observedAt": "2026-12-03T10:30:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-0d1fd7f54d4abef2",
-        "title": "討論牆 | 陳亞蘭推歌仔戲實境綜藝節目(圖) - LINE TODAY",
-        "type": "綜藝",
-        "source": "LINE TODAY",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByN1phaGgySVBiNi1SUWNjYXJVS3NxME9TbzJkb01mQ3VhdnVSZFJpMnp0NDdSQW92NkFMbEMtanptV21RWUdueTVESEJraFgySFBqOUtoTmpoRWlHMnZTaGs3dDA?oc=5",
-        "observedAt": "2026-12-02T23:19:05+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-5d61949b2bf1547b",
-        "title": "《急診室的奇蹟》追完了？盤點7部醫生作家神作台劇，從《白色巨塔》到《暴走女外科》20年間部部精采！ - udn 女子漾",
-        "type": "台劇",
-        "source": "udn 女子漾",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SWHczZkVtY3hrU3J5Nm1heXZURjNMWTJ2RWxHN0laMmRnOUZDVDUwS2lrMVE0bE9NNWJ1cU1ocXBpcTFvUzQ3Sk01eEkzQ2p6cF9zTmpYMlBuZ3c10gFiQVVfeXFMTm5weDRtek1sb2VRN1BfLWt5WkZVSkZKLTNLcUh5X0hvYVZhN3RiZTV2aDFDU3RGdnJSV2FsWlduT2pRclY3RHRXRHpWUFE0aU5EVUZOTkE0WTN0bFRPVURyMUE?oc=5",
-        "observedAt": "2026-12-02T13:49:52+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-ed874909fa71a3ef",
-        "title": "憲哥喊捐2千萬拱參選 沈玉琳稱綜藝人生較快活「兩千萬我也有啦 」 - 噓！星聞",
-        "type": "綜藝",
-        "source": "噓！星聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yZmNRakZrTGlubHlZMl9SazkyQmhHekVuTnhSZU9JZXRUd1pkZURRemVGX2JZVUdxYzlxWlJidTBScWtQR0ZVTHJvcXhtcGIyRHBUbGlYMm5oQQ?oc=5",
-        "observedAt": "2026-12-01T19:36:43+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-c595d2237b441057",
-        "title": "哪些台劇有大尺度情慾場面？12部火辣性愛重口味台劇盤點，《人浮於愛》禁忌偷情、《今夜一起為愛鼓掌》 - Cosmopolitan",
-        "type": "台劇",
-        "source": "Cosmopolitan",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWVyWWRGU09KQmxkTUhBRHROcUJqeS1SekNPVG9jVmZvclZXZzNyMHFMLVVGbERhZjVoZHFVMVBmaFczbDRaU3FWLXNuSFlrM0liZjlRTldnNGFMUzNZNkFadkI3LVB5eVFUMVM1ZGxPYlhfdGF0dVlfYmt3WFZCNw?oc=5",
-        "observedAt": "2026-12-01T16:00:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-9b0aac6f9a28baa9",
-        "title": "世界的形狀｜台灣綜藝｜娛樂｜口碑聲量排行 - 網路溫度計 DailyView",
-        "type": "綜藝",
-        "source": "網路溫度計 DailyView",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xNE16Y0h1RVB5NFVrWFlZVkE4SUs5bUtaYVZjZ3MzSXJtNFVramZULUpTRUpfV0RiRWVHc1FSN1pCOFY1anlBTW91UlU2VkU?oc=5",
-        "observedAt": "2026-12-01T16:00:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-2120c44e83eb9fd7",
-        "title": "綜藝天王2度開刀宣布復出！回歸日期曝光 粉絲激動喊：終於等到了 - Yahoo新聞",
-        "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMinANBVV95cUxQcmZYakZyMTdzd3haSTRJUXBfNWlBdVhEekxxNVZuYVVhRnR0U214bnpUenhVaTJqdHBfbjB3T2VyOUxBbHRQMWp5ajdSeV92d2FNMnNzMlV3cGswS3JzU3VnT0FUd2p5MW1nelk2eE9ud1hlUlFGUE5RRXNPek93TTMwSzBGR1FST2ZQcFBlWWdWTTJ2Zjk1T1o5Tjl1NzBGNWw1bmlmd0ZXUUZ1d1BYdG5aMWxycHl4RXdnYXZjcnh0eGdZT0ZZMGxWUzRWbEM1Q0JhWk5IcDhnUXVsRGMzN0t5d0tkX1hYTmRacE5EUGY2RWtlOGxobXljNDBVYXgwUFRjaGkxZE1HLTlzOGxXb3VqaURTendOVEdhNElwNkpTZ19pWjRnRmcxN3RmXzhXTTdWSnRScFF0cl9rbEhqTi1sc1RISkdIM0dVUWZpU0JhUXp6NHp0a0dFQ1F2cUViMUJlcG1URG15RWhndHkxa3A5amNQR1B0aVY5eE8xanFGZ2hacTNLZmRxUWhoNlE5TTNLTTZ6QnU0azY0?oc=5",
-        "observedAt": "2026-12-01T15:04:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      }
-    ]
+    "items": []
   },
   "weeklyStreaming": {
     "weekStart": "2026-11-30",
