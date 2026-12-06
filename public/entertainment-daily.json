@@ -4593,15 +4593,15 @@
   "weeklyHot": {
     "weekStart": "2026-11-30",
     "weekEnd": "2026-12-06",
-    "checkedAt": "2026-12-06T10:50:16+08:00",
-    "updatedAt": "2026-12-06T10:50:16+08:00",
-    "lastSuccessfulAt": "2026-12-06T10:50:16+08:00",
+    "checkedAt": "2026-12-06T15:27:11+08:00",
+    "updatedAt": "2026-12-06T15:27:11+08:00",
+    "lastSuccessfulAt": "2026-12-06T15:27:11+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-06T10:50:16+08:00",
+        "checkedAt": "2026-12-06T15:27:11+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -4615,8 +4615,8 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-06T10:50:16+08:00",
-        "itemCount": 6,
+        "checkedAt": "2026-12-06T15:27:11+08:00",
+        "itemCount": 7,
         "provider": "Google News",
         "attempts": [
           {
@@ -4629,7 +4629,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-06T10:50:16+08:00",
+        "checkedAt": "2026-12-06T15:27:11+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -4673,17 +4673,6 @@
         "source": "ELLE",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMnBaaWthX2NGLUg4X1QzRHZueVpVXy1vXzJJVnFrZ3ZpUnhiUzNNSkk5d3FIUVZQSFBMTkNWcVFxS0pLd0NJOFM3QUI4bTlYVXpHUjh4NkFfdnE5WkY0TG1QSFdRS25DR3BKQzRMQ2ViR21Hb2tOVnFLZnFROC11bkJn?oc=5",
         "observedAt": "2026-12-05T14:12:24+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-7851025a438360d9",
-        "title": "2026聖誕片單推介｜Disney+獨家直播AAA盛典、Jisoo 亮相新綜藝 - 香港01",
-        "type": "綜藝",
-        "source": "香港01",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQMEhveTJHRHpSbEtMNVVObkptSGl3Z3NuZUIwQXFPNkRIS3AxOTk5VHdyRGtMWXBWZUdLVERVM19FaEYxSk5PNGtCalNSVlM1UHhVOHl5bV9pZC01ai1xRlh6WmNQaWpuMFFQYWtIbWM1c1BMNEIySlFCLVdQOFVEY2ZfdC1va0diRVlIRWVaRDdaUDVqdjd0RHlnRzRiN2FUbUhnR25DWG42bnY5ODExdXRDY3pwcXdhVkc4YzZ0dGo4UTM4Um83QllEekptektCZG5HTXY2R1RpSkM5QmlpRXVvbXRwZVFxdHl5Z09QbG1EaDdubW9maFl2UExIT0dCR3Y1U3hES1A5S1MwclFQSV9FMmpqd01ZcmczOGZDR05Sb1FoU0NKdGpfVXZLVHVvOFVnZnBGZ21HRTFoTE5iZ2RGeC1kVC1wSHpFRTlTc0lqRzNvVFppcmNPNW1DQ0E?oc=5",
-        "observedAt": "2026-12-05T10:00:44+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -4766,6 +4755,17 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
+        "id": "weekly-5d61949b2bf1547b",
+        "title": "《急診室的奇蹟》追完了？盤點7部醫生作家神作台劇，從《白色巨塔》到《暴走女外科》20年間部部精采！ - udn 女子漾",
+        "type": "台劇",
+        "source": "udn 女子漾",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SWHczZkVtY3hrU3J5Nm1heXZURjNMWTJ2RWxHN0laMmRnOUZDVDUwS2lrMVE0bE9NNWJ1cU1ocXBpcTFvUzQ3Sk01eEkzQ2p6cF9zTmpYMlBuZ3c10gFiQVVfeXFMTm5weDRtek1sb2VRN1BfLWt5WkZVSkZKLTNLcUh5X0hvYVZhN3RiZTV2aDFDU3RGdnJSV2FsWlduT2pRclY3RHRXRHpWUFE0aU5EVUZOTkE0WTN0bFRPVURyMUE?oc=5",
+        "observedAt": "2026-12-02T13:49:52+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-ed874909fa71a3ef",
         "title": "憲哥喊捐2千萬拱參選 沈玉琳稱綜藝人生較快活「兩千萬我也有啦 」 - 噓！星聞",
         "type": "綜藝",
@@ -4794,6 +4794,17 @@
         "source": "網路溫度計 DailyView",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xNE16Y0h1RVB5NFVrWFlZVkE4SUs5bUtaYVZjZ3MzSXJtNFVramZULUpTRUpfV0RiRWVHc1FSN1pCOFY1anlBTW91UlU2VkU?oc=5",
         "observedAt": "2026-12-01T16:00:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-2120c44e83eb9fd7",
+        "title": "綜藝天王2度開刀宣布復出！回歸日期曝光 粉絲激動喊：終於等到了 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMinANBVV95cUxQcmZYakZyMTdzd3haSTRJUXBfNWlBdVhEekxxNVZuYVVhRnR0U214bnpUenhVaTJqdHBfbjB3T2VyOUxBbHRQMWp5ajdSeV92d2FNMnNzMlV3cGswS3JzU3VnT0FUd2p5MW1nelk2eE9ud1hlUlFGUE5RRXNPek93TTMwSzBGR1FST2ZQcFBlWWdWTTJ2Zjk1T1o5Tjl1NzBGNWw1bmlmd0ZXUUZ1d1BYdG5aMWxycHl4RXdnYXZjcnh0eGdZT0ZZMGxWUzRWbEM1Q0JhWk5IcDhnUXVsRGMzN0t5d0tkX1hYTmRacE5EUGY2RWtlOGxobXljNDBVYXgwUFRjaGkxZE1HLTlzOGxXb3VqaURTendOVEdhNElwNkpTZ19pWjRnRmcxN3RmXzhXTTdWSnRScFF0cl9rbEhqTi1sc1RISkdIM0dVUWZpU0JhUXp6NHp0a0dFQ1F2cUViMUJlcG1URG15RWhndHkxa3A5amNQR1B0aVY5eE8xanFGZ2hacTNLZmRxUWhoNlE5TTNLTTZ6QnU0azY0?oc=5",
+        "observedAt": "2026-12-01T15:04:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
