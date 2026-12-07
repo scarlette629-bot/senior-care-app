@@ -4875,15 +4875,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-07",
     "weekEnd": "2026-12-13",
-    "checkedAt": "2026-12-07T10:55:30+08:00",
-    "updatedAt": "2026-12-07T10:55:30+08:00",
-    "lastSuccessfulAt": "2026-12-07T10:55:30+08:00",
+    "checkedAt": "2026-12-07T16:01:55+08:00",
+    "updatedAt": "2026-12-07T16:01:55+08:00",
+    "lastSuccessfulAt": "2026-12-07T16:01:55+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-07T10:55:30+08:00",
+        "checkedAt": "2026-12-07T16:01:55+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -4897,8 +4897,8 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-07T10:55:30+08:00",
-        "itemCount": 0,
+        "checkedAt": "2026-12-07T16:01:55+08:00",
+        "itemCount": 1,
         "provider": "Google News",
         "attempts": [
           {
@@ -4911,7 +4911,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-07T10:55:30+08:00",
+        "checkedAt": "2026-12-07T16:01:55+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -4925,7 +4925,19 @@
     ],
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
-    "items": []
+    "items": [
+      {
+        "id": "weekly-6e9f1d1b4487317e",
+        "title": "台劇《我們的藍調時光》周渝民演賣貨老闆暗戀張鈞甯超揪心 憑2關鍵Netflix收視火速奪冠 - 上報Up Media",
+        "type": "台劇",
+        "source": "上報Up Media",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEb1hTaEZMZ0xFOTZYcUh0VThGMklsNEd1Q3VLLUdEMHh6aTlUUGExbDNhTEZGVUM5NVdTN0w2ZU9BRldsUHpWUjJBOG41TkhlX3ViY1ZGWm5sSktEcmdtWHR3aHZnQnlnQlE?oc=5",
+        "observedAt": "2026-12-07T12:27:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      }
+    ]
   },
   "weeklyStreaming": {
     "weekStart": "2026-12-07",
