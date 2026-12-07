@@ -4867,15 +4867,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-07",
     "weekEnd": "2026-12-13",
-    "checkedAt": "2026-12-07T16:01:55+08:00",
-    "updatedAt": "2026-12-07T16:01:55+08:00",
-    "lastSuccessfulAt": "2026-12-07T16:01:55+08:00",
+    "checkedAt": "2026-12-08T07:49:12+08:00",
+    "updatedAt": "2026-12-08T07:49:12+08:00",
+    "lastSuccessfulAt": "2026-12-08T07:49:12+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-07T16:01:55+08:00",
+        "checkedAt": "2026-12-08T07:49:12+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -4889,7 +4889,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-07T16:01:55+08:00",
+        "checkedAt": "2026-12-08T07:49:12+08:00",
         "itemCount": 1,
         "provider": "Google News",
         "attempts": [
@@ -4903,8 +4903,8 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-07T16:01:55+08:00",
-        "itemCount": 0,
+        "checkedAt": "2026-12-08T07:49:12+08:00",
+        "itemCount": 6,
         "provider": "Google News",
         "attempts": [
           {
@@ -4918,6 +4918,72 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
+      {
+        "id": "weekly-fba927715391ac17",
+        "title": "陳亞蘭挑戰歌仔戲實境綜藝！胡瓜霸氣喊幫宣傳 王彩樺自責哽咽吐心酸 - LIFE 生活網",
+        "type": "綜藝",
+        "source": "LIFE 生活網",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQNG51cmE3c3NjLWhUa1dNNzlvaDBIRVM4aWtfcnliaGR6Z1lOR3NhbHNsOGRTRG85aHVFVGtzY2FJR0RXR3dXTk1yYTdoZG1YdTlYMm5aWDhGczdrSXJZaHJha2FkZ3ktUWJGbzFGNzJIWmxrSUVoaHdTRjJvMjBvRzNUeThmcDJsSXBsV0lyd2Z0a3c2cGdkLTJ2RTNtb3VQbVN4Z2x6SXhpUXRZbHFBWEdJR194dWtCZGxoRHgtRkZsNkVObklTY1RJY2s5b21BdGhjdlYzaDdmR0RZZDhhVi1EYzJtYzdmS3FfbkUybVR5WHB6TkNMU1hrbFNNNnI0WXZnT2xtNlRKV0xSS2pWSjZPWDJOcEl1RkpPQUp5dU5ZYTJNemtSdUZGUm5LN1I2WURrU01aeXdYNWZKaGVZNGhaOEZHeTU1VGlPcDJ3OGlCZHpuTXJQdHYxTTBBZGtkMGx6ZnNIS3BlZkVJVmlZaF9TMGdpQW9JLWRydDl6S3BVQldRaGxubENVRGprbThSUl9IQjJaNWMzQQ?oc=5",
+        "observedAt": "2026-12-07T20:50:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-9171a7547972ea3d",
+        "title": "《東張西望》食環蛇王24.5點 暫列該節目本年最高收視 《玫瑰戰爭》135萬觀眾捧場 - TVB",
+        "type": "綜藝",
+        "source": "TVB",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMivANBVV95cUxNYXFsWGlaeElyNzI4U1FQdnJSTkdIbUJHMTBNN3l1SUJpUXBDcWlVTFI5WGhjYi0xVUFrcUxTUEN5TzllV01LclhJejFpT3IyUHJtbGN6VXJjcGxSeTNwekI2b2FGVkVGT2pWeU1xSkREa2Q2QnNaU1lGeHh1cWRiaUJpUjBPU0lZRW10XzYxVmo2NzN4R01UUE5kMmFFV1F0ZFo1ZVBoQjFjR2xIb0V3YXZxMzY3NDNTUkZfWVZnVmc5TXlYalZRZWtjejlvMko2SVQ0TUJvajJCSEE0M2NBdm42ZDZMVG10QWlheUZnWU1GVFdEUkQ5RE9OYS0zQTNGZHNZUlgyNnd0aVh6SWNnZzZWWlhfaHVCeHp3aW1JbUh0bkMtc0c3N21xTlg2VVYtU0ZhOXMtM3JiSXlnSkl6Q0I2NWxDRGpUbEVESWN0WjRybEhDckRHUkV2elZSRGZRX3hoNDZSdG1DWkdIeEpQdkpwbExmRVlyMW9GWFJJcXAtVnd3Ny1hNVBVRFBGWWZKdGp5Z251djNIR1Bad2NVbXVTckRMMlVrWFN6RW9ESE1adzlQMVV2cER0SFU?oc=5",
+        "observedAt": "2026-12-07T19:05:56+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-9fffec74711e7974",
+        "title": "《綜藝新時代》阿翔惡整李雅英！背後突倒「白色黏液」氣炸她 雙方急爆拉扯 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNNEFjdWJqR0R3OXF0c3V2NW0yME1hVFotTlJfSkF4TjRoZFBQWmR6RTJJdUhKT1ZSNVdfMm1vdHV6eU8yaktwVTBEb29TMnJIQkxqRzVLSjdfSzhmVGlNUFpwRTluenZDVVUxeXg5LVFUR2JOX3VXd20yb1hZODNIbWpoRUdoc0Jja1hyOGQ0dHZRbFlIS3ljOGhUYjhIZDlFbTdJY0FEZ3Y4MUU4dXJKX1dnMFZPZTBRMU1uM0xiR05HQWtxcU1Bc3AzQTMtb0twY2xNUVRKUFlNUFN1cGIxb1JKRHlwQ0lMcmoxTC04RFZFLVFVQ1kxTmZDMml1M3pZN3hWcEhYdkVyQlZrOG1FR1NTVzhqdFJBaDQ1cklCZFg4YmJrQmlteVItemtrWFpqMG9ja2FQZTNzQVNRTWxwWjktNTc0YzgyMldCUldUWk9PMV9BbU9kb0Q2dlBiWWd4ZzlTWnh3UHF3czgy?oc=5",
+        "observedAt": "2026-12-07T18:23:28+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-8ba9960061c0c5a4",
+        "title": "陳亞蘭砸三千萬推出歌仔戲綜藝！團隊嘻嘻哈哈讓她開罵：當我不在現場嗎 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOLTF4LXRZY1d1eHhtazh1Y2VraWs1akhyYm9tcEZZbi1rU2JnYk0xcU5hNXk5dV9iUXFuWjM3U05lR1YwMXgxcXFQYTdkbnJZLVNWUHpQUlN2d2ZNaTRyc2hCUXpIdkVzM0dLSkZxNlZXUmViSTZrTU5VUmhNQXNuZDdqdVljSFJfYS1KdjN4VzVSdmFzRUo0VkJOLWtQUzJUdWFqUDl6ejdjS1ZfT1lyODlCeThoRDdXdjhmdnFCcjVwWm1MLVZQdmkxWDgtdENIUklnZHI4T2tfSG11YkxxV1FNZmFNc25TV1JHdEN5VU9WTGx0RFVtOVh6QnpMLU9fYkhvbWJuMkNXaXJhOUh5b2VoU01ORk5IT0N3ZEYzekVuZVhpUWg3YWhGeWtqYmpjS0twRW1PQVVqTzhHVElrVlJHdnU1aEZQOF9Zc3Nac0NyLVZBaWJjUW5ybmRhNzE4S25vVktBRy16TmRMOTktMm54QzRVUU41TlBYTjhYaHJOYWpteUtxSEx1bklwbGtJOUpEajU0VHl4SU5PMXRrcHVfdw?oc=5",
+        "observedAt": "2026-12-07T16:55:27+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-072a000cfdd97e57",
+        "title": "陳亞蘭新節目收視告捷！胡瓜主動致電力挺　丁柔安暖心舉動也曝光 - ETtoday星光雲| ETtoday新聞雲",
+        "type": "綜藝",
+        "source": "ETtoday星光雲| ETtoday新聞雲",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96bHRPOGVfT29NVDNoUjdaYUJDdkFMcXBQblExdFBXTWFzTHVzVE1CUTM3Ml9feXBMV1JTdlE5WGYtT2RzWDRGY2ViNWtod9IBTEFVX3lxTE1CVFN4ZVdORm1feFpmTGp5ejd1Q2g4MkMzNW1oQzJPT3ROLTR4YTJVMmE1ZUY0cFNSelpJTEZSeWR1U2dvZ1E4b1Zjd1M?oc=5",
+        "observedAt": "2026-12-07T16:55:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-c5b5724c1aa12a06",
+        "title": "阿卡、爵士、合唱團到廣場舞逾千名學員接力演出綜藝大姐大白冰冰率冰冰家族重磅助陣，跨世代一起狂歡！ - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxPblNWNEdpNHNIZGV1ZW9ERno0eG5BQ3JGc0dtR2xIdlk3b2lWUmhrdzVNS0dNTW9GajNabTVnU3pzcTYxSnZqTnRLaUhKSFkzVkprN253LUxpU2oxankwT2hId0hWRF9zdEhxVTBPb0JZbDZGbEZMSVdoeU10QkRheFNRNG9SRjF1MHJUWktXWmljME9BcEpjS1NmQmRuMFZhd1NVWGdkanZ1Z2l3LUd0cUhocjFzanFtVFRzMmc1ZkFPMXFiR1N4TEpINjI5TElZYU1Md0RmSnJJdkZfU01ybldYZXhHMWtFTmFPZlJVSlNzZW1WR1lORlFSeW1vT2d5ZG94R014cGk3ZG9PdFZuQjA0c0hDNFdPM1dGRF9jczRlRmt5REt6Q3FYV09KTWtfNkxpZHVwY2k3MXluWF85THpuMnFMT0RFR1czQ25fMnpHLXhtWThpaU5NQm9JcE44dkpyWUVnOGtoOUtBZUZvSTlXZUdGU0E5SmhyY3RHb2hJdHZyc0NhSjZSMkE0SkdmdFk1ZU1aY0lyTGU5OUgydFFzUzNmUlVsYmZZOFBGNUpTUHFabFNCQ3dIYk9rZGlRYlFKQlVHalBhZUVRV2FqR2Y2NTlRejB3RDVLUXJNZ1Nnd2ltUTVQLW1jYmV0MGtQbVpFb1RBUGZlQVYxTDhKLWttdEUzeVY5NVc5QWlzaFUySjNwa2sxRVJidElIUWliU3JGenYxRnhMeXlrdTUxSUhISlJLTTZiN3ZOVTBPaktkYWMyM2htY2hFdlRuei1SY0JGMEs2SUUzNFUxbkVlTDZjTy1WTEY3?oc=5",
+        "observedAt": "2026-12-07T16:13:37+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
       {
         "id": "weekly-6e9f1d1b4487317e",
         "title": "台劇《我們的藍調時光》周渝民演賣貨老闆暗戀張鈞甯超揪心 憑2關鍵Netflix收視火速奪冠 - 上報Up Media",
