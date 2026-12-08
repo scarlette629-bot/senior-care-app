@@ -4775,15 +4775,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-07",
     "weekEnd": "2026-12-13",
-    "checkedAt": "2026-12-08T15:19:48+08:00",
-    "updatedAt": "2026-12-08T15:19:48+08:00",
-    "lastSuccessfulAt": "2026-12-08T15:19:48+08:00",
+    "checkedAt": "2026-12-08T18:53:51+08:00",
+    "updatedAt": "2026-12-08T18:53:51+08:00",
+    "lastSuccessfulAt": "2026-12-08T18:53:51+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-08T15:19:48+08:00",
+        "checkedAt": "2026-12-08T18:53:51+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -4797,8 +4797,8 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-08T15:19:48+08:00",
-        "itemCount": 1,
+        "checkedAt": "2026-12-08T18:53:51+08:00",
+        "itemCount": 3,
         "provider": "Google News",
         "attempts": [
           {
@@ -4811,8 +4811,8 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-08T15:19:48+08:00",
-        "itemCount": 7,
+        "checkedAt": "2026-12-08T18:53:51+08:00",
+        "itemCount": 6,
         "provider": "Google News",
         "attempts": [
           {
@@ -4826,6 +4826,28 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
+      {
+        "id": "weekly-5cc2062d6cf610a4",
+        "title": "盤點台劇《我們的藍調時光》5位最吸睛演員 周渝民與鍾欣凌賺人熱淚、郭泓志演技大噴發 - 上報",
+        "type": "台劇",
+        "source": "上報",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lbng1bkUtMDJBYXA2YWtYZTNLSExfNlg3S3VtTnhmZzhBS0FRWURaNzlEdzhpRnpSTzB4OWtXWWRPT1pEU01PQXpyR1pZSHlIeWVEWFQ1Mi1MYTdNbGtDa25pb2t0Zmhzc1E?oc=5",
+        "observedAt": "2026-12-08T17:00:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-5f3710f3c22c467f",
+        "title": "不只Netflix《急診室的奇蹟》好看！楊謹華最強台劇TOP10排行曝：冠軍9.2分神劇虐哭全網、《影后》《華燈初上》 都輸了 - 風傳媒",
+        "type": "台劇",
+        "source": "風傳媒",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmZTNaaTk2TVBTX2VSV1ViRVNGRjdCQjduYzhaRlJHbDhBaW8xUTVuNVVsYnV4RXVJNnlVZGFnOVRHSkYybU15VnVPYmJWVEhq?oc=5",
+        "observedAt": "2026-12-08T15:41:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
       {
         "id": "weekly-fba927715391ac17",
         "title": "陳亞蘭挑戰歌仔戲實境綜藝！胡瓜霸氣喊幫宣傳 王彩樺自責哽咽吐心酸 - LIFE 生活網",
@@ -4877,17 +4899,6 @@
         "source": "ETtoday星光雲| ETtoday新聞雲",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96bHRPOGVfT29NVDNoUjdaYUJDdkFMcXBQblExdFBXTWFzTHVzVE1CUTM3Ml9feXBMV1JTdlE5WGYtT2RzWDRGY2ViNWtod9IBTEFVX3lxTE1CVFN4ZVdORm1feFpmTGp5ejd1Q2g4MkMzNW1oQzJPT3ROLTR4YTJVMmE1ZUY0cFNSelpJTEZSeWR1U2dvZ1E4b1Zjd1M?oc=5",
         "observedAt": "2026-12-07T16:55:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-c5b5724c1aa12a06",
-        "title": "阿卡、爵士、合唱團到廣場舞逾千名學員接力演出綜藝大姐大白冰冰率冰冰家族重磅助陣，跨世代一起狂歡！ - Yahoo新聞",
-        "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxPblNWNEdpNHNIZGV1ZW9ERno0eG5BQ3JGc0dtR2xIdlk3b2lWUmhrdzVNS0dNTW9GajNabTVnU3pzcTYxSnZqTnRLaUhKSFkzVkprN253LUxpU2oxankwT2hId0hWRF9zdEhxVTBPb0JZbDZGbEZMSVdoeU10QkRheFNRNG9SRjF1MHJUWktXWmljME9BcEpjS1NmQmRuMFZhd1NVWGdkanZ1Z2l3LUd0cUhocjFzanFtVFRzMmc1ZkFPMXFiR1N4TEpINjI5TElZYU1Md0RmSnJJdkZfU01ybldYZXhHMWtFTmFPZlJVSlNzZW1WR1lORlFSeW1vT2d5ZG94R014cGk3ZG9PdFZuQjA0c0hDNFdPM1dGRF9jczRlRmt5REt6Q3FYV09KTWtfNkxpZHVwY2k3MXluWF85THpuMnFMT0RFR1czQ25fMnpHLXhtWThpaU5NQm9JcE44dkpyWUVnOGtoOUtBZUZvSTlXZUdGU0E5SmhyY3RHb2hJdHZyc0NhSjZSMkE0SkdmdFk1ZU1aY0lyTGU5OUgydFFzUzNmUlVsYmZZOFBGNUpTUHFabFNCQ3dIYk9rZGlRYlFKQlVHalBhZUVRV2FqR2Y2NTlRejB3RDVLUXJNZ1Nnd2ltUTVQLW1jYmV0MGtQbVpFb1RBUGZlQVYxTDhKLWttdEUzeVY5NVc5QWlzaFUySjNwa2sxRVJidElIUWliU3JGenYxRnhMeXlrdTUxSUhISlJLTTZiN3ZOVTBPaktkYWMyM2htY2hFdlRuei1SY0JGMEs2SUUzNFUxbkVlTDZjTy1WTEY3?oc=5",
-        "observedAt": "2026-12-07T16:13:37+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
