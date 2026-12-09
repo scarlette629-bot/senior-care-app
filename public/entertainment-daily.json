@@ -4914,15 +4914,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-07",
     "weekEnd": "2026-12-13",
-    "checkedAt": "2026-12-09T14:14:52+08:00",
-    "updatedAt": "2026-12-09T14:14:52+08:00",
-    "lastSuccessfulAt": "2026-12-09T14:14:52+08:00",
+    "checkedAt": "2026-12-09T19:14:59+08:00",
+    "updatedAt": "2026-12-09T19:14:59+08:00",
+    "lastSuccessfulAt": "2026-12-09T19:14:59+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-09T14:14:52+08:00",
+        "checkedAt": "2026-12-09T19:14:59+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -4936,8 +4936,8 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-09T14:14:52+08:00",
-        "itemCount": 3,
+        "checkedAt": "2026-12-09T19:14:59+08:00",
+        "itemCount": 6,
         "provider": "Google News",
         "attempts": [
           {
@@ -4950,7 +4950,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-09T14:14:52+08:00",
+        "checkedAt": "2026-12-09T19:14:59+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -4965,6 +4965,28 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
+      {
+        "id": "weekly-fe3e30271bb13c10",
+        "title": "台劇《我們的藍調時光》熱播！盤點7大澎湖取景地與順遊景點 - LIFE 生活網",
+        "type": "台劇",
+        "source": "LIFE 生活網",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOZDJURlpsaUJQZEJrOFhrVmcxR0huTFZidngyVHNQaEY2VzdOY1BfVkVMNG5EMW9iTllzbVhkYURHUU80ellxM001ejR5NUlxSlBSVDRpOFJfTGtkT1NyWC1rNERDaDVTTm5jUDRvbkdtU2ppWGF1OGc3MGFhdkNRYTVZTXktVWUtR2JRVFRkQ3gyUWJDbUZDcGo1RlNfMXRhYllhdXZudlBDNC1jVHBFQTRZZkx3bEYxbDNHS1RYeXdGUmw5WlN5Y2hZYV84cUF5cTlfblROR2RTRFAxdTZDYlB2MEpYb0Z2OVpndjZzR2pLS0U0b0s0cm8zWXZLSk05SnFLZ214ckk4VU1CeFpZWDk5T2poc2NjcXBLT3V6UHMxV1E1SjlDVVFyWnFrTlFQMHdSS25PVGRHdWw4UmxuS1NrVmtXc0lLVjhQbG1DRlBoWko0RGE1THpkbmdJS2dMRFltVnF1MlY3azMw?oc=5",
+        "observedAt": "2026-12-09T18:01:15+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-8626c60c7fac8a70",
+        "title": "串流收視週榜／台劇4強齊發威！《我們的藍調時光》噴淚級　1動畫登全球榜 - ETtoday星光雲",
+        "type": "台劇",
+        "source": "ETtoday星光雲",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1iMjFCcGZaVWpsRTBzV21YTjduZ2ZoUGRpNGtMTWRGQkk1R3NCWTd2cEQ4WWptRUNCZGEzNEg4US1HNkpjejNNSmRCY0PSAUxBVV95cUxNYjIxQnBmWlVqbEUwc1dtWE43bmdmaFBkaTRrTE1kRkJJNUdzQlk3dnBEOFlqbUVDQmRhMzRIOFEtRzZKY3ozTUpkQmND?oc=5",
+        "observedAt": "2026-12-09T15:07:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
       {
         "id": "weekly-695567bf4ee46c44",
         "title": "討論牆 | TikTok公布2026台灣熱門趨勢！中秋節3,030萬次瀏覽、懷舊綜藝與廟會文化紛紛上榜 - LINE TODAY",
@@ -4988,12 +5010,34 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
+        "id": "weekly-60b0870ef60bb8d5",
+        "title": "台劇《我們的藍調時光》少年翰修是誰？李振浩6件事：獲選台北電影節非常新人、17歲被張鈞甯挖掘！ - ELLE",
+        "type": "台劇",
+        "source": "ELLE",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oME5wQzBneFFqSTFFMURZcmxCdVkyaGt1N2h6cHRjWmM0LWszMzZ5dGViUjlGZVAwTVpLcmpSNmN3S0hpLUowTkdUUXo1MFBLYkNUSURfM2NqVzRaZFZaby1Ua29ZMko3eDZ3MnFkelZGVS1Zc0gzMUpLb0g?oc=5",
+        "observedAt": "2026-12-08T18:38:03+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-5cc2062d6cf610a4",
         "title": "盤點台劇《我們的藍調時光》5位最吸睛演員 周渝民與鍾欣凌賺人熱淚、郭泓志演技大噴發 - 上報",
         "type": "台劇",
         "source": "上報",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lbng1bkUtMDJBYXA2YWtYZTNLSExfNlg3S3VtTnhmZzhBS0FRWURaNzlEdzhpRnpSTzB4OWtXWWRPT1pEU01PQXpyR1pZSHlIeWVEWFQ1Mi1MYTdNbGtDa25pb2t0Zmhzc1E?oc=5",
         "observedAt": "2026-12-08T17:00:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-47984d039fff8e8b",
+        "title": "週末黃金時段 吳宗憲、Lulu、陳漢典推改版節目 - 信吉衛視+",
+        "type": "綜藝",
+        "source": "信吉衛視+",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JNmdQZjZSTWR0TTQ4cmhSdEc0aC1TNmk4eTFJeFVTT0g3TVNKcmxjSy1mcXhtektUdlJHOWZPQUpkWnZNUTJ5eERObngwWEh0?oc=5",
+        "observedAt": "2026-12-08T16:59:47+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -5016,17 +5060,6 @@
         "source": "LIFE 生活網",
         "sourceUrl": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQNG51cmE3c3NjLWhUa1dNNzlvaDBIRVM4aWtfcnliaGR6Z1lOR3NhbHNsOGRTRG85aHVFVGtzY2FJR0RXR3dXTk1yYTdoZG1YdTlYMm5aWDhGczdrSXJZaHJha2FkZ3ktUWJGbzFGNzJIWmxrSUVoaHdTRjJvMjBvRzNUeThmcDJsSXBsV0lyd2Z0a3c2cGdkLTJ2RTNtb3VQbVN4Z2x6SXhpUXRZbHFBWEdJR194dWtCZGxoRHgtRkZsNkVObklTY1RJY2s5b21BdGhjdlYzaDdmR0RZZDhhVi1EYzJtYzdmS3FfbkUybVR5WHB6TkNMU1hrbFNNNnI0WXZnT2xtNlRKV0xSS2pWSjZPWDJOcEl1RkpPQUp5dU5ZYTJNemtSdUZGUm5LN1I2WURrU01aeXdYNWZKaGVZNGhaOEZHeTU1VGlPcDJ3OGlCZHpuTXJQdHYxTTBBZGtkMGx6ZnNIS3BlZkVJVmlZaF9TMGdpQW9JLWRydDl6S3BVQldRaGxubENVRGprbThSUl9IQjJaNWMzQQ?oc=5",
         "observedAt": "2026-12-07T20:50:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-9171a7547972ea3d",
-        "title": "《東張西望》食環蛇王24.5點 暫列該節目本年最高收視 《玫瑰戰爭》135萬觀眾捧場 - TVB",
-        "type": "綜藝",
-        "source": "TVB",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMivANBVV95cUxNYXFsWGlaeElyNzI4U1FQdnJSTkdIbUJHMTBNN3l1SUJpUXBDcWlVTFI5WGhjYi0xVUFrcUxTUEN5TzllV01LclhJejFpT3IyUHJtbGN6VXJjcGxSeTNwekI2b2FGVkVGT2pWeU1xSkREa2Q2QnNaU1lGeHh1cWRiaUJpUjBPU0lZRW10XzYxVmo2NzN4R01UUE5kMmFFV1F0ZFo1ZVBoQjFjR2xIb0V3YXZxMzY3NDNTUkZfWVZnVmc5TXlYalZRZWtjejlvMko2SVQ0TUJvajJCSEE0M2NBdm42ZDZMVG10QWlheUZnWU1GVFdEUkQ5RE9OYS0zQTNGZHNZUlgyNnd0aVh6SWNnZzZWWlhfaHVCeHp3aW1JbUh0bkMtc0c3N21xTlg2VVYtU0ZhOXMtM3JiSXlnSkl6Q0I2NWxDRGpUbEVESWN0WjRybEhDckRHUkV2elZSRGZRX3hoNDZSdG1DWkdIeEpQdkpwbExmRVlyMW9GWFJJcXAtVnd3Ny1hNVBVRFBGWWZKdGp5Z251djNIR1Bad2NVbXVTckRMMlVrWFN6RW9ESE1adzlQMVV2cER0SFU?oc=5",
-        "observedAt": "2026-12-07T19:03:31+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
