@@ -22,7 +22,7 @@ export function isTaiwanDramaCandidate(item) {
 export function selectUpcomingSeries(feed,filter='mine',interests=[],now=Date.now()) {
   const today=new Date(now+8*3600000).toISOString().slice(0,10);
   const seen=new Set();
-  return (feed?.recommendations||[]).filter(x=>x?.verified===true&&x.title&&x.platform&&x.description&&interests.includes(x.type)&&(!interests.includes(filter)||x.type===filter)&&!isDubbedEdition(x)&&freshSeries(x,now)&&/^https:\/\//.test(x.releaseSourceUrl||x.url||'')&&(/^\\d{4}-\\d{2}-\\d{2}$/.test(x.releaseDate||'')?x.releaseDate>today:x.releaseStatus==='upcoming')).sort((a,b)=>String(a.releaseDate||'9999').localeCompare(String(b.releaseDate||'9999'))).filter(x=>{const key=x.title.normalize('NFKC').replace(/\s/g,'')+'|'+x.platform;if(seen.has(key))return false;seen.add(key);return true;});
+  return (feed?.recommendations||[]).filter(x=>x?.verified===true&&x.title&&x.platform&&x.description&&interests.includes(x.type)&&(!interests.includes(filter)||x.type===filter)&&!isDubbedEdition(x)&&freshSeries(x,now)&&/^https:\/\//.test(x.releaseSourceUrl||x.url||'')&&(/^\d{4}-\d{2}-\d{2}$/.test(x.releaseDate||'')?x.releaseDate>today:x.releaseStatus==='upcoming')).sort((a,b)=>String(a.releaseDate||'9999').localeCompare(String(b.releaseDate||'9999'))).filter(x=>{const key=x.title.normalize('NFKC').replace(/\s/g,'')+'|'+x.platform;if(seen.has(key))return false;seen.add(key);return true;});
 }
 export function selectPlatformReleaseLeads(feed,interests=[],now=Date.now()) {
   const known=new Map(),knownTitles=new Set();
