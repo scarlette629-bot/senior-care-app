@@ -252,7 +252,7 @@ def discover_wetv(previous, now, load=get):
         if item.get('id','').startswith('wetv-auto-'):
             ids.append(item['id'].removeprefix('wetv-auto-'))
     old_by_id={x['id']:x for x in previous.get('verified',[]) if x.get('id','').startswith('wetv-auto-')}
-    for title_id in dict.fromkeys(ids):
+    def verify_wetv_title(title_id):
         url='https://wetv.vip/zh-tw/play/'+title_id
         try:
             item=parse_wetv(load(url),title_id,now)
@@ -261,13 +261,28 @@ def discover_wetv(previous, now, load=get):
                 # Keep the first discovery time stable. Rechecking the same
                 # catalogue page does not make this series a new release.
                 item['firstSeenAt']=old_item.get('firstSeenAt') or old_item.get('verifiedAt') or stamp
-                items.append(item)
-            sources.append({'url':url,'status':'success','checkedAt':stamp,'titleCount':int(item is not None)})
+            return item,{'url':url,'status':'success','checkedAt':stamp,'titleCount':int(item is not None)}
         except Exception as exc:
-            sources.append({'url':url,'status':'error','checkedAt':stamp,'error':str(exc)[:180]})
-            for old in previous.get('verified',[]):
-                if old.get('id')=='wetv-auto-'+title_id and dt.timedelta(0)<=now-dt.datetime.fromisoformat(old['verifiedAt'])<=dt.timedelta(days=7):
-                    items.append({**old,'verificationStale':True})
+            source={'url':url,'status':'error','checkedAt':stamp,'error':str(exc)[:180]}
+            old=old_by_id.get('wetv-auto-'+title_id)
+            if old:
+                try:
+                    age=now-dt.datetime.fromisoformat(old['verifiedAt'])
+                    if dt.timedelta(0)<=age<=dt.timedelta(days=7):
+                        return {**old,'verificationStale':True},source
+                except (KeyError,TypeError,ValueError):
+                    pass
+            return None,source
+
+    # WeTV exposes many individual catalogue pages. Fetch them with bounded
+    # concurrency so one slow page cannot serialize the entire daily refresh.
+    # pool.map preserves input order; results are merged on this thread only.
+    unique_ids=list(dict.fromkeys(ids))
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        for item,source in pool.map(verify_wetv_title,unique_ids):
+            if item:
+                items.append(item)
+            sources.append(source)
     return items,sources
 
 
