@@ -22,7 +22,7 @@ export function isTaiwanDramaCandidate(item) {
 export function selectUpcomingSeries(feed,filter='mine',interests=[],now=Date.now()) {
   const today=new Date(now+8*3600000).toISOString().slice(0,10);
   const seen=new Set();
-  return (feed?.recommendations||[]).filter(x=>x?.verified===true&&x.title&&x.platform&&x.description&&interests.includes(x.type)&&(!interests.includes(filter)||x.type===filter)&&!isDubbedEdition(x)&&freshSeries(x,now)&&/^https:\/\//.test(x.releaseSourceUrl||x.url||'')&&(x.releaseStatus==='upcoming'||(x.releasePrecision==='day'&&x.releaseDate>today))).sort((a,b)=>String(a.releaseDate||'9999').localeCompare(String(b.releaseDate||'9999'))).filter(x=>{const key=x.title.normalize('NFKC').replace(/\s/g,'')+'|'+x.platform;if(seen.has(key))return false;seen.add(key);return true;});
+  return (feed?.recommendations||[]).filter(x=>x?.verified===true&&x.title&&x.platform&&x.description&&interests.includes(x.type)&&(!interests.includes(filter)||x.type===filter)&&!isDubbedEdition(x)&&freshSeries(x,now)&&/^https:\/\//.test(x.releaseSourceUrl||x.url||'')&&(/^\d{4}-\d{2}-\d{2}$/.test(x.releaseDate||'')?x.releaseDate>today:x.releaseStatus==='upcoming')).sort((a,b)=>String(a.releaseDate||'9999').localeCompare(String(b.releaseDate||'9999'))).filter(x=>{const key=x.title.normalize('NFKC').replace(/\s/g,'')+'|'+x.platform;if(seen.has(key))return false;seen.add(key);return true;});
 }
 export function selectPlatformReleaseLeads(feed,interests=[],now=Date.now()) {
   const known=new Map(),knownTitles=new Set();
@@ -121,7 +121,6 @@ export function recentPremiere(item,now=Date.now()) {
 }
 // Unknown premiere dates stay visible; never use the check time as a release date.
 export function dailySeriesEligible(item, now=Date.now()) {
-  if(item?.releaseStatus==='upcoming')return false;
   const raw=item?.type==='綜藝'&&item.latestEpisodeDate ? item.latestEpisodeDate : item?.releaseDate;
   const today=new Date(now+8*3600000).toISOString().slice(0,10);
   if(/^\d{4}-\d{2}-\d{2}$/.test(raw||'')) {
@@ -129,11 +128,14 @@ export function dailySeriesEligible(item, now=Date.now()) {
     if(Number.isFinite(date)&&new Date(date).toISOString().slice(0,10)===raw)
       return date<=Date.parse(today)&&Date.parse(today)-date<30*86400000;
   }
+  // A passed exact premiere date overrides a stale "upcoming" label. If no
+  // exact date exists, keep undated upcoming titles out of the daily list.
+  if(item?.releaseStatus==='upcoming')return false;
   // A past year is enough evidence that a work exceeds 30 days, except
   // at the year boundary where the exact day could still be recent.
   const year=Number(item?.catalogueYear||(/^\d{4}/.exec(raw||'')||[])[0]);
   if(year&&Date.parse(`${year}-12-31T00:00:00Z`)<Date.parse(today)-29*86400000)return false;
-  return item?.releaseStatus!=='upcoming';
+  return true;
 }
 export function currentWeeklyHot(feed,interests=[],now=Date.now()) {
   const taipei=new Date(now+8*3600000);const day=new Date(Date.UTC(taipei.getUTCFullYear(),taipei.getUTCMonth(),taipei.getUTCDate()));day.setUTCDate(day.getUTCDate()-((day.getUTCDay()+6)%7));const start=day.toISOString().slice(0,10);const end=new Date(day.getTime()+6*86400000).toISOString().slice(0,10);

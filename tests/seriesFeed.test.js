@@ -7,7 +7,7 @@ test('automatic titles expire after seven days while manual titles remain',()=>{
  for(const verifiedAt of [undefined,'bad','2026-10-18T16:00:00+08:00','2026-10-27T16:00:00+08:00'])assert.equal(freshSeries({autoDiscovered:true,verifiedAt},now),false);
  assert.equal(freshSeries({},now),true);
 });
-import { selectDailySeries } from '../src/seriesFeed.js';
+import { selectDailySeries, selectUpcomingSeries } from '../src/seriesFeed.js';
 const feed={recommendations:[{id:'tw',title:'新手上路',type:'台劇',platform:'Netflix',description:'synopsis',verified:true,autoDiscovered:true,verifiedAt:'2026-10-26T16:00:00+08:00',releasePrecision:'day',releaseDate:'2026-10-18',releaseSourceUrl:'https://example.com/release'},{id:'kr',title:'韓劇新片',type:'韓劇',platform:'Netflix',description:'synopsis',verified:true,autoDiscovered:true,verifiedAt:'2026-10-26T16:00:00+08:00',releasePrecision:'day',releaseDate:'2026-10-18',releaseSourceUrl:'https://example.com/release'}]};
 test('no drama interest means no recommendations or candidates even with all filter',()=>{
  for(const interests of [[],['棒球'],['棒球','籃球']]){
@@ -46,6 +46,19 @@ test('weekly topics reject prior week, future reports and unrelated interests',(
 });
 
 import {dailySeriesEligible} from '../src/seriesFeed.js';
+test('past premiere dates leave upcoming status and enter the daily list',()=>{
+ const now=Date.parse('2026-12-10T08:00:00+08:00');
+ const past={id:'past-premiere',title:'雲初令',type:'陸劇',platform:'愛奇藝',description:'official synopsis',verified:true,releasePrecision:'day',releaseDate:'2026-12-09',releaseStatus:'upcoming',releaseSourceUrl:'https://example.com/official'};
+ const future={...past,id:'future-premiere',title:'新聊齋',platform:'WeTV',releaseDate:'2026-12-16'};
+ const undated={...past,id:'undated-premiere',title:'待定新劇',platform:'優酷',releaseDate:undefined,releasePrecision:undefined};
+ const feed={recommendations:[past,future,undated]};
+ assert.deepEqual(selectDailySeries(feed,'陸劇',['陸劇'],now).items.map(x=>x.title),['雲初令']);
+ assert.deepEqual(selectUpcomingSeries(feed,'陸劇',['陸劇'],now).map(x=>x.title),['新聊齋','待定新劇']);
+ assert.equal(dailySeriesEligible(past,now),true);
+ assert.equal(dailySeriesEligible(future,now),false);
+ assert.equal(dailySeriesEligible(undated,now),false);
+});
+
 test('unknown dates remain visible while known old and future releases are excluded',()=>{
  assert.equal(dailySeriesEligible({releasePrecision:'year',catalogueYear:2026},now),true);
  assert.equal(dailySeriesEligible({},now),true);
