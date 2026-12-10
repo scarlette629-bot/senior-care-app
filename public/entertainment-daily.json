@@ -4987,15 +4987,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-07",
     "weekEnd": "2026-12-13",
-    "checkedAt": "2026-12-10T18:02:22+08:00",
-    "updatedAt": "2026-12-10T18:02:22+08:00",
-    "lastSuccessfulAt": "2026-12-10T18:02:22+08:00",
+    "checkedAt": "2026-12-10T22:26:19+08:00",
+    "updatedAt": "2026-12-10T22:26:19+08:00",
+    "lastSuccessfulAt": "2026-12-10T22:26:19+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-10T18:02:22+08:00",
+        "checkedAt": "2026-12-10T22:26:19+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5009,7 +5009,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-10T18:02:22+08:00",
+        "checkedAt": "2026-12-10T22:26:19+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5023,7 +5023,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-10T18:02:22+08:00",
+        "checkedAt": "2026-12-10T22:26:19+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5106,7 +5106,7 @@
       },
       {
         "id": "weekly-60b0870ef60bb8d5",
-        "title": "台劇《我們的藍調時光》小翰修是誰？李振浩6件事：帥氣出演少年版信、17歲被張鈞甯挖掘！ - ELLE",
+        "title": "台劇《我們的藍調時光》少年翰修是誰？李振浩6件事：獲選台北電影節非常新人、17歲被張鈞甯挖掘！ - ELLE",
         "type": "台劇",
         "source": "ELLE",
         "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oME5wQzBneFFqSTFFMURZcmxCdVkyaGt1N2h6cHRjWmM0LWszMzZ5dGViUjlGZVAwTVpLcmpSNmN3S0hpLUowTkdUUXo1MFBLYkNUSURfM2NqVzRaZFZaby1Ua29ZMko3eDZ3MnFkelZGVS1Zc0gzMUpLb0g?oc=5",
@@ -5172,9 +5172,9 @@
       },
       {
         "id": "weekly-072a000cfdd97e57",
-        "title": "陳亞蘭新節目收視告捷！胡瓜主動致電力挺　丁柔安暖心舉動也曝光 - ETtoday星光雲",
+        "title": "陳亞蘭新節目收視告捷！胡瓜主動致電力挺　丁柔安暖心舉動也曝光 - ETtoday星光雲| ETtoday新聞雲",
         "type": "綜藝",
-        "source": "ETtoday星光雲",
+        "source": "ETtoday星光雲| ETtoday新聞雲",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96bHRPOGVfT29NVDNoUjdaYUJDdkFMcXBQblExdFBXTWFzTHVzVE1CUTM3Ml9feXBMV1JTdlE5WGYtT2RzWDRGY2ViNWtod9IBTEFVX3lxTE1CVFN4ZVdORm1feFpmTGp5ejd1Q2g4MkMzNW1oQzJPT3ROLTR4YTJVMmE1ZUY0cFNSelpJTEZSeWR1U2dvZ1E4b1Zjd1M?oc=5",
         "observedAt": "2026-12-07T16:55:00+08:00",
         "isWeiboMention": false,
@@ -5183,7 +5183,7 @@
       },
       {
         "id": "weekly-68cb935ca4b287b3",
-        "title": "2026必追台劇TOP10+！台版《我們的藍調時光》、《微醺大飯店1980s》話題登場 - ELLE",
+        "title": "2026台劇推薦必看！TOP10+台劇片單整理，台版《我們的藍調時光》、《微醺大飯店1980s》話題登場 - ELLE",
         "type": "台劇",
         "source": "ELLE",
         "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GU2xOeGctZjlSSzZONzRiLVdsSVJPWGstb2czZXZhcVNkNFNZalBGMHl5LVJIaWNnUjZCbGVvRThRNktKdi1Bb1Rza1NYWEs3RXljZ0tiQjdIT0VMQ2pwZVo4WnR1ZDF6NGdLVmR5Y1VYcllHUzlMel82U3g?oc=5",
