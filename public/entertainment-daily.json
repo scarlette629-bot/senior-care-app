@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.04",
-  "updatedAt": "2026-12-11T19:13+08:00",
+  "updatedAt": "2026-12-11T23:23+08:00",
   "categories": {
     "陸劇": [
       {
@@ -3051,7 +3051,7 @@
   "cpblDataMode": "official",
   "cpblValidUntil": "2026-12-12T01:52:48+08:00",
   "chinaDramaNewTitles": {
-    "checkedAt": "2026-12-11T19:13+08:00",
+    "checkedAt": "2026-12-11T23:23+08:00",
     "items": [
       {
         "title": "雲初令",
@@ -3134,7 +3134,7 @@
         "headline": "手都快捏碎了！6部「為虐降智」陸劇，線上看《臨江仙》讓人急到跳腳 - Bella.tw儂儂"
       }
     ],
-    "lastSuccessfulAt": "2026-12-11T19:13+08:00",
+    "lastSuccessfulAt": "2026-12-11T23:23+08:00",
     "status": "success",
     "sources": [
       {
@@ -5183,9 +5183,24 @@
   "weeklyStreaming": {
     "weekStart": "2026-12-07",
     "weekEnd": "2026-12-13",
-    "updatedAt": "2026-12-11T19:13+08:00",
+    "updatedAt": "2026-12-11T23:23+08:00",
     "market": "台灣關注的三大串流平台",
     "method": "官方新公告或本週新上架優先；其餘為當週相關消息，不宣稱平台排行",
-    "items": []
+    "items": [
+      {
+        "id": "rss-韓劇-0-20261208",
+        "title": "雷/《信號2》第二季6大燒腦看點：首播案件超毛！有人變反派？「無線電重啟」過去&未來改變了...第一季戰友VS.第二季死對頭？ - Yahoo新聞",
+        "type": "韓劇",
+        "interests": [
+          "韓劇"
+        ],
+        "platform": "HBO Max",
+        "eventAt": "2026-12-08T23:51+08:00",
+        "eventLabel": "本週媒體消息（非官方熱度榜）",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi1AVBVV95cUxNS1FHdmhpcV9ON0QxeVJBWk1mUVpEcjBNUFo2TEwyeFVFcWoyNmdKWFpaa0NWU0FoT1dQcEZxZTRWV2dUWXJ2MUIyemdGVnhORTRIMGtRQnh3UGlkajQ1ZG5KNnViNmgxQS0taGN4SHM3aHRyLWhWYUI5bWxwaTY4OFpaNk5RUEQtQ0lJdWU1SmhnRXIzZ2xNU0Q0cFNJTVhKcmsyU0JYbEk1RUR0RWFNX2haaTR1cUhBUFRIeEhudDc1ZU13b3B3cmNCcEdCT2tURU5RQmVrVlhpdExFdksxcGxlY0NoWUJrS0tGVXpndDlBZkV5eFZMRWQxeldvUTRTdTBIN3JNa2xKQ3pTNjZ0UU8tVkpTUmRONnRkZ3FadDF1QTVRQWhYcVBWOGV6UjJBVlIxajhLTE0tSUU4N3RHLTdPQTR4MlJqakVFOG9uSmlCT2UwcFEzQlhHT1ZheEhoMVNEdEJkSHdMOTBzRzlnUjhlQWRvR1NiN2s3MF9Cb1NhdVhMMzEza1VyTDB0d0tlWGhZWW5pbGM0Um9hcm43QmRxUTVjNE5BS2hRNjZNQ2NSeHRUSktjc0Zsa3NpV3VpTEpZcThNcTZwNjdPMWxuZGI1dVhKQzNDQWdiM19PRjRiV09nUENNYXZOcF9KZVJsRHNRUHllYzdLeWdqaFVCSHdXcmREN0hjbGpHUGxQZEUzMjY5TXFwenNhb3V4emdyNEFkQlpNSEVRbHpERE1jOWJ0RlBNemgzU1dOOGJSSVBKV0ZXcVR3TDVJQngtRE1qUFVXRkpOaF9Ja1dFOTAzNmtpQ3pWZzcwRTQxaDJ5VWlLVjNLUUhhVmNPMUpUQ25LVWdfekRfS184SV9mbm50QlZ2OGxnekFjM1FrdHUyYVZTUU9DRW01eDdjZ1RGVE5DeWcwSmN6SkVWSmJwelpsaXlRQXRNSnNWbWc4ajVxS3F6dlJw?oc=5",
+        "evidenceType": "本週新聞"
+      }
+    ]
   }
 }
