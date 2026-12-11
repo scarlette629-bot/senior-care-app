@@ -4951,15 +4951,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-07",
     "weekEnd": "2026-12-13",
-    "checkedAt": "2026-12-11T19:13:25+08:00",
-    "updatedAt": "2026-12-11T19:13:25+08:00",
-    "lastSuccessfulAt": "2026-12-11T19:13:25+08:00",
+    "checkedAt": "2026-12-11T22:59:31+08:00",
+    "updatedAt": "2026-12-11T22:59:31+08:00",
+    "lastSuccessfulAt": "2026-12-11T22:59:31+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-11T19:13:25+08:00",
+        "checkedAt": "2026-12-11T22:59:31+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -4973,7 +4973,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-11T19:13:25+08:00",
+        "checkedAt": "2026-12-11T22:59:31+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -4987,7 +4987,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-11T19:13:25+08:00",
+        "checkedAt": "2026-12-11T22:59:31+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5009,17 +5009,6 @@
         "source": "遠見雜誌",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84eW5vTHE0ejVSdWgxNDc3SzRMOENCajQxcGFPYzQzbU1PZzhKeVdKUzhFWG1PSkRHMDIySEFBVGVaUEtDa3M4R1lXdC1ndw?oc=5",
         "observedAt": "2026-12-11T17:40:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-f0fb03c061d926e2",
-        "title": "張孝全蘇慧倫《欠妳的那場婚禮》不是第一！近5年Netflix最好看台劇TOP10：冠軍不靠灑狗血狂飆8.7分，橫掃金鐘6 大獎封神 - 風傳媒",
-        "type": "台劇",
-        "source": "風傳媒",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hbWpkMnF5dUZHNXVYVmNwV09zenpGRGxfT29sMWt4Zk9ZRzNtcHpCWVoxQTZJNGM3UEdZTzNVNjlFSFhkNVZfbUEwTmtmcHlh?oc=5",
-        "observedAt": "2026-12-11T14:59:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -5064,6 +5053,17 @@
         "source": "TVB",
         "sourceUrl": "https://news.google.com/rss/articles/CBMigANBVV95cUxPZE0tZnlObEwxbWw3bkNrRnhPd3E0cGhEVmlMZmJ4T3dwRWZDaUhKMGw4Y0dLS3pMNlVqS2NUWHN3bUc3ZUViRTgxR2FlREhYVEVrMUZKZVFSa1JKNlp3VmZYVHlwaVc4LXZqTzN6Q1l5eDJmX1hqWkNzZXg1ek0tWFp0OHc2OVAyalFIUEtXWlpSRnZLbTYzb0ozekdMTklXZzg4NnJvNTlDQnRDV0RSTkVQdi1peHJLRnpHNmlGUHZfOWZtSFdQdnhXdHlHX0V2VVdGRGlNQTFLOGNfNTZScVhoRHZxUmtHZHp6RDVuNE9pbnNwSVRpUTQ4MDFZR2o5b3AzZEtneEZtemtpRVFaT0EzQ1YtN0VzUEw3MGYxbmlyTnFnZXZ0N0lMQnVEMzI4ZlI4TTZvZHJrMWxiYXNxZFcyNzhLZXZOWFZhYUxJQlJ6TjVQd1Y0amUzUnlIWGw2WXBwRWdmeEk1YjB1WlEycWxOc0ZWamQyZHlyZGZsZ1A?oc=5",
         "observedAt": "2026-12-09T17:35:28+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-3e5e5d9e1137ff8c",
+        "title": "串流收視週榜／台劇4強齊發威！《我們的藍調時光》噴淚級　1動畫登全球榜 - ETtoday星光雲",
+        "type": "台劇",
+        "source": "ETtoday星光雲",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95YTlTSmZqa1BBbXp4NVVqSlhjLVBaNU96alEwdGluRDJUdlRsUDhvTWVuTHdpenUtYVZ4RXhpWmNEMkthR2VOOUhkLU1sQdIBTEFVX3lxTE1iMjFCcGZaVWpsRTBzV21YTjduZ2ZoUGRpNGtMTWRGQkk1R3NCWTd2cEQ4WWptRUNCZGEzNEg4US1HNkpjejNNSmRCY0M?oc=5",
+        "observedAt": "2026-12-09T15:07:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
