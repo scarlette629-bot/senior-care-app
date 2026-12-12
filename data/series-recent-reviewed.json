@@ -243,5 +243,25 @@
     "releaseDate": "2026-12-18",
     "releaseSourceUrl": "https://news.tvbs.com.tw/entertainment/drama/4058682",
     "source": "優酷官方待播片庫；預定日期依TVBS報導"
+  },
+  {
+    "id": "recent-cn-fire-investigator",
+    "title": "火場追凶",
+    "aliases": [
+      "火场追凶",
+      "Fire Investigator"
+    ],
+    "type": "陸劇",
+    "platform": "優酷",
+    "cast": "許凱、劉奕鐵、王子璇、杜淳",
+    "description": "火災調查員俞瞳憑藉特殊四色視覺能力，與刑警林耀耀搭檔調查連環縱火案件，逐步追查十二年前的舊案真相。",
+    "url": "https://so.youku.com/search_video/q_%E7%81%AB%E5%9C%BA%E8%BF%BD%E5%87%B6",
+    "releaseDate": "2026-12-11",
+    "releaseSourceUrl": "https://ent.cri.cn/20261211/9ba4c0b2-2a76-419c-bfd8-50dc9a5268c5.html",
+    "source": "優酷官方微博開播公告；國際在線報導",
+    "verified": true,
+    "releasePrecision": "day",
+    "releaseStatus": "released",
+    "availabilityNote": "2026年12月11日於優酷獨播；台灣地區實際播放權限依平台頁面為準。"
   }
 ]
