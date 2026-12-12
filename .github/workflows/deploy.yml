@@ -21,7 +21,7 @@ env:
   WECARE_STABLE_SHA: 1c7545150502fee79b90b562a86c6edbc2c346d7
 jobs:
   build:
-    if: ${{ github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' || github.event.workflow_run.name == 'Refresh official CPBL schedule' || github.event.workflow_run.name == 'Discover new series daily' || github.event.workflow_run.name == 'Refresh weekly Chinese topics') }}
+    if: ${{ github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' || github.event.workflow_run.name == 'Refresh official CPBL schedule' || github.event.workflow_run.name == 'Refresh weekly Chinese topics') }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
