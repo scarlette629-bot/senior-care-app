@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.04",
-  "updatedAt": "2026-12-13T07:45+08:00",
+  "updatedAt": "2026-12-13T08:20+08:00",
   "categories": {
     "陸劇": [
       {
@@ -713,7 +713,7 @@
       "availabilityNote": "日期為首播；地區播放權限以平台為準。",
       "id": "recent-cn-life-wetv",
       "title": "此刻的生活",
-      "platform": "WeTV",
+      "platform": "WeTV／騰訊視頻",
       "cast": "唐嫣、彭冠英、俞飛鴻、古力娜扎、朱珠",
       "description": "北京夫妻因購屋問題陷入婚姻危機，與身邊好友一同面對家庭、工作與人生選擇。",
       "url": "https://v.wetv.vip/zh-cn/play/87xnux3717qqg4n",
@@ -761,20 +761,20 @@
       "verified": true,
       "releasePrecision": "day",
       "releaseStatus": "upcoming",
-      "availabilityNote": "預定日期依來源；實際上架及台灣播放權限以官方公告為準。",
+      "availabilityNote": "預定12月16日；平台官方上架及台灣地區權限以實際頁面為準。",
       "id": "recent-cn-liaozhai",
       "title": "新聊齋",
       "aliases": [
         "新聊斋",
         "聊齋"
       ],
-      "platform": "WeTV",
+      "platform": "騰訊視頻",
       "cast": "張淼怡、常華森、宋祖兒、林允",
       "description": "靈狐與捉妖師結伴調查異事，串起六段志怪故事。",
-      "url": "https://wetv.vip/zh-tw/play/nmrrmu3fs9sldn4-%E8%81%8A%E9%BD%8B",
+      "url": "https://v.qq.com/",
       "releaseDate": "2026-12-16",
       "releaseSourceUrl": "https://news.tvbs.com.tw/entertainment/drama/4058682",
-      "source": "WeTV官方預告；預定日期依TVBS報導"
+      "source": "騰訊視頻待播資訊；TVBS 12月陸劇整理"
     },
     {
       "type": "陸劇",
@@ -3059,24 +3059,42 @@
       "availabilityNote": "日期為韓國首播；台灣播放平台與上架日請依當地平台公告。"
     },
     {
-      "id": "recent-cn-fire-investigator",
-      "title": "火場追凶",
+      "id": "recent-cn-jifeng",
+      "title": "疾風勁草",
       "aliases": [
-        "火场追凶",
-        "Fire Investigator"
+        "疾风劲草"
       ],
       "type": "陸劇",
       "platform": "優酷",
-      "cast": "許凱、劉奕鐵、王子璇、杜淳",
-      "description": "火災調查員俞瞳憑藉特殊四色視覺能力，與刑警林耀耀搭檔調查連環縱火案件，逐步追查十二年前的舊案真相。",
-      "url": "https://so.youku.com/search_video/q_%E7%81%AB%E5%9C%BA%E8%BF%BD%E5%87%B6",
-      "releaseDate": "2026-12-11",
-      "releaseSourceUrl": "https://ent.cri.cn/20261211/9ba4c0b2-2a76-419c-bfd8-50dc9a5268c5.html",
-      "source": "優酷官方微博開播公告；國際在線報導",
+      "cast": "郭京飛、宋茜、曹駿、黃覺、惠英紅",
+      "description": "一對看似平凡的夫妻各自藏有身分與過往，在現代都市的國安反諜任務中展開合作與周旋。",
+      "url": "https://www.youku.com/",
+      "releaseDate": "2026-12-04",
+      "releaseSourceUrl": "https://news.tvbs.com.tw/entertainment/drama/4058682",
+      "source": "TVBS 2026年12月陸劇整理；優酷播出資訊",
       "verified": true,
       "releasePrecision": "day",
       "releaseStatus": "released",
-      "availabilityNote": "2026年12月11日於優酷獨播；台灣地區實際播放權限依平台頁面為準。"
+      "availabilityNote": "12月4日開播；台灣地區播放權限以平台頁面為準。"
+    },
+    {
+      "id": "recent-cn-fengying",
+      "title": "烽影燃梅香",
+      "aliases": [
+        "烽影燃梅香"
+      ],
+      "type": "陸劇",
+      "platform": "優酷／愛奇藝",
+      "cast": "王楚然、李宏毅",
+      "description": "古裝奇幻故事，以一體雙魂與亂世權謀為主軸。",
+      "url": "https://www.youku.com/",
+      "releaseDate": "2026-12-30",
+      "releaseSourceUrl": "https://news.tvbs.com.tw/entertainment/drama/4058682",
+      "source": "TVBS 2026年12月陸劇整理；預定播出資訊",
+      "verified": true,
+      "releasePrecision": "day",
+      "releaseStatus": "upcoming",
+      "availabilityNote": "預定12月30日；實際上架日期及地區播放權限以官方公告為準。"
     }
   ],
   "cpblGames": [],
