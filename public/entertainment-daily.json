@@ -5090,15 +5090,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-07",
     "weekEnd": "2026-12-13",
-    "checkedAt": "2026-12-12T19:34:01+08:00",
-    "updatedAt": "2026-12-12T19:34:01+08:00",
-    "lastSuccessfulAt": "2026-12-12T19:34:01+08:00",
+    "checkedAt": "2026-12-12T22:44:52+08:00",
+    "updatedAt": "2026-12-12T22:44:52+08:00",
+    "lastSuccessfulAt": "2026-12-12T22:44:52+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-12T19:34:01+08:00",
+        "checkedAt": "2026-12-12T22:44:52+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5112,7 +5112,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-12T19:34:01+08:00",
+        "checkedAt": "2026-12-12T22:44:52+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5126,7 +5126,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-12T19:34:01+08:00",
+        "checkedAt": "2026-12-12T22:44:52+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5147,7 +5147,7 @@
         "type": "綜藝",
         "source": "Yahoo新聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPVS1kTExQY1pOS3VEaUQ2NDJUdnZxNHpvMHJRZVM2YnRkSjJNQUlqaDNRbDgxRUctTkc5Tlo1eHdPcFRnMTZHSW1WYmg4VWFnazNaaENIYWFWWUtxM1U0M2RwVDZiZkg5VDY5YkhuNjNQak9ySXVwWTlpR3lGeXdzYlN4Ym01cXhVZWRUT0gyQVFWWVZlNHRfdjFEUjlfeS1NdmNUdExLaThIclYtVjliaklsNVhfOXQ1Ym9zR08zRXhaakRmcXRCVDhuWHhHckZleG1KN05lR3lyNW5Qc3ZhLWFBUm84SkQwV2RjTTdZdXdpR0dnMzRWX1hfU0FUdlZBZnhwZzEzSlp6UWw3VEZ3eHpYSzhwQS0wSnJyVWFNREZsSVRXbEdlOVlmeC1DRlcxTDVlRTM2NUQ1VDdF?oc=5",
-        "observedAt": "2026-12-12T15:28:00+08:00",
+        "observedAt": "2026-12-12T15:40:04+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
