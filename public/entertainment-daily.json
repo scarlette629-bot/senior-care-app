@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.04",
-  "updatedAt": "2026-12-13T08:20+08:00",
+  "updatedAt": "2026-12-13T10:06+08:00",
   "categories": {
     "陸劇": [
       {
@@ -80,16 +80,16 @@
         "source": "ELLE"
       },
       {
-        "title": "2026 韓劇清單！10部 Netflix、Disney+ 必追片單：邊佑錫韓韶禧《我獨自升級》、高允貞《努力克服自卑的我們》 - Marie Claire 美麗佳人",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wR2tFSE9icEJ6QjJ1MFpiaEx2Qjh3NG1KSUZBUEh5SHJZTmV2UTVCMUNyMm5SLVNwaTBFdzBPMWluY1BicVhaWVNYQ2hxQ0JnT3U3U1J2akx4WjFiYmVNaWJnRjZNY2Y3?oc=5",
-        "published": "Mon, 18 May 2026 07:00:00 GMT",
-        "source": "Marie Claire 美麗佳人"
-      },
-      {
         "title": "2026 Disney+必追影集片單推薦！陸劇《尚公主》、日韓劇《莓好遇見你》、皮克斯動畫電影《玩具總動員5》等40+部最新片單請收藏！ - Harper's BAZAAR",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RNGlWcloyRkdOTmxKSTVuZXRpOHZwVGJQMDRqLWIydVREdzF6UzZER3RLNThVNnBJV1R1c2NwV25ZTVdBTkVSRm5QbFhseW5ra2RSakdJWWdMcFRYUjR0TVZVa3FEeVFHbC15ZUFiWENqWHNhMXEtR3R1WXA4ejA?oc=5",
         "published": "Sun, 20 Sep 2026 07:00:00 GMT",
         "source": "Harper's BAZAAR"
+      },
+      {
+        "title": "2026 韓劇清單！10部 Netflix、Disney+ 必追片單：邊佑錫韓韶禧《我獨自升級》、高允貞《努力克服自卑的我們》 - Marie Claire 美麗佳人",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wR2tFSE9icEJ6QjJ1MFpiaEx2Qjh3NG1KSUZBUEh5SHJZTmV2UTVCMUNyMm5SLVNwaTBFdzBPMWluY1BicVhaWVNYQ2hxQ0JnT3U3U1J2akx4WjFiYmVNaWJnRjZNY2Y3?oc=5",
+        "published": "Mon, 18 May 2026 07:00:00 GMT",
+        "source": "Marie Claire 美麗佳人"
       },
       {
         "title": "【10月韓劇推薦】12部海量新劇：Netflix《Doctor X》金智媛回歸、金裕貞《百日謊言》、Disney+柳演錫《謊言》 - Yahoo新聞",
@@ -150,16 +150,16 @@
         "source": "La Vie | 設計美學"
       },
       {
-        "title": "從《池袋西口公園》到Netflix新劇《有人剛好提起我嗎？》：宮藤官九郎如何成為日本最有趣的鬼才編劇？ - VERSE雜誌",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KTmhtdzVXLXBQejJQN09zTTE0cEJLMW1yTGwtekdhWE53enVmWTh2N1VmX2N2bnZtQ2pKWm5ILU44aU00Y0xjcTVqQmNMWGp1a3dqRWhpVEczOGhQS1dUR0tnZElndw?oc=5",
-        "published": "Sun, 25 Oct 2026 07:00:00 GMT",
-        "source": "VERSE雜誌"
-      },
-      {
         "title": "Netflix日劇《LOST 10》6大看點！橫濱流星、小栗旬主演，北海道山難72小時生死救援藏驚人真相 - ELLE",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeW1tYXc5X19FbnVrbm1sRVB1bjlmSy1Hd3B2eXlDX01qVnh2SnhnbTJCLVhyaFJqN21sNVVvcmJrSzNfV2txMlA1SHpsRHFMLTkzdWVmd1ZkX2tDNWRqTU5HT3NkMEpZS09iVkc4ay1aSVc4THRvMEt2YmFMcEltVVdTMDg2LWhCZlBwalpqekw?oc=5",
         "published": "Thu, 22 Oct 2026 07:00:00 GMT",
         "source": "ELLE"
+      },
+      {
+        "title": "從《池袋西口公園》到Netflix新劇《有人剛好提起我嗎？》：宮藤官九郎如何成為日本最有趣的鬼才編劇？ - VERSE雜誌",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KTmhtdzVXLXBQejJQN09zTTE0cEJLMW1yTGwtekdhWE53enVmWTh2N1VmX2N2bnZtQ2pKWm5ILU44aU00Y0xjcTVqQmNMWGp1a3dqRWhpVEczOGhQS1dUR0tnZElndw?oc=5",
+        "published": "Sun, 25 Oct 2026 07:00:00 GMT",
+        "source": "VERSE雜誌"
       }
     ],
     "歐美劇": [
@@ -549,44 +549,6 @@
       "source": "Netflix Tudum 官方預定檔期",
       "url": "https://www.netflix.com/title/81737965",
       "verified": true
-    },
-    {
-      "id": "recent-cn-jifeng",
-      "title": "疾風勁草",
-      "aliases": [
-        "疾风劲草"
-      ],
-      "type": "陸劇",
-      "platform": "優酷",
-      "cast": "郭京飛、宋茜、曹駿、黃覺、惠英紅",
-      "description": "一對看似平凡的夫妻各自藏有身分與過往，在現代都市的國安反諜任務中展開合作與周旋。",
-      "url": "https://www.youku.com/",
-      "releaseDate": "2026-12-04",
-      "releaseSourceUrl": "https://news.tvbs.com.tw/entertainment/drama/4058682",
-      "source": "TVBS 2026年12月陸劇整理；優酷播出資訊",
-      "verified": true,
-      "releasePrecision": "day",
-      "releaseStatus": "released",
-      "availabilityNote": "12月4日開播；台灣地區播放權限以平台頁面為準。"
-    },
-    {
-      "id": "recent-cn-fengying",
-      "title": "烽影燃梅香",
-      "aliases": [
-        "烽影燃梅香"
-      ],
-      "type": "陸劇",
-      "platform": "優酷／愛奇藝",
-      "cast": "王楚然、李宏毅",
-      "description": "古裝奇幻故事，以一體雙魂與亂世權謀為主軸。",
-      "url": "https://www.youku.com/",
-      "releaseDate": "2026-12-30",
-      "releaseSourceUrl": "https://news.tvbs.com.tw/entertainment/drama/4058682",
-      "source": "TVBS 2026年12月陸劇整理；預定播出資訊",
-      "verified": true,
-      "releasePrecision": "day",
-      "releaseStatus": "upcoming",
-      "availabilityNote": "預定12月30日；實際上架日期及地區播放權限以官方公告為準。"
     },
     {
       "id": "recent-kr-boundless",
@@ -3139,7 +3101,7 @@
   "cpblDataMode": "official",
   "cpblValidUntil": "2026-12-13T10:58:08+08:00",
   "chinaDramaNewTitles": {
-    "checkedAt": "2026-12-12T19:34+08:00",
+    "checkedAt": "2026-12-13T10:06+08:00",
     "items": [
       {
         "title": "雲初令",
@@ -3183,9 +3145,9 @@
       },
       {
         "title": "兩京十五日",
-        "publishedAt": "2026-12-04T00:00+08:00",
+        "publishedAt": "2026-12-04T16:00+08:00",
         "source": "BEAUTY美人圈",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UdGRfY0dFOUdfRHJIWjY5cHdTZjhyVU5IMlVIT2VoZjJ1ajRfOHc0eG85dGh1MEFCcXFIS21nQUJWNzdKVEcxUkpLZ2tDZHVvLXfSAVJBVV95cUxPVHRkX2NHRTlHX0RySFo2OXB3U2Y4clVOSDJVSE9laGYydWo0Xzh3NHhvOXRodTBBQnFxSEttZ0FCVjc3SlRHMVJKS2drQ2R1by13?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SeG5rYTJXSUtQRFZ0Q1F2VlpMTGF2czFuOHhBY20wTUMwcEFSbnN2aXVtU1JQMU0xR3lKZVdWV2c1VHpkQ1ZOYWV6QzDSAVJBVV95cUxPVHRkX2NHRTlHX0RySFo2OXB3U2Y4clVOSDJVSE9laGYydWo0Xzh3NHhvOXRodTBBQnFxSEttZ0FCVjc3SlRHMVJKS2drQ2R1by13?oc=5",
         "status": "新聞提及（尚未核實正式開播）",
         "headline": "《兩京十五日》結局劇荒？10部Netflix「稱不上零負評但意外好看」陸劇！這部追過都推 - BEAUTY美人圈"
       },
@@ -3222,7 +3184,7 @@
         "headline": "手都快捏碎了！6部「為虐降智」陸劇，線上看《臨江仙》讓人急到跳腳 - Bella.tw儂儂"
       }
     ],
-    "lastSuccessfulAt": "2026-12-12T19:34+08:00",
+    "lastSuccessfulAt": "2026-12-13T10:06+08:00",
     "status": "success",
     "sources": [
       {
@@ -5405,36 +5367,22 @@
   "weeklyStreaming": {
     "weekStart": "2026-12-07",
     "weekEnd": "2026-12-13",
-    "updatedAt": "2026-12-12T19:34+08:00",
+    "updatedAt": "2026-12-13T10:06+08:00",
     "market": "台灣關注的三大串流平台",
     "method": "官方新公告或本週新上架優先；其餘為當週相關消息，不宣稱平台排行",
     "items": [
       {
         "id": "rss-韓劇-0-20261210",
-        "title": "Netflix《夢響年代》開播衝年底神劇！宋慧喬、孔劉首度合作，上演韓娛血淚史，三部曲上線時間懶人包 - Cosmopolitan",
-        "type": "韓劇",
-        "interests": [
-          "韓劇"
-        ],
-        "platform": "Netflix",
-        "eventAt": "2026-12-10T18:49+08:00",
-        "eventLabel": "本週媒體消息（非官方熱度榜）",
-        "source": "Cosmopolitan",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaF9FZU1EdHR0cGo4VmJhbHVSU25rTGlzajdTME5jWTJ6UjVXQVU3dklKQ29GU0JPZjdKTndtRzA2cEduRkZGb1ExVVN3eWJMUHMxTjhweVdMMEk4Q2E0M1RXV2pLd1Y2SExnc2l0cS1nT1JjNmdkT2x5czIyMk44NUxQN0Radw?oc=5",
-        "evidenceType": "本週新聞"
-      },
-      {
-        "id": "rss-韓劇-1-20261208",
-        "title": "雷/《信號2》第二季6大燒腦看點：首播案件超毛！有人變反派？「無線電重啟」過去&未來改變了...第一季戰友VS.第二季死對頭？ - Yahoo新聞",
+        "title": "金銀姬神劇《信號2》終於回歸！李帝勳曾積極催稿、趙震雄引退曾考慮AI換臉？4大製作秘辛解密 - ELLE",
         "type": "韓劇",
         "interests": [
           "韓劇"
         ],
         "platform": "HBO Max",
-        "eventAt": "2026-12-08T23:51+08:00",
+        "eventAt": "2026-12-10T13:23+08:00",
         "eventLabel": "本週媒體消息（非官方熱度榜）",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi1AVBVV95cUxNS1FHdmhpcV9ON0QxeVJBWk1mUVpEcjBNUFo2TEwyeFVFcWoyNmdKWFpaa0NWU0FoT1dQcEZxZTRWV2dUWXJ2MUIyemdGVnhORTRIMGtRQnh3UGlkajQ1ZG5KNnViNmgxQS0taGN4SHM3aHRyLWhWYUI5bWxwaTY4OFpaNk5RUEQtQ0lJdWU1SmhnRXIzZ2xNU0Q0cFNJTVhKcmsyU0JYbEk1RUR0RWFNX2haaTR1cUhBUFRIeEhudDc1ZU13b3B3cmNCcEdCT2tURU5RQmVrVlhpdExFdksxcGxlY0NoWUJrS0tGVXpndDlBZkV5eFZMRWQxeldvUTRTdTBIN3JNa2xKQ3pTNjZ0UU8tVkpTUmRONnRkZ3FadDF1QTVRQWhYcVBWOGV6UjJBVlIxajhLTE0tSUU4N3RHLTdPQTR4MlJqakVFOG9uSmlCT2UwcFEzQlhHT1ZheEhoMVNEdEJkSHdMOTBzRzlnUjhlQWRvR1NiN2s3MF9Cb1NhdVhMMzEza1VyTDB0d0tlWGhZWW5pbGM0Um9hcm43QmRxUTVjNE5BS2hRNjZNQ2NSeHRUSktjc0Zsa3NpV3VpTEpZcThNcTZwNjdPMWxuZGI1dVhKQzNDQWdiM19PRjRiV09nUENNYXZOcF9KZVJsRHNRUHllYzdLeWdqaFVCSHdXcmREN0hjbGpHUGxQZEUzMjY5TXFwenNhb3V4emdyNEFkQlpNSEVRbHpERE1jOWJ0RlBNemgzU1dOOGJSSVBKV0ZXcVR3TDVJQngtRE1qUFVXRkpOaF9Ja1dFOTAzNmtpQ3pWZzcwRTQxaDJ5VWlLVjNLUUhhVmNPMUpUQ25LVWdfekRfS184SV9mbm50QlZ2OGxnekFjM1FrdHUyYVZTUU9DRW01eDdjZ1RGVE5DeWcwSmN6SkVWSmJwelpsaXlRQXRNSnNWbWc4ajVxS3F6dlJw?oc=5",
+        "source": "ELLE",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GWmJfRTFXMmdxS19HT3lWTjlHRlh3eWl6bUtuTVBVaFJuOXJlWVlIZ3czRlRIcWVJVS1zajMyeTl0bU5PbG0xOThGRHhtRndLak5jdmZySVktZTBlb3Zjc3ZfNENlUkdaOFpLOHNWMzhTUnBtbVRJ?oc=5",
         "evidenceType": "本週新聞"
       }
     ]
