@@ -5221,15 +5221,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-07",
     "weekEnd": "2026-12-13",
-    "checkedAt": "2026-12-13T17:20:02+08:00",
-    "updatedAt": "2026-12-13T17:20:02+08:00",
-    "lastSuccessfulAt": "2026-12-13T17:20:02+08:00",
+    "checkedAt": "2026-12-13T21:24:20+08:00",
+    "updatedAt": "2026-12-13T21:24:20+08:00",
+    "lastSuccessfulAt": "2026-12-13T21:24:20+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-13T17:20:02+08:00",
+        "checkedAt": "2026-12-13T21:24:20+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5243,7 +5243,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-13T17:20:02+08:00",
+        "checkedAt": "2026-12-13T21:24:20+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5257,7 +5257,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-13T17:20:02+08:00",
+        "checkedAt": "2026-12-13T21:24:20+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5295,23 +5295,23 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
+        "id": "weekly-088fe7e1c585c7f3",
+        "title": "韓國前國腳金南一夫婦綜藝親密鏡頭引爭議_足球新聞 - 懂球帝",
+        "type": "綜藝",
+        "source": "懂球帝",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0ZmpKZEl1ZW5YZ01iSkMtaGpGMGctdnJiZUpsMlZna25nTWZnNDdidGFhTkNaSk1EZGYtbVlBSmNFa0xQMkdEdWlSZmM1bnBjZHc?oc=5",
+        "observedAt": "2026-12-11T18:06:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-52ff75d35e933e60",
         "title": "2026最紅台劇排行榜！年度必看的10部台灣戲劇，你看過幾部？ - 遠見雜誌",
         "type": "台劇",
         "source": "遠見雜誌",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84eW5vTHE0ejVSdWgxNDc3SzRMOENCajQxcGFPYzQzbU1PZzhKeVdKUzhFWG1PSkRHMDIySEFBVGVaUEtDa3M4R1lXdC1ndw?oc=5",
         "observedAt": "2026-12-11T17:40:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-495d1c1753d3cbe7",
-        "title": "神話幻滅！《綜藝大集合》郭忠祐空中失手慘落地 遊戲意外畫面全場看傻 - Yahoo新聞",
-        "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQX1p3WnFqaE5rLUE1ZHBKZWJ2MHhNSnJ2NlAyR0ktcW8zOHJtWXNBN2NHT0NpRFNFRU1INURWbVYzYzl4SVJ4bWNTS3V0N1Y0S0JTMlQyOUNsUkpYZ0hoUWxiOEpvN3RFcjVCVlpNanVnT1puQ1BJci0zUGFNNERlaFc4bjZnc3VOYVVkQjJkd1VTM3drazh3Ym1jamN5QllYVVV1YlMyZ3hBd3JnM1NBTnZZcHRzM24xVm9xaXR3dkF0VXlwWVdZekVIR2xrUUlRVFFkbFYxZGRjTHVYSzdudUZYSlNYcWVmQXhTbVdvNzFsY2Z5UjBqUUt4Q1F2LW1pOE9MRjd4U2g1VkU2bmZmZVhjYVI2ZHR6U2FzNUdvaGFnT3hfZkdZQ21fN25CUkNueHRSR0pTajF4RDA4VXFqNGxCQjhIZU1Wd1dMWXdCNkU5NUtBdUpXMzJxTU9velBUeS0zZFc0S01YY2RYUGJSUXpvYkpYczJCcEZiVGNPVkt6WjdhTjZPazk4Nlpja3F4bmo1dnhmckJGa2l1eEhycHpDLXVLSGtQYVdON1NuRVVmd0E?oc=5",
-        "observedAt": "2026-12-11T17:00:22+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -5350,12 +5350,12 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-3da04eb45f8d41c7",
-        "title": "台劇《我們的藍調時光》熱播！盤點7大澎湖取景地與順遊景點- 旅遊新聞 - PChome Online 新聞",
-        "type": "台劇",
-        "source": "PChome Online 新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdnU0RVMwdGhCZFViZk9wOUw3U2J6WkJscTcxOVZUVmZfQ1FNN042X2VTRVg1VnZFNFhOTndCVE5IdjBsdmM3QU5ZOUU5Y1lVY2xkZFc3OGEzVEhWM3RFVnFTOVU1dFpJT1ZkOXJMUjgyY1JURXY5QUFQdHlRN2lhWXBHYTFLaW5GWE9UVQ?oc=5",
-        "observedAt": "2026-12-09T08:00:00+08:00",
+        "id": "weekly-695567bf4ee46c44",
+        "title": "討論牆 | TikTok公布2026台灣熱門趨勢！中秋節3,030萬次瀏覽、懷舊綜藝與廟會文化紛紛上榜 - LINE TODAY",
+        "type": "綜藝",
+        "source": "LINE TODAY",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OSXhUcUhVSlZiMGRCUGJ1RGo5emp4VE5NUTR0QjRzMlRyTGZRQlltM2JnYUhfU0NodnE5UHI4bENEZU9lRGUzQ3lJbk1SalpZOVpCWC1oLTJZcWl6VTNQNE9JLTM?oc=5",
+        "observedAt": "2026-12-08T19:39:04+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -5389,17 +5389,6 @@
         "source": "風傳媒",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmZTNaaTk2TVBTX2VSV1ViRVNGRjdCQjduYzhaRlJHbDhBaW8xUTVuNVVsYnV4RXVJNnlVZGFnOVRHSkYybU15VnVPYmJWVEhq?oc=5",
         "observedAt": "2026-12-08T15:41:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-9fffec74711e7974",
-        "title": "《綜藝新時代》阿翔惡整李雅英！背後突倒「白色黏液」氣炸她 雙方急爆拉扯 - Yahoo新聞",
-        "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNNEFjdWJqR0R3OXF0c3V2NW0yME1hVFotTlJfSkF4TjRoZFBQWmR6RTJJdUhKT1ZSNVdfMm1vdHV6eU8yaktwVTBEb29TMnJIQkxqRzVLSjdfSzhmVGlNUFpwRTluenZDVVUxeXg5LVFUR2JOX3VXd20yb1hZODNIbWpoRUdoc0Jja1hyOGQ0dHZRbFlIS3ljOGhUYjhIZDlFbTdJY0FEZ3Y4MUU4dXJKX1dnMFZPZTBRMU1uM0xiR05HQWtxcU1Bc3AzQTMtb0twY2xNUVRKUFlNUFN1cGIxb1JKRHlwQ0lMcmoxTC04RFZFLVFVQ1kxTmZDMml1M3pZN3hWcEhYdkVyQlZrOG1FR1NTVzhqdFJBaDQ1cklCZFg4YmJrQmlteVItemtrWFpqMG9ja2FQZTNzQVNRTWxwWjktNTc0YzgyMldCUldUWk9PMV9BbU9kb0Q2dlBiWWd4ZzlTWnh3UHF3czgy?oc=5",
-        "observedAt": "2026-12-07T18:23:28+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -5444,6 +5433,17 @@
         "source": "壹哥的科技生活",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NdHF5YW02U1p5eW5ZcC1Da0hsWlJQVkw3WVc3U19OZEJzcDQzYkw4UmFTZnJYdG5ZbUJCWkY5M0ZGTW1FSHo5YktHSQ?oc=5",
         "observedAt": "2026-12-07T14:15:15+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-6e9f1d1b4487317e",
+        "title": "台劇《我們的藍調時光》周渝民演賣貨老闆暗戀張鈞甯超揪心 憑2關鍵Netflix收視火速奪冠 - 上報",
+        "type": "台劇",
+        "source": "上報",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEb1hTaEZMZ0xFOTZYcUh0VThGMklsNEd1Q3VLLUdEMHh6aTlUUGExbDNhTEZGVUM5NVdTN0w2ZU9BRldsUHpWUjJBOG41TkhlX3ViY1ZGWm5sSktEcmdtWHR3aHZnQnlnQlE?oc=5",
+        "observedAt": "2026-12-07T12:27:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
