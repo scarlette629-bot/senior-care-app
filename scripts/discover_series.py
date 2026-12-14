@@ -324,7 +324,7 @@ def sbs_program_ids(page):
     ids=list(dict.fromkeys(re.findall(r'(?:https?:)?//programs\.sbs\.co\.kr/drama/([a-zA-Z0-9_-]+)/',html.unescape(page))))
     if not ids:
         raise ValueError('SBS drama links unavailable')
-    # Award-show hubs are not drama titles; do not add them to the drama catalogue.
+    # Award-show hubs are not drama titles; keep them out of drama translation review.
     return [slug for slug in ids if slug != '2026drama'][:20]
 
 
