@@ -299,6 +299,24 @@ SBS_TRANSLATIONS = {
         'releaseDate': '2026-10-09',
         'releaseSourceUrl': 'https://programs.sbs.co.kr/drama/doctorx/vod/88585/22000637949',
     },
+    'goodpartner2': {
+        'title': '好夥伴2',
+        'originalTitle': '굿파트너2',
+        'originalDescription': '국내 최초 이혼 로펌의 대표 변호사 차은경이 지독한 인연의 파트너와 손잡고 피할 수 없는 도전에 나서는 휴먼 법정 오피스 드라마',
+        'description': '離婚律師事務所的代表律師車恩京，與命運糾葛深厚的夥伴攜手，迎接無法迴避的挑戰。以離婚訴訟為核心，描寫律師們的職場與人生。',
+        'cast': '張娜拉、金惠奫、朴海鎮、表志勳',
+        'releaseDate': '2026-11-20',
+        'releaseSourceUrl': 'https://programs.sbs.co.kr/programTemplate/amp/vod/goodpartner2/22000640081',
+    },
+    'ninetosix': {
+        'title': '朝九晚六',
+        'originalTitle': '나인 투 식스',
+        'originalDescription': '일로 자신을 증명하며 살아온 이성적인 여자가, 다정하고 감성적인 남자를 만나 일과 사랑, 행복의 기준을 다시 써 내려가는 온앤오프 워러밸 로맨스',
+        'description': '理性、習慣以工作證明自己的女子，遇上溫柔感性的男子，兩人重新思考工作、愛情與幸福的定義，展開一段職場與生活交織的浪漫故事。',
+        'cast': '朴敏英、陸星材、高洙、朱賢英',
+        'releaseDate': '2026-11-25',
+        'releaseSourceUrl': 'https://programs.sbs.co.kr/programTemplate/amp/vod/ninetosix/22000640240',
+    },
 }
 
 
@@ -306,10 +324,7 @@ def sbs_program_ids(page):
     ids=list(dict.fromkeys(re.findall(r'(?:https?:)?//programs\.sbs\.co\.kr/drama/([a-zA-Z0-9_-]+)/',html.unescape(page))))
     if not ids:
         raise ValueError('SBS drama links unavailable')
-    return ids[:20]
-
-
-def parse_sbs(page, slug, now):
+    # Award-show hubs are not drama titles; do not add them to the drama catalogue.\n    return [slug for slug in ids if slug != '2026drama'][:20]\n\n\ndef parse_sbs(page, slug, now):
     from html.parser import HTMLParser
     class Metadata(HTMLParser):
         def __init__(self):
