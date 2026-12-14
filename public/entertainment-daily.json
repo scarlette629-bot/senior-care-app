@@ -825,7 +825,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/83172503",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -846,7 +846,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/82027980",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -867,7 +867,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/82635638",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -879,6 +879,27 @@
       "firstSeenAt": "2026-12-04T09:16:59+08:00"
     },
     {
+      "id": "netflix-auto-82698976",
+      "title": "欠妳的那場婚禮",
+      "type": "台劇",
+      "platform": "Netflix",
+      "cast": "張孝全、朱軒洋、蘇慧倫、蒲禾菲、謝盈萱",
+      "description": "在這座充滿野心與街頭氣息的城市，竄紅的名聲讓音樂人和他的夥伴喘不過氣。當光鮮的人設撞上不堪的現實，他們的生活開始失控。",
+      "source": "Netflix 台灣官方作品頁（自動核對）",
+      "url": "https://www.netflix.com/tw/title/82698976",
+      "verified": true,
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
+      "autoDiscovered": true,
+      "releasePrecision": "year",
+      "releaseWindow": "2026 年作品；確切上架日未核實",
+      "releaseStatus": "catalogue-listed",
+      "releaseSourceUrl": "https://www.netflix.com/tw/title/82698976",
+      "catalogueYear": 2026,
+      "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
+      "platformAvailabilityVerified": false,
+      "firstSeenAt": "2026-12-05T11:44:28+08:00"
+    },
+    {
       "id": "netflix-auto-81639911",
       "title": "嗨! 營業中",
       "type": "綜藝",
@@ -888,7 +909,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/81639911",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -909,7 +930,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/83124329",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "day",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -924,25 +945,25 @@
       "firstSeenAt": "2026-10-26T17:20:13+08:00"
     },
     {
-      "id": "netflix-auto-82698976",
-      "title": "欠妳的那場婚禮",
+      "id": "netflix-auto-82912092",
+      "title": "成名在望",
       "type": "台劇",
       "platform": "Netflix",
-      "cast": "張孝全、朱軒洋、蘇慧倫、蒲禾菲、謝盈萱",
-      "description": "在這座充滿野心與街頭氣息的城市，竄紅的名聲讓音樂人和他的夥伴喘不過氣。當光鮮的人設撞上不堪的現實，他們的生活開始失控。",
+      "cast": "李國毅、蔡亘晏、姚淳耀、龍天翔、段鈞豪",
+      "description": "兩名好友在高中畢業後因故分道揚鑣，十年後因一起重大綁架案再度重逢，一人成了警察，另一人則是被害人。",
       "source": "Netflix 台灣官方作品頁（自動核對）",
-      "url": "https://www.netflix.com/tw/title/82698976",
+      "url": "https://www.netflix.com/tw/title/82912092",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
       "releaseStatus": "catalogue-listed",
-      "releaseSourceUrl": "https://www.netflix.com/tw/title/82698976",
+      "releaseSourceUrl": "https://www.netflix.com/tw/title/82912092",
       "catalogueYear": 2026,
       "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
       "platformAvailabilityVerified": false,
-      "firstSeenAt": "2026-12-05T11:44:28+08:00"
+      "firstSeenAt": "2026-12-04T09:16:59+08:00"
     },
     {
       "id": "netflix-auto-82706229",
@@ -954,33 +975,12 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/82706229",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
       "releaseStatus": "catalogue-listed",
       "releaseSourceUrl": "https://www.netflix.com/tw/title/82706229",
-      "catalogueYear": 2026,
-      "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
-      "platformAvailabilityVerified": false,
-      "firstSeenAt": "2026-12-04T09:16:59+08:00"
-    },
-    {
-      "id": "netflix-auto-82912092",
-      "title": "成名在望",
-      "type": "台劇",
-      "platform": "Netflix",
-      "cast": "李國毅、蔡亘晏、姚淳耀、龍天翔、段鈞豪",
-      "description": "兩名好友在高中畢業後因故分道揚鑣，十年後因一起重大綁架案再度重逢，一人成了警察，另一人則是被害人。",
-      "source": "Netflix 台灣官方作品頁（自動核對）",
-      "url": "https://www.netflix.com/tw/title/82912092",
-      "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
-      "autoDiscovered": true,
-      "releasePrecision": "year",
-      "releaseWindow": "2026 年作品；確切上架日未核實",
-      "releaseStatus": "catalogue-listed",
-      "releaseSourceUrl": "https://www.netflix.com/tw/title/82912092",
       "catalogueYear": 2026,
       "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
       "platformAvailabilityVerified": false,
@@ -996,7 +996,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/82698956",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -1017,7 +1017,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/82687339",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -1038,7 +1038,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/82835340",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -1059,7 +1059,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/82682433",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -1080,7 +1080,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/82682379",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -1101,7 +1101,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/81947300",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -1113,21 +1113,21 @@
       "firstSeenAt": "2026-12-04T09:16:59+08:00"
     },
     {
-      "id": "netflix-auto-81653386",
-      "title": "魔鬼的計謀",
-      "type": "綜藝",
+      "id": "netflix-auto-82682338",
+      "title": "金特務：本色回歸",
+      "type": "韓劇",
       "platform": "Netflix",
-      "cast": "金東載、Nucksal、XITSUH、張星銀、神童",
-      "description": "這是一場考驗機敏、謀略與智慧的遊戲，參賽者在 7 天 6 夜中捉對廝殺，最後會是誰登上冠軍寶座？",
+      "cast": "蘇志燮、崔大勳、尹敬浩、朱相昱、孫娜恩",
+      "description": "不起眼老爸的女兒失蹤，他拿出塵封的特務技能追查女兒下落，卻引來危險的關注。",
       "source": "Netflix 台灣官方作品頁（自動核對）",
-      "url": "https://www.netflix.com/tw/title/81653386",
+      "url": "https://www.netflix.com/tw/title/82682338",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
       "releaseStatus": "catalogue-listed",
-      "releaseSourceUrl": "https://www.netflix.com/tw/title/81653386",
+      "releaseSourceUrl": "https://www.netflix.com/tw/title/82682338",
       "catalogueYear": 2026,
       "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
       "platformAvailabilityVerified": false,
@@ -1143,7 +1143,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/83132023",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -1155,21 +1155,21 @@
       "firstSeenAt": "2026-12-06T11:23:47+08:00"
     },
     {
-      "id": "netflix-auto-82682338",
-      "title": "金特務：本色回歸",
+      "id": "netflix-auto-81941626",
+      "title": "罪藍之路",
       "type": "韓劇",
       "platform": "Netflix",
-      "cast": "蘇志燮、崔大勳、尹敬浩、朱相昱、孫娜恩",
-      "description": "不起眼老爸的女兒失蹤，他拿出塵封的特務技能追查女兒下落，卻引來危險的關注。",
+      "cast": "孫錫求、永山瑛太、鄭在詠、坂口健太郎、金新綠",
+      "description": "殘忍凶案和謎樣訊息跨越國境接連出現，兩名刑警聯手追查，然而奪命真相其實就潛藏在咫尺之間。",
       "source": "Netflix 台灣官方作品頁（自動核對）",
-      "url": "https://www.netflix.com/tw/title/82682338",
+      "url": "https://www.netflix.com/tw/title/81941626",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
       "releaseStatus": "catalogue-listed",
-      "releaseSourceUrl": "https://www.netflix.com/tw/title/82682338",
+      "releaseSourceUrl": "https://www.netflix.com/tw/title/81941626",
       "catalogueYear": 2026,
       "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
       "platformAvailabilityVerified": false,
@@ -1185,12 +1185,54 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/81997887",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
       "releaseStatus": "catalogue-listed",
       "releaseSourceUrl": "https://www.netflix.com/tw/title/81997887",
+      "catalogueYear": 2026,
+      "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
+      "platformAvailabilityVerified": false,
+      "firstSeenAt": "2026-12-04T09:16:59+08:00"
+    },
+    {
+      "id": "netflix-auto-81653386",
+      "title": "魔鬼的計謀",
+      "type": "綜藝",
+      "platform": "Netflix",
+      "cast": "金東載、Nucksal、XITSUH、張星銀、神童",
+      "description": "這是一場考驗機敏、謀略與智慧的遊戲，參賽者在 7 天 6 夜中捉對廝殺，最後會是誰登上冠軍寶座？",
+      "source": "Netflix 台灣官方作品頁（自動核對）",
+      "url": "https://www.netflix.com/tw/title/81653386",
+      "verified": true,
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
+      "autoDiscovered": true,
+      "releasePrecision": "year",
+      "releaseWindow": "2026 年作品；確切上架日未核實",
+      "releaseStatus": "catalogue-listed",
+      "releaseSourceUrl": "https://www.netflix.com/tw/title/81653386",
+      "catalogueYear": 2026,
+      "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
+      "platformAvailabilityVerified": false,
+      "firstSeenAt": "2026-12-04T09:16:59+08:00"
+    },
+    {
+      "id": "netflix-auto-81444051",
+      "title": "獵犬",
+      "type": "韓劇",
+      "platform": "Netflix",
+      "cast": "禹棹奐、李相二、鄭智薰、崔始源、崔永葰",
+      "description": "面對殘暴嗜血的敵人，兩位年輕拳擊手並肩合作，冒著生命危險伸張正義，保護身邊的人。",
+      "source": "Netflix 台灣官方作品頁（自動核對）",
+      "url": "https://www.netflix.com/tw/title/81444051",
+      "verified": true,
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
+      "autoDiscovered": true,
+      "releasePrecision": "year",
+      "releaseWindow": "2026 年作品；確切上架日未核實",
+      "releaseStatus": "catalogue-listed",
+      "releaseSourceUrl": "https://www.netflix.com/tw/title/81444051",
       "catalogueYear": 2026,
       "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
       "platformAvailabilityVerified": false,
@@ -1206,7 +1248,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/81769466",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -1218,27 +1260,6 @@
       "firstSeenAt": "2026-12-09T14:58:05+08:00"
     },
     {
-      "id": "netflix-auto-81941626",
-      "title": "罪藍之路",
-      "type": "韓劇",
-      "platform": "Netflix",
-      "cast": "孫錫求、永山瑛太、鄭在詠、坂口健太郎、金新綠",
-      "description": "殘忍凶案和謎樣訊息跨越國境接連出現，兩名刑警聯手追查，然而奪命真相其實就潛藏在咫尺之間。",
-      "source": "Netflix 台灣官方作品頁（自動核對）",
-      "url": "https://www.netflix.com/tw/title/81941626",
-      "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
-      "autoDiscovered": true,
-      "releasePrecision": "year",
-      "releaseWindow": "2026 年作品；確切上架日未核實",
-      "releaseStatus": "catalogue-listed",
-      "releaseSourceUrl": "https://www.netflix.com/tw/title/81941626",
-      "catalogueYear": 2026,
-      "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
-      "platformAvailabilityVerified": false,
-      "firstSeenAt": "2026-12-04T09:16:59+08:00"
-    },
-    {
       "id": "netflix-auto-80994082",
       "title": "亞森·羅蘋",
       "type": "歐美劇",
@@ -1248,7 +1269,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/80994082",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -1260,21 +1281,21 @@
       "firstSeenAt": "2026-12-04T09:16:59+08:00"
     },
     {
-      "id": "netflix-auto-81682935",
-      "title": "黑鴿",
-      "type": "歐美劇",
+      "id": "netflix-auto-81904993",
+      "title": "莎拉的真偽人生",
+      "type": "韓劇",
       "platform": "Netflix",
-      "cast": "綺拉·奈特莉、班·維蕭、莎拉·蘭開夏、安德魯·巴肯南、妮芙·坎貝爾",
-      "description": "一名臥底間諜和政治人物結婚，她仰賴殺手老友協助，祕密執行任務，並小心維繫雙重身分。",
+      "cast": "申惠善、李浚赫",
+      "description": "城中的一具屍體、崛起的奢侈品牌，還有抽絲剝繭的刑警。這名女子的故事一變再變，背後的真相究竟為何？",
       "source": "Netflix 台灣官方作品頁（自動核對）",
-      "url": "https://www.netflix.com/tw/title/81682935",
+      "url": "https://www.netflix.com/tw/title/81904993",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
       "releaseStatus": "catalogue-listed",
-      "releaseSourceUrl": "https://www.netflix.com/tw/title/81682935",
+      "releaseSourceUrl": "https://www.netflix.com/tw/title/81904993",
       "catalogueYear": 2026,
       "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
       "platformAvailabilityVerified": false,
@@ -1290,7 +1311,7 @@
       "source": "Netflix 台灣官方作品頁（自動核對）",
       "url": "https://www.netflix.com/tw/title/82682401",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -1300,6 +1321,48 @@
       "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
       "platformAvailabilityVerified": false,
       "firstSeenAt": "2026-12-04T09:16:59+08:00"
+    },
+    {
+      "id": "netflix-auto-82682323",
+      "title": "我的王室死對頭",
+      "type": "韓劇",
+      "platform": "Netflix",
+      "cast": "林知衍、許南俊、張昇造",
+      "description": "朝鮮時代的惡女難逃一死，再睜開眼卻來到了現代首爾。她隨即遇見一個性格冷酷的財閥繼承人，此人或許正是她改寫自己命運的最後機會。",
+      "source": "Netflix 台灣官方作品頁（自動核對）",
+      "url": "https://www.netflix.com/tw/title/82682323",
+      "verified": true,
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
+      "autoDiscovered": true,
+      "releasePrecision": "year",
+      "releaseWindow": "2026 年作品；確切上架日未核實",
+      "releaseStatus": "catalogue-listed",
+      "releaseSourceUrl": "https://www.netflix.com/tw/title/82682323",
+      "catalogueYear": 2026,
+      "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
+      "platformAvailabilityVerified": false,
+      "firstSeenAt": "2026-12-04T09:16:59+08:00"
+    },
+    {
+      "id": "netflix-auto-81682935",
+      "title": "黑鴿",
+      "type": "歐美劇",
+      "platform": "Netflix",
+      "cast": "綺拉·奈特莉、班·維蕭、莎拉·蘭開夏、安德魯·巴肯南、妮芙·坎貝爾",
+      "description": "一名臥底間諜和政治人物結婚，她仰賴殺手老友協助，祕密執行任務，並小心維繫雙重身分。",
+      "source": "Netflix 台灣官方作品頁（自動核對）",
+      "url": "https://www.netflix.com/tw/title/81682935",
+      "verified": true,
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
+      "autoDiscovered": true,
+      "releasePrecision": "year",
+      "releaseWindow": "2026 年作品；確切上架日未核實",
+      "releaseStatus": "catalogue-listed",
+      "releaseSourceUrl": "https://www.netflix.com/tw/title/81682935",
+      "catalogueYear": 2026,
+      "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
+      "platformAvailabilityVerified": false,
+      "firstSeenAt": "2026-12-14T08:32:12+08:00"
     },
     {
       "id": "netflix-auto-81778702",
@@ -1320,28 +1383,8 @@
       "catalogueYear": 2026,
       "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
       "platformAvailabilityVerified": false,
-      "firstSeenAt": "2026-12-08T15:49:47+08:00"
-    },
-    {
-      "id": "netflix-auto-81904993",
-      "title": "莎拉的真偽人生",
-      "type": "韓劇",
-      "platform": "Netflix",
-      "cast": "申惠善、李浚赫",
-      "description": "城中的一具屍體、崛起的奢侈品牌，還有抽絲剝繭的刑警。這名女子的故事一變再變，背後的真相究竟為何？",
-      "source": "Netflix 台灣官方作品頁（自動核對）",
-      "url": "https://www.netflix.com/tw/title/81904993",
-      "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
-      "autoDiscovered": true,
-      "releasePrecision": "year",
-      "releaseWindow": "2026 年作品；確切上架日未核實",
-      "releaseStatus": "catalogue-listed",
-      "releaseSourceUrl": "https://www.netflix.com/tw/title/81904993",
-      "catalogueYear": 2026,
-      "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
-      "platformAvailabilityVerified": false,
-      "firstSeenAt": "2026-12-14T08:32:12+08:00"
+      "firstSeenAt": "2026-12-08T15:49:47+08:00",
+      "verificationStale": true
     },
     {
       "id": "netflix-auto-81983578",
@@ -1385,28 +1428,6 @@
       "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
       "platformAvailabilityVerified": false,
       "firstSeenAt": "2026-12-06T11:23:47+08:00",
-      "verificationStale": true
-    },
-    {
-      "id": "netflix-auto-81444051",
-      "title": "獵犬",
-      "type": "韓劇",
-      "platform": "Netflix",
-      "cast": "禹棹奐、李相二、鄭智薰、崔始源、崔永葰",
-      "description": "面對殘暴嗜血的敵人，兩位年輕拳擊手並肩合作，冒著生命危險伸張正義，保護身邊的人。",
-      "source": "Netflix 台灣官方作品頁（自動核對）",
-      "url": "https://www.netflix.com/tw/title/81444051",
-      "verified": true,
-      "verifiedAt": "2026-12-13T17:44:42+08:00",
-      "autoDiscovered": true,
-      "releasePrecision": "year",
-      "releaseWindow": "2026 年作品；確切上架日未核實",
-      "releaseStatus": "catalogue-listed",
-      "releaseSourceUrl": "https://www.netflix.com/tw/title/81444051",
-      "catalogueYear": 2026,
-      "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
-      "platformAvailabilityVerified": false,
-      "firstSeenAt": "2026-12-04T09:16:59+08:00",
       "verificationStale": true
     },
     {
@@ -1561,28 +1582,6 @@
       "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
       "platformAvailabilityVerified": false,
       "firstSeenAt": "2026-12-10T08:34:00+08:00",
-      "verificationStale": true
-    },
-    {
-      "id": "netflix-auto-82682323",
-      "title": "我的王室死對頭",
-      "type": "韓劇",
-      "platform": "Netflix",
-      "cast": "林知衍、許南俊、張昇造",
-      "description": "朝鮮時代的惡女難逃一死，再睜開眼卻來到了現代首爾。她隨即遇見一個性格冷酷的財閥繼承人，此人或許正是她改寫自己命運的最後機會。",
-      "source": "Netflix 台灣官方作品頁（自動核對）",
-      "url": "https://www.netflix.com/tw/title/82682323",
-      "verified": true,
-      "verifiedAt": "2026-12-13T07:50:51+08:00",
-      "autoDiscovered": true,
-      "releasePrecision": "year",
-      "releaseWindow": "2026 年作品；確切上架日未核實",
-      "releaseStatus": "catalogue-listed",
-      "releaseSourceUrl": "https://www.netflix.com/tw/title/82682323",
-      "catalogueYear": 2026,
-      "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
-      "platformAvailabilityVerified": false,
-      "firstSeenAt": "2026-12-04T09:16:59+08:00",
       "verificationStale": true
     },
     {
@@ -1894,18 +1893,36 @@
       "verificationStale": true
     },
     {
-      "id": "mango-auto-822501",
-      "title": "你好，星期六 2026",
+      "id": "mango-auto-913872",
+      "title": "快乐老家 第二季",
       "type": "綜藝",
       "platform": "芒果TV",
-      "description": "《你好，星期六》节目以全新打造的好六街街区为背景，将平凡生活的烟火气搬进演播厅，展现市井生活人间百态。深度挖掘好6团和飞行嘉宾们的艺能，对当下最具热点的社会话题以及正能量价值观导向进行引导和输出。",
+      "description": "延续“老友抱团旅居养老”内核，聚焦上世纪末的资深艺人老友团，以“群居养老生活+外出旅居活动”形式记录老友团深度群居的真实日常，以老友间的真诚与松弛，续写有笑有泪的人间故事，呈现当代中年群体对于老去的真实态度，完成一场真实的50+养老价值创造实录。",
       "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/822501/24677145.html",
+      "url": "https://www.mgtv.com/b/913872/24886733.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
-      "latestEpisodeDate": "2026-12-13",
+      "latestEpisodeDate": "2026-12-14",
+      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
+      "releasePrecision": "unknown",
+      "releaseStatus": "catalogue-listed",
+      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
+    },
+    {
+      "id": "mango-auto-912960",
+      "title": "有你的恋歌 第三季",
+      "type": "綜藝",
+      "platform": "芒果TV",
+      "description": "《有你的恋歌 第三季》是一档音乐社交同好恋综，讲述一群热爱音乐的男女嘉宾，分阶段入住「恋恋小屋」，开启为期13天的恋爱交友体验。他们需要通过“恋恋电台”，用歌曲传达内心悸动与好感；在音乐共创过程中，进行舞台创作与深度交流接触，展现出在音乐魅力加持下的浪漫恋爱状态。",
+      "cast": "請見官方節目頁",
+      "url": "https://www.mgtv.com/b/912960/24886399.html",
+      "source": "芒果TV 官方最新綜藝片庫",
+      "verified": true,
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
+      "autoDiscovered": true,
+      "latestEpisodeDate": "2026-12-14",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
       "releasePrecision": "unknown",
       "releaseStatus": "catalogue-listed",
@@ -1921,7 +1938,7 @@
       "url": "https://www.mgtv.com/b/899395/24594629.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-13",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1930,16 +1947,16 @@
       "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
     },
     {
-      "id": "mango-auto-927203",
-      "title": "先出发再说",
+      "id": "mango-auto-822501",
+      "title": "你好，星期六 2026",
       "type": "綜藝",
       "platform": "芒果TV",
-      "description": "花少姐弟“马思纯、李沁、张晚意”三人组限时组队出发，延续花少经典自驾公路质感，开启一场真正的“随机旅行”，除了感受旅行途中带来的美好之外，将以“游戏决定谁出钱”作为串接旅行的玩法。看三五好友一路随机穿梭于国内宝藏旅行地，在互帮互助中，来一场说走就走的真实旅行。",
+      "description": "《你好，星期六》节目以全新打造的好六街街区为背景，将平凡生活的烟火气搬进演播厅，展现市井生活人间百态。深度挖掘好6团和飞行嘉宾们的艺能，对当下最具热点的社会话题以及正能量价值观导向进行引导和输出。",
       "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/927203/24878047.html",
+      "url": "https://www.mgtv.com/b/822501/24677145.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-13",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1957,7 +1974,7 @@
       "url": "https://www.mgtv.com/b/926355/24883305.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-13",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1966,16 +1983,16 @@
       "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
     },
     {
-      "id": "mango-auto-913872",
-      "title": "快乐老家 第二季",
+      "id": "mango-auto-927203",
+      "title": "先出发再说",
       "type": "綜藝",
       "platform": "芒果TV",
-      "description": "延续“老友抱团旅居养老”内核，聚焦上世纪末的资深艺人老友团，以“群居养老生活+外出旅居活动”形式记录老友团深度群居的真实日常，以老友间的真诚与松弛，续写有笑有泪的人间故事，呈现当代中年群体对于老去的真实态度，完成一场真实的50+养老价值创造实录。",
+      "description": "花少姐弟“马思纯、李沁、张晚意”三人组限时组队出发，延续花少经典自驾公路质感，开启一场真正的“随机旅行”，除了感受旅行途中带来的美好之外，将以“游戏决定谁出钱”作为串接旅行的玩法。看三五好友一路随机穿梭于国内宝藏旅行地，在互帮互助中，来一场说走就走的真实旅行。",
       "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/913872/24859448.html",
+      "url": "https://www.mgtv.com/b/927203/24878047.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-13",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1993,7 +2010,7 @@
       "url": "https://www.mgtv.com/b/913972/24885424.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-13",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2011,7 +2028,7 @@
       "url": "https://www.mgtv.com/b/923068/24884948.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-13",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2029,7 +2046,7 @@
       "url": "https://www.mgtv.com/b/918293/24878519.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-12",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2047,7 +2064,7 @@
       "url": "https://www.mgtv.com/b/902732/24883297.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-12",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2065,7 +2082,7 @@
       "url": "https://www.mgtv.com/b/924926/24883195.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-12",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2083,7 +2100,7 @@
       "url": "https://www.mgtv.com/b/916176/24878166.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-11",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2101,7 +2118,7 @@
       "url": "https://www.mgtv.com/b/914227/24786521.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-11",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2119,7 +2136,7 @@
       "url": "https://www.mgtv.com/b/893106/24826036.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-11",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2137,25 +2154,7 @@
       "url": "https://www.mgtv.com/b/908442/24873814.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2026-12-10",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-915166",
-      "title": "爱的修学旅行 第二季",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "《爱的修学旅行 第二季》是一档以“婚姻教育”与“亲密关系成长”为核心的亲密关系成长创新真人秀。节目邀请四组处于婚姻门槛前的情侣，在心理学专家的全程陪伴与专业指导下，通过一系列精心设计的“爱的练习”，系统学习步入婚姻前必须了解与掌握的婚姻知识：涵盖情感沟通、冲突解决、家庭责任、财务规划、代际关系等婚姻生活的关键维度。在旅程终点，每对情侣将基于充分的认知与体验，做出是否正式步入婚姻的郑重决定。",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/915166/24867749.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-10",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2173,7 +2172,25 @@
       "url": "https://www.mgtv.com/b/919077/24873685.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
+      "autoDiscovered": true,
+      "latestEpisodeDate": "2026-12-10",
+      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
+      "releasePrecision": "unknown",
+      "releaseStatus": "catalogue-listed",
+      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
+    },
+    {
+      "id": "mango-auto-915166",
+      "title": "爱的修学旅行 第二季",
+      "type": "綜藝",
+      "platform": "芒果TV",
+      "description": "《爱的修学旅行 第二季》是一档以“婚姻教育”与“亲密关系成长”为核心的亲密关系成长创新真人秀。节目邀请四组处于婚姻门槛前的情侣，在心理学专家的全程陪伴与专业指导下，通过一系列精心设计的“爱的练习”，系统学习步入婚姻前必须了解与掌握的婚姻知识：涵盖情感沟通、冲突解决、家庭责任、财务规划、代际关系等婚姻生活的关键维度。在旅程终点，每对情侣将基于充分的认知与体验，做出是否正式步入婚姻的郑重决定。",
+      "cast": "請見官方節目頁",
+      "url": "https://www.mgtv.com/b/915166/24867749.html",
+      "source": "芒果TV 官方最新綜藝片庫",
+      "verified": true,
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-10",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2191,7 +2208,7 @@
       "url": "https://www.mgtv.com/b/905413/24872872.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-09",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2209,7 +2226,7 @@
       "url": "https://www.mgtv.com/b/928981/24868923.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-09",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2227,7 +2244,7 @@
       "url": "https://www.mgtv.com/b/906486/24864098.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-08",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2245,43 +2262,7 @@
       "url": "https://www.mgtv.com/b/922060/24804078.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2026-12-08",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-927615",
-      "title": "佩你健康",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "《佩你健康》是一档专为中青年女性定制的健康科普视频播客。节目主持人徐佩璐每期邀请一位国内外顶尖在职医学专家、一位跨界嘉宾围坐开聊，通过嘉宾（艺人、运动员、作家、行业KOL等）在健康方面亲身分享，与医学专家跨界碰撞，在轻松的氛围中立刻获得能上手的健康干货，让每一位女性更懂自己的身体。",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/927615/24861633.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2026-12-08",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-928042",
-      "title": "好一个出道发布会 无损全景声",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "《好一个出道发布会 无损全景声》好好好推理社暂别推理谜题，齐聚这场专属出道发布会。原汁原味收录现场互动声响与鲜活状态，全景声打造环绕声场，带你置身现场，感受发布会独有的热烈氛围。",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/928042/24838582.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-08",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2299,7 +2280,25 @@
       "url": "https://www.mgtv.com/b/928086/24838597.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
+      "autoDiscovered": true,
+      "latestEpisodeDate": "2026-12-08",
+      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
+      "releasePrecision": "unknown",
+      "releaseStatus": "catalogue-listed",
+      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
+    },
+    {
+      "id": "mango-auto-928042",
+      "title": "好一个出道发布会 无损全景声",
+      "type": "綜藝",
+      "platform": "芒果TV",
+      "description": "《好一个出道发布会 无损全景声》好好好推理社暂别推理谜题，齐聚这场专属出道发布会。原汁原味收录现场互动声响与鲜活状态，全景声打造环绕声场，带你置身现场，感受发布会独有的热烈氛围。",
+      "cast": "請見官方節目頁",
+      "url": "https://www.mgtv.com/b/928042/24838582.html",
+      "source": "芒果TV 官方最新綜藝片庫",
+      "verified": true,
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-08",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2317,7 +2316,7 @@
       "url": "https://www.mgtv.com/b/929769/24862924.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-08",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2326,18 +2325,18 @@
       "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
     },
     {
-      "id": "mango-auto-912960",
-      "title": "有你的恋歌 第三季",
+      "id": "mango-auto-927615",
+      "title": "佩你健康",
       "type": "綜藝",
       "platform": "芒果TV",
-      "description": "《有你的恋歌 第三季》是一档音乐社交同好恋综，讲述一群热爱音乐的男女嘉宾，分阶段入住「恋恋小屋」，开启为期13天的恋爱交友体验。他们需要通过“恋恋电台”，用歌曲传达内心悸动与好感；在音乐共创过程中，进行舞台创作与深度交流接触，展现出在音乐魅力加持下的浪漫恋爱状态。",
+      "description": "《佩你健康》是一档专为中青年女性定制的健康科普视频播客。节目主持人徐佩璐每期邀请一位国内外顶尖在职医学专家、一位跨界嘉宾围坐开聊，通过嘉宾（艺人、运动员、作家、行业KOL等）在健康方面亲身分享，与医学专家跨界碰撞，在轻松的氛围中立刻获得能上手的健康干货，让每一位女性更懂自己的身体。",
       "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/912960/24857664.html",
+      "url": "https://www.mgtv.com/b/927615/24861633.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
-      "latestEpisodeDate": "2026-12-07",
+      "latestEpisodeDate": "2026-12-08",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
       "releasePrecision": "unknown",
       "releaseStatus": "catalogue-listed",
@@ -2353,7 +2352,7 @@
       "url": "https://www.mgtv.com/b/892774/24517550.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-06",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2371,7 +2370,7 @@
       "url": "https://www.mgtv.com/b/928127/24854862.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-06",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2389,7 +2388,7 @@
       "url": "https://www.mgtv.com/b/900428/24843759.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-03",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2407,7 +2406,7 @@
       "url": "https://www.mgtv.com/b/927868/24848123.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-03",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2425,7 +2424,7 @@
       "url": "https://www.mgtv.com/b/910587/24831085.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-11-30",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2443,7 +2442,7 @@
       "url": "https://www.mgtv.com/b/908828/24830616.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-11-30",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2461,7 +2460,7 @@
       "url": "https://www.mgtv.com/b/922465/24826864.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-11-30",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2479,25 +2478,7 @@
       "url": "https://www.mgtv.com/b/916558/24779872.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2026-11-27",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-896990",
-      "title": "不想睡的星期五",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "《不想睡的星期五》解锁不同城市夜生活玩法，打造最具城市灵魂的夜间大事件，每一夜都有新发现！全新定义新奇五夜生活，打造可复制的“最夯青年夜生活图鉴”。拒绝白天社会人面具，直击当代青年集体共鸣——夜晚不是一天的终点，而是属于“我自己”的新起点！",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/896990/24825742.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-11-27",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2515,7 +2496,25 @@
       "url": "https://www.mgtv.com/b/915682/24775315.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
+      "autoDiscovered": true,
+      "latestEpisodeDate": "2026-11-27",
+      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
+      "releasePrecision": "unknown",
+      "releaseStatus": "catalogue-listed",
+      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
+    },
+    {
+      "id": "mango-auto-896990",
+      "title": "不想睡的星期五",
+      "type": "綜藝",
+      "platform": "芒果TV",
+      "description": "《不想睡的星期五》解锁不同城市夜生活玩法，打造最具城市灵魂的夜间大事件，每一夜都有新发现！全新定义新奇五夜生活，打造可复制的“最夯青年夜生活图鉴”。拒绝白天社会人面具，直击当代青年集体共鸣——夜晚不是一天的终点，而是属于“我自己”的新起点！",
+      "cast": "請見官方節目頁",
+      "url": "https://www.mgtv.com/b/896990/24825742.html",
+      "source": "芒果TV 官方最新綜藝片庫",
+      "verified": true,
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-11-27",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2533,7 +2532,7 @@
       "url": "https://www.mgtv.com/b/918236/24818682.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-11-25",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2551,7 +2550,7 @@
       "url": "https://www.mgtv.com/b/910665/24808930.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-11-24",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2569,7 +2568,7 @@
       "url": "https://www.mgtv.com/b/918510/24802460.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-11-18",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2587,7 +2586,7 @@
       "url": "https://www.mgtv.com/b/922046/24800751.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-11-18",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2605,7 +2604,7 @@
       "url": "https://www.mgtv.com/b/920978/24799503.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-11-17",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2623,7 +2622,7 @@
       "url": "https://www.mgtv.com/b/901067/24799615.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-11-17",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2641,7 +2640,7 @@
       "url": "https://www.mgtv.com/b/899931/24790436.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-11-16",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2662,7 +2661,7 @@
       "url": "https://wetv.vip/zh-tw/play/3spckqfxno9qpkz",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2684,7 +2683,7 @@
       "url": "https://wetv.vip/zh-tw/play/qjw2nif9f1sfbwb",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2706,7 +2705,7 @@
       "url": "https://wetv.vip/zh-tw/play/s2sg099pkvsatka",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2728,7 +2727,7 @@
       "url": "https://wetv.vip/zh-tw/play/5ntcr8ntlf1ql05",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2750,7 +2749,7 @@
       "url": "https://wetv.vip/zh-tw/play/94jt6sxiwsjw5n6",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2772,7 +2771,7 @@
       "url": "https://wetv.vip/zh-tw/play/2w9r90zvxeseiev",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2794,7 +2793,7 @@
       "url": "https://wetv.vip/zh-tw/play/eun194q2fs065xo",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2816,7 +2815,7 @@
       "url": "https://wetv.vip/zh-tw/play/lyq6l6wc4nncrky",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2838,7 +2837,7 @@
       "url": "https://wetv.vip/zh-tw/play/jfndu3amib9c5rr",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2860,7 +2859,7 @@
       "url": "https://wetv.vip/zh-tw/play/hw9ymzz69c97jrb",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2882,7 +2881,7 @@
       "url": "https://wetv.vip/zh-tw/play/ufwt2snwolhdfof",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2904,7 +2903,7 @@
       "url": "https://wetv.vip/zh-tw/play/3p20haaqwgcp5zb",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2926,7 +2925,7 @@
       "url": "https://wetv.vip/zh-tw/play/rwn9pqty17333dc",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2948,7 +2947,7 @@
       "url": "https://wetv.vip/zh-tw/play/wcvi3rjvk14uvca",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2970,7 +2969,7 @@
       "url": "https://wetv.vip/zh-tw/play/zk8nqrmrt45fj0s",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -2992,7 +2991,7 @@
       "url": "https://wetv.vip/zh-tw/play/x64eljf72bee88s",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -3014,7 +3013,7 @@
       "url": "https://wetv.vip/zh-tw/play/8xr1t6htm8sdrd4",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -3036,7 +3035,7 @@
       "url": "https://wetv.vip/zh-tw/play/1qphq7kz3weuhd4",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -3058,7 +3057,7 @@
       "url": "https://wetv.vip/zh-tw/play/ef7n5aw8dt8vtbx",
       "source": "WeTV 繁體中文官方作品頁（自動核對）",
       "verified": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "autoDiscovered": true,
       "releasePrecision": "year",
       "releaseWindow": "2026 年作品；確切上架日未核實",
@@ -3087,7 +3086,7 @@
       "source": "SBS 官方節目介紹（繁體中文翻譯）",
       "verified": true,
       "autoDiscovered": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "availabilityNote": "日期為韓國首播；台灣播放平台與上架日請依當地平台公告。",
       "catalogueYear": 2026,
       "releasePrecision": "day",
@@ -3111,7 +3110,7 @@
       "source": "SBS 官方節目介紹（繁體中文翻譯）",
       "verified": true,
       "autoDiscovered": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "availabilityNote": "日期為韓國首播；台灣播放平台與上架日請依當地平台公告。",
       "catalogueYear": 2026,
       "releasePrecision": "day",
@@ -3135,7 +3134,7 @@
       "source": "SBS 官方節目介紹（繁體中文翻譯）",
       "verified": true,
       "autoDiscovered": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "availabilityNote": "日期為韓國首播；台灣播放平台與上架日請依當地平台公告。",
       "catalogueYear": 2026,
       "releasePrecision": "day",
@@ -3164,7 +3163,7 @@
       "source": "SBS 官方節目介紹（繁體中文翻譯）",
       "verified": true,
       "autoDiscovered": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "availabilityNote": "此為韓國官方已公布的待播資訊；台灣上架日請依當地平台公告。",
       "catalogueYear": 2027,
       "releasePrecision": "unknown"
@@ -3193,7 +3192,7 @@
       "source": "SBS 官方新聞公告（繁體中文翻譯）",
       "verified": true,
       "autoDiscovered": true,
-      "verifiedAt": "2026-12-14T09:05:30+08:00",
+      "verifiedAt": "2026-12-14T18:05:20+08:00",
       "availabilityNote": "此為韓國官方已公布的待播資訊；台灣上架日請依當地平台公告。",
       "catalogueYear": 2027,
       "releasePrecision": "unknown"
@@ -3352,288 +3351,294 @@
     "method": "最近14天新聞提及的劇名，待官方核實後才能視為已開播"
   },
   "seriesDiscovery": {
-    "checkedAt": "2026-12-14T09:05:30+08:00",
+    "checkedAt": "2026-12-14T18:05:20+08:00",
     "sources": [
       {
         "url": "https://www.netflix.com/tw/browse/genre/434295",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
-        "titleCount": 57
+        "checkedAt": "2026-12-14T18:05:20+08:00",
+        "titleCount": 56
       },
       {
         "url": "https://www.netflix.com/tw/browse/genre/83",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 40
       },
       {
         "url": "https://www.netflix.com/tw/browse/genre/2173895",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
-        "titleCount": 60
+        "checkedAt": "2026-12-14T18:05:20+08:00",
+        "titleCount": 61
       },
       {
         "url": "https://www.netflix.com/tw/browse/genre/83222507",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 40
       },
       {
         "url": "https://www.netflix.com/tw/title/81766274",
         "status": "error",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "error": "Title year missing"
       },
       {
-        "url": "https://www.netflix.com/tw/title/83054009",
+        "url": "https://www.netflix.com/tw/title/81681535",
         "status": "error",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
-        "error": "IncompleteRead(2129011 bytes read)"
+        "checkedAt": "2026-12-14T18:05:20+08:00",
+        "error": "<urlopen error [Errno 101] Network is unreachable>"
       },
       {
-        "url": "https://www.netflix.com/tw/title/82095689",
+        "url": "https://www.netflix.com/tw/title/81738994",
         "status": "error",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
-        "error": "IncompleteRead(2096243 bytes read)"
+        "checkedAt": "2026-12-14T18:05:20+08:00",
+        "error": "<urlopen error [Errno 101] Network is unreachable>"
       },
       {
-        "url": "https://www.netflix.com/tw/title/83159356",
+        "url": "https://www.netflix.com/tw/title/80002479",
         "status": "error",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
-        "error": "IncompleteRead(2112627 bytes read)"
+        "checkedAt": "2026-12-14T18:05:20+08:00",
+        "error": "<urlopen error [Errno 101] Network is unreachable>"
       },
       {
-        "url": "https://www.netflix.com/tw/title/81757813",
+        "url": "https://www.netflix.com/tw/title/82037587",
         "status": "error",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
-        "error": "IncompleteRead(2375680 bytes read)"
+        "checkedAt": "2026-12-14T18:05:20+08:00",
+        "error": "<urlopen error [Errno 101] Network is unreachable>"
+      },
+      {
+        "url": "https://www.netflix.com/tw/title/81231974",
+        "status": "error",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
+        "error": "<urlopen error [Errno 101] Network is unreachable>"
       },
       {
         "url": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 42
       },
       {
         "url": "https://wetv.vip/zh-tw",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 19
       },
       {
         "url": "https://wetv.vip/zh-tw/play/3spckqfxno9qpkz",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/qjw2nif9f1sfbwb",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/s2sg099pkvsatka",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/4w64qxojf3p58dw",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 0
       },
       {
         "url": "https://wetv.vip/zh-tw/play/5ntcr8ntlf1ql05",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/0qgqd4kcd9ajxrs",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 0
       },
       {
         "url": "https://wetv.vip/zh-tw/play/87xnux3717qqg4n",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/z4ucwnxm3vrddoa",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 0
       },
       {
         "url": "https://wetv.vip/zh-tw/play/oz5ppkfjx9niv57",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 0
       },
       {
         "url": "https://wetv.vip/zh-tw/play/wu7vz4vgfi8ugan",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 0
       },
       {
         "url": "https://wetv.vip/zh-tw/play/94jt6sxiwsjw5n6",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/2w9r90zvxeseiev",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/z506bchzh793iok",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 0
       },
       {
         "url": "https://wetv.vip/zh-tw/play/eun194q2fs065xo",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/507916a4ee5xp3f",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 0
       },
       {
         "url": "https://wetv.vip/zh-tw/play/lyq6l6wc4nncrky",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/pzk4qf2zu5td6gr",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 0
       },
       {
         "url": "https://wetv.vip/zh-tw/play/jfndu3amib9c5rr",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/l8u24vqut3sseql",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 0
       },
       {
         "url": "https://wetv.vip/zh-tw/play/feag2shxw6mx76l",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 0
       },
       {
         "url": "https://wetv.vip/zh-tw/play/hw9ymzz69c97jrb",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/ufwt2snwolhdfof",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/3p20haaqwgcp5zb",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/rwn9pqty17333dc",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/wcvi3rjvk14uvca",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/zk8nqrmrt45fj0s",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/x64eljf72bee88s",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/8xr1t6htm8sdrd4",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/1qphq7kz3weuhd4",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://wetv.vip/zh-tw/play/ef7n5aw8dt8vtbx",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
         "url": "https://www.sbs.co.kr/",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 5
       },
       {
         "url": "https://programs.sbs.co.kr/drama/doctorx/main",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "translated": true
       },
       {
         "url": "https://programs.sbs.co.kr/drama/goodpartner2/main",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "translated": true
       },
       {
         "url": "https://programs.sbs.co.kr/drama/ninetosix/main",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "translated": true
       },
       {
         "url": "https://programs.sbs.co.kr/drama/nightmare/about/89868",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "translated": true
       },
       {
         "url": "https://news.sbs.co.kr/amp/news.amp?news_id=N1008869856",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "translated": true
       },
       {
@@ -3641,7 +3646,7 @@
         "platform": "WeTV",
         "kind": "release-news",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 0
       },
       {
@@ -3649,7 +3654,7 @@
         "platform": "愛奇藝",
         "kind": "release-news",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 0
       },
       {
@@ -3657,7 +3662,7 @@
         "platform": "騰訊視頻",
         "kind": "release-news",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 0
       },
       {
@@ -3665,7 +3670,7 @@
         "platform": "優酷",
         "kind": "release-news",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 2
       },
       {
@@ -3673,7 +3678,7 @@
         "platform": "芒果TV",
         "kind": "release-news",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 1
       },
       {
@@ -3681,7 +3686,7 @@
         "platform": "Netflix",
         "kind": "release-news",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 8
       },
       {
@@ -3689,47 +3694,57 @@
         "platform": "HBO Max",
         "kind": "release-news",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
-        "titleCount": 4
+        "checkedAt": "2026-12-14T18:05:20+08:00",
+        "titleCount": 3
       },
       {
         "url": "https://news.google.com/rss/search?q=%E5%8F%B0%E5%8A%87+%28%E6%96%B0%E5%8A%87+OR+%E6%96%B0%E4%B8%8A%E6%9E%B6+OR+%E9%96%8B%E6%92%AD+OR+%E9%A6%96%E6%92%AD+OR+%E5%AE%9A%E6%AA%94%29+%28Netflix+OR+Disney+OR+HBO+OR+%E6%84%9B%E5%A5%87%E8%97%9D+OR+%E9%A8%B0%E8%A8%8A+OR+WeTV+OR+%E8%8A%92%E6%9E%9CTV%29+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00"
+        "checkedAt": "2026-12-14T18:05:20+08:00"
       },
       {
         "url": "https://news.google.com/rss/search?q=%E9%9F%93%E5%8A%87+%28%E6%96%B0%E5%8A%87+OR+%E6%96%B0%E4%B8%8A%E6%9E%B6+OR+%E9%96%8B%E6%92%AD+OR+%E9%A6%96%E6%92%AD+OR+%E5%AE%9A%E6%AA%94%29+%28Netflix+OR+Disney+OR+HBO+OR+%E6%84%9B%E5%A5%87%E8%97%9D+OR+%E9%A8%B0%E8%A8%8A+OR+WeTV+OR+%E8%8A%92%E6%9E%9CTV%29+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
         "type": "韓劇",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00"
+        "checkedAt": "2026-12-14T18:05:20+08:00"
       },
       {
         "url": "https://news.google.com/rss/search?q=%E9%99%B8%E5%8A%87+%28%E6%96%B0%E5%8A%87+OR+%E6%96%B0%E4%B8%8A%E6%9E%B6+OR+%E9%96%8B%E6%92%AD+OR+%E9%A6%96%E6%92%AD+OR+%E5%AE%9A%E6%AA%94%29+%28Netflix+OR+Disney+OR+HBO+OR+%E6%84%9B%E5%A5%87%E8%97%9D+OR+%E9%A8%B0%E8%A8%8A+OR+WeTV+OR+%E8%8A%92%E6%9E%9CTV%29+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00"
+        "checkedAt": "2026-12-14T18:05:20+08:00"
       },
       {
         "url": "https://news.google.com/rss/search?q=%E6%97%A5%E5%8A%87+%28%E6%96%B0%E5%8A%87+OR+%E6%96%B0%E4%B8%8A%E6%9E%B6+OR+%E9%96%8B%E6%92%AD+OR+%E9%A6%96%E6%92%AD+OR+%E5%AE%9A%E6%AA%94%29+%28Netflix+OR+Disney+OR+HBO+OR+%E6%84%9B%E5%A5%87%E8%97%9D+OR+%E9%A8%B0%E8%A8%8A+OR+WeTV+OR+%E8%8A%92%E6%9E%9CTV%29+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
         "type": "日劇",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00"
+        "checkedAt": "2026-12-14T18:05:20+08:00"
       },
       {
         "url": "https://news.google.com/rss/search?q=%E6%AD%90%E7%BE%8E%E5%8A%87+%28%E6%96%B0%E5%8A%87+OR+%E6%96%B0%E4%B8%8A%E6%9E%B6+OR+%E9%96%8B%E6%92%AD+OR+%E9%A6%96%E6%92%AD+OR+%E5%AE%9A%E6%AA%94%29+%28Netflix+OR+Disney+OR+HBO+OR+%E6%84%9B%E5%A5%87%E8%97%9D+OR+%E9%A8%B0%E8%A8%8A+OR+WeTV+OR+%E8%8A%92%E6%9E%9CTV%29+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
         "type": "歐美劇",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00"
+        "checkedAt": "2026-12-14T18:05:20+08:00"
       },
       {
         "url": "https://news.google.com/rss/search?q=%E7%B6%9C%E8%97%9D+%28%E6%96%B0%E5%8A%87+OR+%E6%96%B0%E4%B8%8A%E6%9E%B6+OR+%E9%96%8B%E6%92%AD+OR+%E9%A6%96%E6%92%AD+OR+%E5%AE%9A%E6%AA%94%29+%28Netflix+OR+Disney+OR+HBO+OR+%E6%84%9B%E5%A5%87%E8%97%9D+OR+%E9%A8%B0%E8%A8%8A+OR+WeTV+OR+%E8%8A%92%E6%9E%9CTV%29+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00"
+        "checkedAt": "2026-12-14T18:05:20+08:00"
       }
     ],
     "candidates": [
+      {
+        "title": "哈利波特－神秘的魔法石",
+        "type": "待核對",
+        "headline": "HBO影集《哈利波特－神秘的魔法石》最新預告釋出！12/25全球首播首日一次上線2集！ - JUKSY 街星",
+        "source": "JUKSY 街星",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13dGNmR2o0VVpkVVY3TkMyY2swX0x1bVFPNzBhRHBkOFY4bU1FWXJVUkpjWTFPS1ZaS2Q2eWM3QWM5aFZfYlBPRk1ybm8?oc=5",
+        "publishedAt": "2026-12-10T02:41:08+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
       {
         "title": "Tantara",
         "type": "待核對",
@@ -3737,96 +3752,6 @@
         "source": "香港01",
         "sourceUrl": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOVDFNQnZYTTlDSi1NdmFCbHRWZ2hkNXp2eEQzLXkyTFo2a1JicEZ0NUQ4WGpzdkRMNVc3TzA2ZHE0b09iNjNwMFM5M1EzZkNhYWlQbk9mMW96Umc3STdJbEZkN19pM1NQODJ5Z1BVakt0NDZhMW9rd1psYzBHa2VGMFhYMjJPQmJVR2ZCMFB3eDJJQmFMSFktX2FHcngxMEJvaHhqckpjYU9nRXEzTVdXSklLWmVkLWFPSzJSVjhjTUw2Q1p5UDI2dVdnd092N3ZRWUdFZnpraU1oejU3b1hjNE01dWVrVlJtWnpTSHdZSzdFREJmNHhYN1NoanB5M29vT2pZcFUtUVhTOV9NZDJIb29YSVE1dUdCUDB2dTQ3STdyd2dRZFdURG53eWs3cktrVmFzZVdtXzN2eXlBbmcwY0tVTUlQZlFreU5xemRlS3pfVkJ0UjgyUEVXaWhqaFIzSm1IYg?oc=5",
         "publishedAt": "2026-12-13T23:30:55+08:00",
-        "status": "新聞提及，平台與上架日待核對",
-        "aliases": []
-      },
-      {
-        "title": "哈利波特：神秘的魔法石",
-        "type": "待核對",
-        "headline": "HBO影集將開播 《哈利波特：神秘的魔法石》小說也改版換新裝 - Yahoo新聞",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxORENZM1R0U1FPQ3gwN1llZVlOZGpXZ2dnZjVVbnpDbUxVMjVGT19lVkVVMTY0d25KQ1pzeFdXOXBncjVzN1RhQXc1bThVNG9qc1EzdmJ5Mk95OW5qQUZsUHVOUFNMVzdrczBqem1aa0FFcjBuUUZEZXRXTGdDclZJMW9NV1V0S2FMV3h4V0p1N2x2NnZzSGt0S0pMWFJzQmpLZWtjdVFPZWVKRXVJVFY4dEx0VUVIbklxNnRMUlVmczE1WTI2WE9hZE82N3ZBQUpBZnBQSXBTdVZVUW9IVDdXQ3o1dlM4Q1p6MlNCM0gtbGU0V0hmbThzNGloSUhZRFVfTVFNNjBHR2RaM3FUUjhmRzBJM04tdnM0amFtOUtIVUszVjJ3VGtIa1ZxbFJMcEtxNmhEZkkyaC1FM2x2MkdUY2NBNFZFcDlWRkhYdks4OUpfSXJ4VGJuWnFBYk1xbzVRb1lJUjYtamdLVDh5VnNV?oc=5",
-        "publishedAt": "2026-12-07T10:04:48+08:00",
-        "status": "新聞提及，平台與上架日待核對",
-        "aliases": []
-      },
-      {
-        "title": "藏海傳",
-        "type": "陸劇",
-        "headline": "《逐玉》張凌赫熱戀田曦薇漲粉千萬 他接演《藏海傳》導演新劇引爆愛奇藝、優酷互爭出品權 - 上報",
-        "source": "上報",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53LWZGdHJMbENHSkUwMFRIb3ZWR2xnRlZwQzN4SE1NTklZOUVrdFBfa2NKaG9tWWtFWVUzOFhvQXFkZ2E1TmktRGwwLVFNT3JEbHpNMmp1ZWZLVE1JU2ZjdXA0bE9vMm1ITnc?oc=5",
-        "publishedAt": "2026-12-08T12:18:00+08:00",
-        "status": "新聞提及，平台與上架日待核對",
-        "aliases": []
-      },
-      {
-        "title": "哈利波特",
-        "type": "待核對",
-        "headline": "HBO《哈利波特》影集將開播！先朝聖英國9大電影拍攝地：9¾月台、斜角巷與霍格華茲 - Yahoo新聞",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMihgRBVV95cUxPVHlMSkV0Y0dTQldIUW4wNExmaG1JdFV6N3JfNXRzUDdlYVVHaVl6T1ZCSnQycEhqT0JRaXlmdkVZc3pza1k5bjh5c1NSTWppOTZPaVhZTVFjZy1sOVluQjl0djNHM2VtVVdoaTZMWm9nN082T2dHN0h5Y0NGSXdpTWRFdTgzbFVHTzZWc1RITmtXLW1EWkNCaGtuSktHTl96T1RIZWg2NU9VQjZvOXlza3JnTHg4ZmFhSzlyejgwNzg1Y1duVF9HSWJwMWRTQWpxRkx1WVJISWktdkRfdXJMNGVIeHhiWmJ4aF9uSUhVdDc5OEJoU0tRNXhkV0hKR2hwejd6UXlKbG5HNU5GUmRDYm45RTJLaEdfeGtPRTNqcXNzS2Z1S25neUdOd0cybENsT2pYYTJJNFRIdEstVTF6M0UxNDlBLUxnQ3hXOGdSTzkyMmotU1FhRXdwUUxlU1pmbkg2SkZPN2toSU5qOEFJaTJjV29VcnMySjQ2M2t5WE9aRnphMHkyMGJWTGlaM0ZUMUNlUmt4SXhoVGt3SUFQWHhkSkY2OHhZZEQ5T3JnT1JDSXlxMEJoUFE1eHpIU2UtZGt6SjhNeHU5bENfSkNjaG9wZlJGM0lkbldTMHg4d1NRTVNIcDlBVUs3TkNPWDNwNUlLWXVPYWgxczdYUWh2TXRjUWNQQQ?oc=5",
-        "publishedAt": "2026-12-07T09:33:22+08:00",
-        "status": "新聞提及，平台與上架日待核對",
-        "aliases": []
-      },
-      {
-        "title": "信號2",
-        "type": "待核對",
-        "headline": "10年沒白等！李帝勳、金憓秀《信號2》開播評價：節奏緊湊 觀眾憂劇情難收尾 - Yahoo新聞",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxOTFVzWEdST3owb1JlcmEybDdwQ3JOanFmVTBScnZNNjBlSzJRUk1oM1kwQV9HYVBobkd0Uk0tSkFZWUpaMEFqdEtGdFl2Si1OMHBfb3dWdWpZVVlNVlRHZnE1bGRqYS1hMzJVYjJEM0ZxMEJ1dTZEQjBaTEdKQTlqNGVxSjc1dW5wUzRvMUZGa0tseGRNaDhoWEtiM1F0SUVJYXRzaGVsdi0wb3FOYlJpaVpkdGtMQXVINzFtR2dyYmVWekpqd2JKZEY5Q3pfQWZPZWFlX1dGRHJpRTlSQTY4UUFWbkNmcDdYUElkWkZwY1BMektiRGJCZVMycktZOUtIWmQ3UnkzTEN0NGxVeW1kcUNtS1hMVmpWdFlWOWFJbkgzcnV3YXlqZDRUWTZfYWVRNGZVU3FscXdnRnlxOW84REYta2Zxclc0VjBUVzN5cVlVN09QLTNHTk5YMjRoT1VpOGVuTE5CQUFmdUZFVjVoaDN0bTZQTjNIczZtNFVDcE83SG16RFBxenZrVldBMWpDcGZxMzRUMW1qckdLSE5MTzdEenZEZnd6SkNheFBrQmxCN0ZwMFhGQUxyQ09LeTFwNnp5cUZFdUd3UjFCX193dkpDakdKUERmVUdjNWxoME5qZnRv?oc=5",
-        "publishedAt": "2026-12-08T23:52:29+08:00",
-        "status": "新聞提及，平台與上架日待核對",
-        "aliases": []
-      },
-      {
-        "title": "雲初令",
-        "type": "陸劇",
-        "headline": "《雲初令》12/9開播5大亮點！虞書欣重生向夫家討債，攜張雲龍帶娃翻盤 - udn 女子漾",
-        "source": "udn 女子漾",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PV1FiVm1VcWlKc2E4ckZOWXJCQ1BaZGxpWVhYRlZkVUhwd0d2SkRGN3Q2cXNSU3NGSWVGa3VNNXVpdVhuaWU0RFNvb0psQmZFbk54TG1sV3Z0eEU30gFiQVVfeXFMTnRBVVpzaFA2SlpaZmoyMnAwbzNMVXVNMGRpUVlCTTJzZ0xMYmUxSTAtTFluMHlQSS1HVkNvUnpWTjI5YVZfRzNZN3NPSTJKelhmVjZ6c2hGOFY3Qy1RRTV4eXc?oc=5",
-        "publishedAt": "2026-12-09T19:32:00+08:00",
-        "status": "新聞提及，平台與上架日待核對",
-        "aliases": []
-      },
-      {
-        "title": "新聊齋",
-        "type": "陸劇",
-        "headline": "Disney+《新聊齋》12/16開播！張淼怡化身狐妖、宋祖兒挑戰樹妖，重現6大經典志怪故事 - udn 女子漾",
-        "source": "udn 女子漾",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IZmQ5bmpHNUdHdWhPSEJRckk0NE91RDhqd1N0NDZnTmFwc1dmY0lwZnNJUTlYUlhucnNzdENoMjRUX3BGd1Q0Ymx2WUNkTmdlb09aNElvQk5LVmNF0gFiQVVfeXFMTjFNUjF1OWc5azJ5SWlPY0lKd283UTNDMmtuTFNJcmNwRVF5T1NITlRpZVNSRm9keFhvVUlDRWZTR1AtNjF2Q2pBMnhEZkN0NVBsY19UNG53akNTVGJsTXQ1bkE?oc=5",
-        "publishedAt": "2026-12-11T20:39:01+08:00",
-        "status": "新聞提及，平台與上架日待核對",
-        "aliases": []
-      },
-      {
-        "title": "玉簟秋",
-        "type": "待核對",
-        "headline": "虞書欣新劇《雲初令》搭檔《玉簟秋》張雲龍今天首播 兩人演復仇千金虐戀腹黑王爺3亮點搶看 - 上報",
-        "source": "上報",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPZDhSbHl6bHpucGpuLVp3MW15eHpZeGZ5YnVHNEpOMFhiWGpDQXA2d2ZrYnVCbm9kV1NsZkZSQ1RkZmozZHZhWmpiVkFObW1ZRzRNckRqSmhkdEdUU0FzNHRYbGpfNlFYRmc?oc=5",
-        "publishedAt": "2026-12-09T10:37:00+08:00",
-        "status": "新聞提及，平台與上架日待核對",
-        "aliases": []
-      },
-      {
-        "title": "破壞之皇",
-        "type": "待核對",
-        "headline": "李到晛新劇《破壞之皇》搭檔全少妮！化身神祕黑道出身刑警，狂放人設超有魅力 | 韓星網 - LINE TODAY",
-        "source": "LINE TODAY",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNQV9vY0E5bVFCejg3SG1XQ1A0VktudDk4d3lKaV9QVmFScVZHTHZlWl8wcHNiMDd6Nk8zNTh5SEdJVkZBT1V0SjJwYWFIbng3ak0ySUVxallicGhHTldPY2dMLVp5d1ZtR2hSS3RXSEdybng4dms0?oc=5",
-        "publishedAt": "2026-12-09T19:52:29+08:00",
-        "status": "新聞提及，平台與上架日待核對",
-        "aliases": []
-      },
-      {
-        "title": "雲之羽",
-        "type": "待核對",
-        "headline": "《玉簟秋》丞磊力挺虞書欣新劇《雲初令》 她「這回應」超搞笑全網夢回兩人舊作《雲之羽》 - 上報",
-        "source": "上報",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12dTMydUc0elVXektZV3RjRVhSRXBGUUlEcENnM1dKSEpqRDNSYjJZWEcxZWlxU3J0UkhTTUczREQ3ZHpBQm1TamhSZWluY2JZRURoTVF2Tm9SdkpGM0VMSXlTaTNCS21GcEE?oc=5",
-        "publishedAt": "2026-12-10T10:28:00+08:00",
         "status": "新聞提及，平台與上架日待核對",
         "aliases": []
       },
@@ -3841,12 +3766,112 @@
         "aliases": []
       },
       {
-        "title": "哈利波特－神秘的魔法石",
+        "title": "信號2",
         "type": "待核對",
-        "headline": "HBO影集《哈利波特－神秘的魔法石》最新預告釋出！12/25全球首播首日一次上線2集！ - JUKSY 街星",
+        "headline": "《信號2》12/7開播！金憓秀48小時狂發19則宣傳貼文，唯獨沒提趙震雄！ - JUKSY 街星",
         "source": "JUKSY 街星",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13dGNmR2o0VVpkVVY3TkMyY2swX0x1bVFPNzBhRHBkOFY4bU1FWXJVUkpjWTFPS1ZaS2Q2eWM3QWM5aFZfYlBPRk1ybm8?oc=5",
-        "publishedAt": "2026-12-10T02:41:08+08:00",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DWDlzYXdZZF9MT212dkh6XzZsaVJ3dDFhekxncGxZLXRwRkdTNzlNRnByYTJvT3pJeUVxVlkyM0JHek5HMTRoQWRBaWk?oc=5",
+        "publishedAt": "2026-12-10T02:20:50+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
+        "title": "雲初令",
+        "type": "陸劇",
+        "headline": "虞書欣新劇《雲初令》搭檔《玉簟秋》張雲龍今天首播 兩人演復仇千金虐戀腹黑王爺3亮點搶看 - 上報",
+        "source": "上報",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPZDhSbHl6bHpucGpuLVp3MW15eHpZeGZ5YnVHNEpOMFhiWGpDQXA2d2ZrYnVCbm9kV1NsZkZSQ1RkZmozZHZhWmpiVkFObW1ZRzRNckRqSmhkdEdUU0FzNHRYbGpfNlFYRmc?oc=5",
+        "publishedAt": "2026-12-09T10:37:00+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
+        "title": "玉簟秋",
+        "type": "待核對",
+        "headline": "虞書欣新劇《雲初令》搭檔《玉簟秋》張雲龍今天首播 兩人演復仇千金虐戀腹黑王爺3亮點搶看 - 上報",
+        "source": "上報",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPZDhSbHl6bHpucGpuLVp3MW15eHpZeGZ5YnVHNEpOMFhiWGpDQXA2d2ZrYnVCbm9kV1NsZkZSQ1RkZmozZHZhWmpiVkFObW1ZRzRNckRqSmhkdEdUU0FzNHRYbGpfNlFYRmc?oc=5",
+        "publishedAt": "2026-12-09T10:37:00+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
+        "title": "重返你的球場",
+        "type": "待核對",
+        "headline": "韓孝周新劇《重返你的球場》首搭孔明！女神狀態回歸演繹初戀重逢，5大劇情亮點一次看 - ELLE",
+        "source": "ELLE",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzB3WlpPZWdkLTN6REN2WmV2cUlGMzZ4N3dXcjdSWTJEbWFaTTBYTGFmLXFwMnpocXhSZkNsd1JKczB6YUdxOElQUllxbC1XLThPWG82YWM5YTQyYUxvckkzV3FOVUx2S3AyOXNFa3A4bF9FaTFYSUN4S0FxeUxmOG55dGdZY1ROalM3czVXcVJRclh4R0RadVJ2OW0?oc=5",
+        "publishedAt": "2026-12-08T16:00:00+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
+        "title": "藏海傳",
+        "type": "陸劇",
+        "headline": "《逐玉》張凌赫熱戀田曦薇漲粉千萬 他接演《藏海傳》導演新劇引爆愛奇藝、優酷互爭出品權 - 上報",
+        "source": "上報",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53LWZGdHJMbENHSkUwMFRIb3ZWR2xnRlZwQzN4SE1NTklZOUVrdFBfa2NKaG9tWWtFWVUzOFhvQXFkZ2E1TmktRGwwLVFNT3JEbHpNMmp1ZWZLVE1JU2ZjdXA0bE9vMm1ITnc?oc=5",
+        "publishedAt": "2026-12-08T12:18:00+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
+        "title": "新聊齋",
+        "type": "陸劇",
+        "headline": "Disney+《新聊齋》12/16開播！張淼怡化身狐妖、宋祖兒挑戰樹妖，重現6大經典志怪故事 - udn 女子漾",
+        "source": "udn 女子漾",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IZmQ5bmpHNUdHdWhPSEJRckk0NE91RDhqd1N0NDZnTmFwc1dmY0lwZnNJUTlYUlhucnNzdENoMjRUX3BGd1Q0Ymx2WUNkTmdlb09aNElvQk5LVmNF0gFiQVVfeXFMTjFNUjF1OWc5azJ5SWlPY0lKd283UTNDMmtuTFNJcmNwRVF5T1NITlRpZVNSRm9keFhvVUlDRWZTR1AtNjF2Q2pBMnhEZkN0NVBsY19UNG53akNTVGJsTXQ1bkE?oc=5",
+        "publishedAt": "2026-12-11T20:39:01+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
+        "title": "七王國的騎士",
+        "type": "待核對",
+        "headline": "艾瑪達西Emma D'Arcy 加盟艾力克斯嘉蘭新科幻片！千黛亞Zendaya 同台，《七王國的騎士》第2季2027年2月開播！ - JUKSY 街星",
+        "source": "JUKSY 街星",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41QjNlX3l1MGhZR216V09ZSzFtWTlsM1ZnYXh1eHgtVTZkYW4tczVKWUNXYVhMZGNjYk5yMUJTSk5SNnZiVFFfRFVzX1k?oc=5",
+        "publishedAt": "2026-12-12T21:16:25+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
+        "title": "哈利波特",
+        "type": "待核對",
+        "headline": "《哈利波特》劇版12.25開播！皮皮鬼首度曝光 附完整追劇表一覽 - 香港01",
+        "source": "香港01",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNMmNqUlhmOERIMm8ydGdRNllRM2RnNlNSOFJCRmhIbkR0SUNQNWtYYmlOV1M1Qi14TjJQOWdkQWg4ZWltUUdpQ2hOYTRGODhKREdlTEk4c0doa05CUkNPNzUtbEh5eW0xUDFQV0pGQS1MN1dUNy02TUM3R21MQmV6Y3RTS1RySjlCZ3dyd3FmTE1KQ2RHa1kyWDQxT1ZmdTNpTll5Wm12ZWVJUEZpUVhyS09LM3BjM251YVhVRGs2NHR1UDFxUnBqMGtFcGZuSVp6U0NDSEZUR1c4MWh2TlFIN3BxVWZPcE1rSGljVVZCMGVJTFYzaFE5QkRIUGJhR1NtN2tpejFGdHgzVnU0N3E0dzRVSGxmeWt1dEZycEQ2VUdTY2Q5Q0RBOV9GV3AydTBDb2ZzTHhaNmRlMFktVlB0X1hsbnJEYkV6b3Voei1fTUs3QjJNM0RLakZCQ2UwX3dtYTRNSWpyX0hHWGhmRlBVaUEybm1ESlFYVkpXRQ?oc=5",
+        "publishedAt": "2026-12-09T18:30:05+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
+        "title": "雲之羽",
+        "type": "待核對",
+        "headline": "《玉簟秋》丞磊力挺虞書欣新劇《雲初令》 她「這回應」超搞笑全網夢回兩人舊作《雲之羽》 - 上報",
+        "source": "上報",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12dTMydUc0elVXektZV3RjRVhSRXBGUUlEcENnM1dKSEpqRDNSYjJZWEcxZWlxU3J0UkhTTUczREQ3ZHpBQm1TamhSZWluY2JZRURoTVF2Tm9SdkpGM0VMSXlTaTNCS21GcEE?oc=5",
+        "publishedAt": "2026-12-10T10:28:00+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
+        "title": "哈利波特：神秘的魔法石",
+        "type": "待核對",
+        "headline": "《哈利波特：神秘的魔法石》影集書封珍藏版12/14上市！HBO影集12/25首播一次放2集！ - JUKSY 街星",
+        "source": "JUKSY 街星",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tYWhfRFRTcnhpRHVoMjJMOUJ1SEhJN1BqOGp1RXpCcV94b09mSDJiYXAtLWc4TUtBVTROUnRGY1Q0akp6a3JTejlLdkE?oc=5",
+        "publishedAt": "2026-12-08T06:25:05+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
+        "title": "警是個大佬",
+        "type": "待核對",
+        "headline": "【今日睇乜】TVB《警是個大佬》首播 新一輪三台電視大戰一觸即發 - 香港01",
+        "source": "香港01",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPN3RTOHhvSDFSYnU1ZzQ3aXFkdElsTUw3dXo1amc3d1lxb2JKeVZlc2Jfa21UcTNOS0pOOEhiYW5KaElFcXpYVUk0aGpyRTcwMmF6YW9aSllQLXQ3bHQ1bElEbTF5S3doUnF3OUNFakdqZ1Z0X1BMZVdBZjVpMThhSHJ4RWZxYmM1VGpXbDI2bE42VUNjOVFuTW12RThPYkxsTFVNalNQTW1nRHRJYUxPaUZyeEVtQWp4eDcxZWtfWU91LVZuY1dwSlpYNVN1Ti04X2pxM2puSjkzQlhBeGR1UVRTcGVwdGI5NEVXMzJJTVAyTTFJNERaa202ZU43NElJa215ZEdtblVtOTJqcHlzcW9jdmZRUDdodFZnV3RiM3d5VnFqMGlaLXBFbnJDZllNTWk0N0FZNmVIOTQySjJudUtWcG1Xd2R3VGpNTVJFR1BsRmRQVFpUbGxiREI5MkVkTDNieTBNS3BYaS1QTVpQT2w1cmdKWHRwZkk2NGwyU2pzN3hzMC1qUzRYWWN5d2VTaS00ZlIzWXJUczJNTHJF?oc=5",
+        "publishedAt": "2026-12-14T10:00:42+08:00",
         "status": "新聞提及，平台與上架日待核對",
         "aliases": []
       },
@@ -3871,22 +3896,22 @@
         "aliases": []
       },
       {
-        "title": "重返你的球場",
-        "type": "韓劇",
-        "headline": "韓孝周新劇《重返你的球場》首搭孔明！女神狀態回歸演繹初戀重逢，5大劇情亮點一次看 - ELLE",
-        "source": "ELLE",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzB3WlpPZWdkLTN6REN2WmV2cUlGMzZ4N3dXcjdSWTJEbWFaTTBYTGFmLXFwMnpocXhSZkNsd1JKczB6YUdxOElQUllxbC1XLThPWG82YWM5YTQyYUxvckkzV3FOVUx2S3AyOXNFa3A4bF9FaTFYSUN4S0FxeUxmOG55dGdZY1ROalM3czVXcVJRclh4R0RadVJ2OW0?oc=5",
-        "publishedAt": "2026-12-08T16:00:00+08:00",
-        "status": "新聞提及，平台與上架日待核對",
-        "aliases": []
-      },
-      {
         "title": "折腰",
         "type": "陸劇",
         "headline": "《蘭香如故》譚松韻新劇強強聯手《折腰》宋祖兒 兩人演姐妹慘被繼母虐待相依為命未拍先火 - 上報",
         "source": "上報",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuLTBPX1QzY3JWV3hFSHNFaFBGMUVHNFREMk5PMnEyNFN6c1U3SlU3MGljMEUyTC0yTHd3ZEN5Y2Q4VmV3dnRtWDJJdnZTbzR3TUpNbW45bmlxRWt6U0lMRDYwR0xQbm9qY2c?oc=5",
         "publishedAt": "2026-12-13T11:40:00+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
+        "title": "難哄",
+        "type": "陸劇",
+        "headline": "《古樂風華錄》常華森新劇虐戀《難哄》張淼怡播出倒數 《折腰》宋祖兒參演扮樹妖造型超吸睛 - 上報",
+        "source": "上報",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xSDJaX2VkVXZMREkxdDhmNW54ZVA2X285dVVvVE9jVUw3UWFlUHQ4RWhyUmFIN0ZJcVBlNk8wZjViOXVsWkMtRHM2b2Z1SU9uamw1em1fX3FvY0RfY3VQb24zUjU3SnpldWc?oc=5",
+        "publishedAt": "2026-12-14T11:33:00+08:00",
         "status": "新聞提及，平台與上架日待核對",
         "aliases": []
       },
@@ -3931,12 +3956,42 @@
         "aliases": []
       },
       {
+        "title": "御廷謠",
+        "type": "陸劇",
+        "headline": "白鹿新劇演失憶千金3款造型曝光美出新高度 攜手《御廷謠》陳哲遠復仇全網期待 - 上報",
+        "source": "上報",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rMURibWJaNGl6RzhlSnY4VnFlTy11ZnRPMmNyWUx3SFdXN2tVcTFpc3c1MzU5Ql84SXcxZFVGQVR6ZWtLVUY5M2ZKSWw4SkIwZkl5dWRVNlduWU1vRWtyNlJmcERpMlpOc3c?oc=5",
+        "publishedAt": "2026-12-08T11:18:00+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
         "title": "今天是太陽雨",
         "type": "陸劇",
         "headline": "《今天是太陽雨》楊超越憑「這理由」新劇取代《嫁金釵》田曦薇奪女一 有望二搭董思成掀沸騰 - 上報",
         "source": "上報",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pLWVkc2hSMXY2NHB1di1NYnhOZGd5RElyWm5EOUk5elgwcy1KQUpKZk9BdjhkY3N1UV82VG0zdlBucDhiRUFFT1dFZi1MYTE5VUlUbkFaV2NtTV9aNGppRjRCX2JTdkltSmc?oc=5",
         "publishedAt": "2026-12-09T16:15:00+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
+        "title": "早春晴朗",
+        "type": "陸劇",
+        "headline": "王楚然一連合作丞磊、張凌赫爆紅 接演《早春晴朗》導演新劇搭檔《九門》的「他」掀沸騰 - 上報",
+        "source": "上報",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fSF9BWFhPUHBCZUN6dXp2MFZvaFZmWDBuZHU0SUYtS1J2Z0NacnhNdXZuZWdHRDVvenB4dFEteHlXUHdjandQdlcwYkY5N0lfeWZHNWhCYkUxQUpNNERjVnhKWE9FSHRQclE?oc=5",
+        "publishedAt": "2026-12-14T16:28:00+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
+        "title": "九門",
+        "type": "陸劇",
+        "headline": "王楚然一連合作丞磊、張凌赫爆紅 接演《早春晴朗》導演新劇搭檔《九門》的「他」掀沸騰 - 上報",
+        "source": "上報",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fSF9BWFhPUHBCZUN6dXp2MFZvaFZmWDBuZHU0SUYtS1J2Z0NacnhNdXZuZWdHRDVvenB4dFEteHlXUHdjandQdlcwYkY5N0lfeWZHNWhCYkUxQUpNNERjVnhKWE9FSHRQclE?oc=5",
+        "publishedAt": "2026-12-14T16:28:00+08:00",
         "status": "新聞提及，平台與上架日待核對",
         "aliases": []
       },
@@ -3951,22 +4006,12 @@
         "aliases": []
       },
       {
-        "title": "難哄",
+        "title": "南部檔案",
         "type": "陸劇",
-        "headline": "《難哄》章若楠虐戀白敬亭爆紅新劇化身單親媽媽 她憑2關鍵打敗《慶餘年》毛曉彤奪女主 - 上報",
+        "headline": "丁禹兮、張新成《南部檔案》創10億播放量 兩人二搭新劇上演警匪之戰卻因2理由遭看衰 - 上報",
         "source": "上報",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuMmdwaFEwOVdTWFA3Vy16NzB2UFlyMTRGXzdKRFp4dmRfRG44U3BCanFyXzBWdHNLRWRHZ2JZUWJoU2Eza2FTTC1DLTlLdFNFZzhUOXBJSUlGWXh6ZGhTdWd5TE9sRFV3VWc?oc=5",
-        "publishedAt": "2026-12-07T11:14:00+08:00",
-        "status": "新聞提及，平台與上架日待核對",
-        "aliases": []
-      },
-      {
-        "title": "慶餘年",
-        "type": "陸劇",
-        "headline": "《難哄》章若楠虐戀白敬亭爆紅新劇化身單親媽媽 她憑2關鍵打敗《慶餘年》毛曉彤奪女主 - 上報",
-        "source": "上報",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuMmdwaFEwOVdTWFA3Vy16NzB2UFlyMTRGXzdKRFp4dmRfRG44U3BCanFyXzBWdHNLRWRHZ2JZUWJoU2Eza2FTTC1DLTlLdFNFZzhUOXBJSUlGWXh6ZGhTdWd5TE9sRFV3VWc?oc=5",
-        "publishedAt": "2026-12-07T11:14:00+08:00",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHZ3d4UXdPTGVFUUNWMWM1cXJEaTM4THpHRGdtMzFWejRodm9TNTB2VmUydG9CUmtkUnFxcllGd2VUbVBPM1o0R2tjS3I1Q0VvWmY5QUJ3UkFVWld4bjc0YWE0dFlwanpyaVE?oc=5",
+        "publishedAt": "2026-12-12T17:17:00+08:00",
         "status": "新聞提及，平台與上架日待核對",
         "aliases": []
       },
@@ -3981,22 +4026,22 @@
         "aliases": []
       },
       {
-        "title": "御廷謠",
-        "type": "陸劇",
-        "headline": "白鹿新劇演失憶千金3款造型曝光美出新高度 攜手《御廷謠》陳哲遠復仇全網期待 - 上報",
-        "source": "上報",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rMURibWJaNGl6RzhlSnY4VnFlTy11ZnRPMmNyWUx3SFdXN2tVcTFpc3c1MzU5Ql84SXcxZFVGQVR6ZWtLVUY5M2ZKSWw4SkIwZkl5dWRVNlduWU1vRWtyNlJmcERpMlpOc3c?oc=5",
-        "publishedAt": "2026-12-08T11:18:00+08:00",
-        "status": "新聞提及，平台與上架日待核對",
-        "aliases": []
-      },
-      {
         "title": "灶腳魔法使",
         "type": "陸劇",
         "headline": "千千攜手阿翰開新節目！《灶腳魔法使》12/18開播，黃冠智、型男主廚李君組隊挑戰廚藝 - udn 女子漾",
         "source": "udn 女子漾",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sNWtKN3JQRm9fSGFITGlYdktMVmxUWXBKVkRfZDJLaGZRZlYzdFpLTlc4eHl4dXhXRkdTNEg5MldTTWNYNzlIRjA4d3NuaWF6bXRvRC1kTE5qSlNO0gFiQVVfeXFMTjVpQTZUUjNPZVUtVHhSaXVMNXVkQ1ZuOW5GMWN6YXppdlpvUkJwSm5EVXlUUTVkMXdDbktlUFp1Z0psbS02eUcyRElIQ3FyT21fRGJVOFBxYzVxNnNhMnhyRGc?oc=5",
         "publishedAt": "2026-12-11T13:29:27+08:00",
+        "status": "新聞提及，平台與上架日待核對",
+        "aliases": []
+      },
+      {
+        "title": "破壞之皇",
+        "type": "陸劇",
+        "headline": "李到晛新劇《破壞之皇》搭檔全少妮！化身神祕黑道出身刑警，狂放人設超有魅力 | 韓星網 - LINE TODAY",
+        "source": "LINE TODAY",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LeUsyeUlzYlloMXhHWk0zZEJHdFFObUdaenNJUXc0ZkhqMGNfcXFIOWFrbGhEWjZ0ZFQ4VzhGZG95Nm1wTDdSOXFxaldxU3ZKLXNQaVNn?oc=5",
+        "publishedAt": "2026-12-09T13:29:10+08:00",
         "status": "新聞提及，平台與上架日待核對",
         "aliases": []
       },
@@ -4078,28 +4123,28 @@
         "platform": "愛奇藝",
         "url": "https://www.iq.com/drama?lang=zh_tw",
         "status": "error",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
-        "error": "/drama: HTML 296656 chars; no official title links; /wiki/zh_tw/ranking: HTML 369763 chars; no official title links; /ranking: HTML 282609 chars; no official title links; /: HTML 313448 chars; no official title links; /: HTML 313213 chars; no official title links"
+        "checkedAt": "2026-12-14T18:05:20+08:00",
+        "error": "/drama: HTML 296659 chars; no official title links; /wiki/zh_tw/ranking: HTML 369763 chars; no official title links; /ranking: HTML 282609 chars; no official title links; /: HTML 313451 chars; no official title links; /: HTML 313210 chars; no official title links"
       },
       {
         "platform": "HBO Max",
         "url": "https://www.hbomax.com/tw/zh/series",
         "status": "error",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "error": "Only navigation links found; no verified HBO series titles"
       },
       {
         "platform": "芒果TV・電視劇",
         "url": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?platform=pcweb&channelId=2&pn=1&pc=80&sort=c2",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 30
       },
       {
         "platform": "芒果TV",
         "url": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
         "status": "success",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "titleCount": 42
       }
     ],
@@ -4108,210 +4153,210 @@
         "title": "不夜港",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/912602/24871825.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "良陈美锦",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/749276/24387028.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "我的人间烟火",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/509691/19399551.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "天命·成凰",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/919355/24753501.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "虚颜",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/457600/17508836.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "韶华若锦",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/648984/22974172.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "以家人之名",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/333900/9578912.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "水龙吟",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/613743/23762072.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "着迷",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/857348/24330429.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "你好，我是警察",
         "platform": "芒果TV",
-        "sourceUrl": "https://www.mgtv.com/b/926374/24883973.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "sourceUrl": "https://www.mgtv.com/b/926374/24883983.html",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "以爱为营",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/510466/20062252.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "陪你到世界之巅",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/329692/5796752.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "深情眼",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/730633/23286474.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "爱的勘探法",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/480359/19339472.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "19层",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/465095/20473625.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "长乐曲",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/642790/21699444.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "欢乐家长群2",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/685612/23581159.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "装腔启示录",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/525991/19653816.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "暗格里的秘密",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/363132/13747978.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "私藏浪漫",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/625757/21561195.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "少年派2",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/419629/17173456.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "好好的时光",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/743674/24243379.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "仁心俱乐部",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/631449/22617248.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "欢乐家长群",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/601001/20552681.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "落花时节又逢君",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/373402/22876347.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "草莽枭雄",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/909293/24684538.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "御灵娘子",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/909291/24695940.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "我在他乡挺好的",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/362723/13052354.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "浮华烬",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/921419/24784433.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       },
       {
         "title": "夜色暗涌时",
         "platform": "芒果TV",
         "sourceUrl": "https://www.mgtv.com/b/360759/15041403.html",
-        "checkedAt": "2026-12-14T09:05:30+08:00",
+        "checkedAt": "2026-12-14T18:05:20+08:00",
         "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
       }
     ],
@@ -4342,26 +4387,10 @@
       },
       {
         "platform": "Netflix",
-        "headline": "2026 Netflix 12月8部片單推薦！宋慧喬、孔劉首度合體，《艾蜜莉在巴黎》迎來最終季 - Marie Claire 美麗佳人",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HYjZkV1JmV2xHMXZSUF8yenJvVEVlUVNzMUs4TnN4TXhpblVxRlg0NTBkQWpRa3RZUEE3Yjcyd21vem1tT2dxQmd5Wi1KQXRfOXkyUDduQ05YU2tqVGxMNnpWbHBVTXBq?oc=5",
-        "source": "Marie Claire 美麗佳人",
-        "publishedAt": "2026-11-30T16:00:00+08:00",
-        "status": "待核實作品及日期"
-      },
-      {
-        "platform": "Netflix",
         "headline": "2026年12月Netflix片單推薦！宋慧喬、孔劉《夢響年代》、金宇彬化身棒球教練《天賦》、《艾蜜莉在巴黎》最終季10部強檔請收下 - Yahoo新聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNRXFvUklaUnNyckhnTHFnX0ZBeFhuc3lqNjZXdUVJZm10eVVYMHMwQXJkTG9MMl9ldWp4TGdNUWtWSzhtdlV6Mm1Vd0tiQXJUUjFpbHN1bFRaeXhxeHdfeEJfZjdRNHU1c1JsRXVlV0t2ZGZncGI5Y0xtYk5LT2xEeWUwMjZHUDhWR2NpS05tV21DdU9HQzQ1WExndW9QNmpXcUhYZUZrU2F2OFBNOXpMdzJLZFJaNzVWcjkxcU9fTnZLMzJUeDdqUDctVVdLTS03S0h0SWV0akVWU0FieEktRGZxb3JJUE94RHlPM3J2WmhvbW81b054QUJVNkVLTlRkeTV3RU1nTkRFUUVVWU1vU2p0RjBfckxYQzZNcTZNZXgzOVMxRXEyblNDTWVkcUpZeE0tZ3RsYklycmVWZzZWZkg4WXljbjdkeWFQVTBqMjEtR1ZsRF80cWJSMS05YnNVTFJ4d21Ya1BBUkhjenVJTjY1bnJsVjBraFQ0amJzWDRRZjdGWElzb21B?oc=5",
         "source": "Yahoo新聞",
         "publishedAt": "2026-12-01T16:00:00+08:00",
-        "status": "待核實作品及日期"
-      },
-      {
-        "platform": "Netflix",
-        "headline": "【GQ片單】宋慧喬、孔劉合體、《沙丘》、《國寶》⋯⋯ Netflix 十二月最看影集、電影看不完！ - GQ Taiwan",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxQME1DODE2bXI0UC01QUtEdUxTb29yRG1teHhyTUxrVTFjYUh3ejNIcFhhVDlqZ3lYQXJkS2RJWTZsYVJXZXcydFlYYW1QQ19kTUVQbXRkcGVfTlVMbWNxWE1hNG11WkFuUTJ5cldKdlVYX1d2V1g3MGJZdVNaQVVFdDhfNS1RNmFLZmdWRWZ1ZFdrOWdGcEwwd0xTQkZLS0p2WEZCMnhiTzN6Yldqb3ZVUFJkZmFfU0RJLThKUlVLaTZIZDA3cEIzdC1vd3BQT1FSTnhyRTJ3NVN4SHN0Q0xOS2k2VWQ3M2RXNVJZX2xwbGpyWXhLU19FNDdscldTZHVIODR2eWhVTXNEYUlMa3Q0QlJfRWs3ekpzSktxTW9ldVJkbE5JdEdUSEs0OWVnbmVPemtuUXB2YlViVi1oaUJablhOVjN1V0FkeElrLTZxcjRlN0prcXdlOWJSM19iY2NNeF9uSENILXNjZ3pic1h5bkFiUmZva1cyR0l3TmdPSzRiTzdpVDNNNW51QVluYmgwRmZ6VC1IaTZ6NGdUejBfTnhBdG51VUxncmlGZWpqd05fYlVIMExsMW5iR2FqZ0Nuc2p3bFZDd3ZITWNwalhQRnhpOUhBS1lZZ21sV2RLMmhBbno0alp2Yy13?oc=5",
-        "source": "GQ Taiwan",
-        "publishedAt": "2026-11-30T16:00:00+08:00",
         "status": "待核實作品及日期"
       },
       {
@@ -4398,10 +4427,26 @@
       },
       {
         "platform": "Netflix",
+        "headline": "Netflix 本月將於全球上架全四部《Rebuild of Evangelion》電影 - Hypebeast",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON0xEUFhJUk9jLS1aYV9aLW10dElXbkFjdXpqMDZBMHowQjd3MkJ1VmJzdnZQYjV3OXVKRVRHVzY0dldoNHZxbVdGRmR2bVBEc0FYTW1IVTdtSFZ4bEQwVmR2ejJhTU9jOUtPVTB0SERJSkRLMkcyM09QNnV2Tzgzb205SXpMbjdkcnpzdWQxT0U4dHFuYms5SmtGQWhYZm5oRlp1ZC13Rl9aMkVnZ0tad2U1THV2VUgyb3c?oc=5",
+        "source": "Hypebeast",
+        "publishedAt": "2026-12-01T16:00:44+08:00",
+        "status": "待核實作品及日期"
+      },
+      {
+        "platform": "Netflix",
         "headline": "Netflix推薦｜12月上架片單：30部聖誕必睇電影/劇集/綜藝節目一覽 - UHK 港生活",
         "sourceUrl": "https://news.google.com/rss/articles/CBMivgJBVV95cUxObW5OU3c3Z2ZzamZEUkxjeHFvcG5FYXFDVjNCdUVaNndndzBpcWY3NDJMR0FpQWk5VUgzd2RsWmtTZV90eDFSVmg2dEdNRVlFekxrMGNhVFJJeWN1cHZWREFpOHI3SU1Bdi1FREo0ZWd2c0NUZmlnbENqaVJMTzRWUWxrd25YRHpjVE15dzNWNjZWc3FscHFCVjVNVDVFM3gwcEhVVlRfREZKMzQzVkRIWHVya0d6c2FkdFBOem1lQjBFT2xMaG14Rm5tdjZKdlI0XzhTd0ZLRFNiN3ZvdGxTdEJfMW5LMnRkX1Nva01sbkYtZzZEZVB2VEEzMEhYNjN2cVJrYlFnX1RMMVNVMnEzeWpRdG1WX1VueW9vRXRVTk4tRG5fVFFtYnBRaUQ5UGYwdlVOUHNZdDJKVEc0b3c?oc=5",
         "source": "UHK 港生活",
         "publishedAt": "2026-12-04T16:00:00+08:00",
+        "status": "待核實作品及日期"
+      },
+      {
+        "platform": "Netflix",
+        "headline": "Netflix 韓劇《天賦》12 月 5 日上架，金宇彬帶領墊底高中棒球隊 - Cyber Revue",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MejRxNFRfX2RJdndTNlJ2VGZZU2JabXBQV1ZjWDFGc09MbE5QU0pvT2tlYmp5dUE5S21LNFdvMXNtVWlHTFdQMGJZOXlxaFFrR1RRaEVCczlEeG9ydkZTWg?oc=5",
+        "source": "Cyber Revue",
+        "publishedAt": "2026-12-03T08:16:15+08:00",
         "status": "待核實作品及日期"
       },
       {
@@ -4426,14 +4471,6 @@
         "sourceUrl": "https://news.google.com/rss/articles/CBMi_ARBVV95cUxQSUxCeUpFMmlXdzhYaXpkQXZNYm9wVUgxSHhTTXB4U09ueXhGWmZNd0NFQ3ZiaGhYVi1HOGNPRzRPODRBS0NGaHNBWS0yRHdpUjZienc0TlE3cnM0WVlUM1RreGxJT0xRZkVoSGM4OUVFMG1VZEJOYmx4LW5DQVpfTUJGSHplMUJOUmd4N2dyR0llTmZvVW1ISVZfQkZKM3ctZ25QdlVVdjd3M0RkRk9QcEJXVFdBSHY3VzhGT2ZGN3JRMThsU1Q0T2VkTkZxX0RVR2NEQzRtNWdqSXRmcC1TNVQwcDliNU04LVlYWWNkQlotMU9pM2dJYjh4WU9WZVRPQ0dJUlpBcUZFb09qbGxObHBtUklLb3QtcjZoRGhDYXpUMHdWcENsZzZvSDg3b0NNcjFfS2NySDBDTzA2bnpzcEIyN2JBNGZZckd2VHNEdmZhRjdValdNNjYzVkRUNTR6bFpNdTlhN1lmcWdLNlFhQkdjY3d2a3dTS1YzVkttMkQzWVh0MGRsaHFDVmo4c0dPQTdFYzAxUjNmNUJYbEpUYmdid3NwN3Z5T2J4VkFOQmNMUGZjclA4TW5ScXVtY2I0TU1wdzB1dWJ1blZHd3JHZ19BZ1lTRFZkNnI4dTFobXg4dHFiR21vR01WYUZGcG9yQ0dfeFZZbFR0RTB0SU9BUnFSNUpMQ0JvY2swNGh3ZklqMVJ3S293WEhOZmxRMEZPMDhoYTFKdHRLT3ZtTEJnNFhubGpSbDF3MkhJS1VPT3F3WmhrQmVQSDVydlRLamdxU3l6RE1YMmZoWE5jWjQ3bkU1QmxldElWSE40VEdSU0ZBTWU5bnlLNXluU04?oc=5",
         "source": "RePlayHK",
         "publishedAt": "2026-12-09T13:06:45+08:00",
-        "status": "待核實作品及日期"
-      },
-      {
-        "platform": "HBO Max",
-        "headline": "HBO Max推薦｜11月上架片單必睇：18部影集/電影/綜藝節目/MAMA直播 - UHK 港生活",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPYXNLdDExMlVHRF9IZlFEOFR2NlVqV21iTGlkQkxER1dwbHBvZjYxaVlWM2VQMVRYNW9mU28yVGM5YnRuNW0ySGk5RmFOcVVlZDlvQkVtNUFaS2Z4UzVrdzZPSG1tWk1HSE1OMUY1bUlmYWxrOWNXR21JZHpoS1E2b3kwMHRrNV9ZLW5nbi1FblowbWxLVUhUOHQwUElwZ0NSNXhxZ050bUc2LWRMSXYweEZwRlhidGcxSEE0cnZ4MTh4TVRLV2IxcHdrVXJ4S0RGNmhkYUdkbkJsQkQ0M1VkZ3FXaDNLMXJMQ3ZhY2otUDJoQkpuYXVVRVl4SWFwSVhpN1JVR0lhNWU4TjVVQ3FfV1hWNA?oc=5",
-        "source": "UHK 港生活",
-        "publishedAt": "2026-12-10T16:00:00+08:00",
         "status": "待核實作品及日期"
       }
     ],
@@ -4519,17 +4556,6 @@
         "verified": false
       },
       {
-        "title": "艾蜜莉在巴黎",
-        "type": "歐美劇",
-        "platform": "Netflix",
-        "headline": "2026 Netflix 12月8部片單推薦！宋慧喬、孔劉首度合體，《艾蜜莉在巴黎》迎來最終季 - Marie Claire 美麗佳人",
-        "source": "Marie Claire 美麗佳人",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HYjZkV1JmV2xHMXZSUF8yenJvVEVlUVNzMUs4TnN4TXhpblVxRlg0NTBkQWpRa3RZUEE3Yjcyd21vem1tT2dxQmd5Wi1KQXRfOXkyUDduQ05YU2tqVGxMNnpWbHBVTXBq?oc=5",
-        "publishedAt": "2026-11-30T16:00:00+08:00",
-        "status": "平台影集片單線索，尚未核實作品資訊及台灣上架日期",
-        "verified": false
-      },
-      {
         "title": "夢響年代",
         "type": "韓劇",
         "platform": "Netflix",
@@ -4543,6 +4569,17 @@
       {
         "title": "天賦",
         "type": "韓劇",
+        "platform": "Netflix",
+        "headline": "2026年12月Netflix片單推薦！宋慧喬、孔劉《夢響年代》、金宇彬化身棒球教練《天賦》、《艾蜜莉在巴黎》最終季10部強檔請收下 - Yahoo新聞",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNRXFvUklaUnNyckhnTHFnX0ZBeFhuc3lqNjZXdUVJZm10eVVYMHMwQXJkTG9MMl9ldWp4TGdNUWtWSzhtdlV6Mm1Vd0tiQXJUUjFpbHN1bFRaeXhxeHdfeEJfZjdRNHU1c1JsRXVlV0t2ZGZncGI5Y0xtYk5LT2xEeWUwMjZHUDhWR2NpS05tV21DdU9HQzQ1WExndW9QNmpXcUhYZUZrU2F2OFBNOXpMdzJLZFJaNzVWcjkxcU9fTnZLMzJUeDdqUDctVVdLTS03S0h0SWV0akVWU0FieEktRGZxb3JJUE94RHlPM3J2WmhvbW81b054QUJVNkVLTlRkeTV3RU1nTkRFUUVVWU1vU2p0RjBfckxYQzZNcTZNZXgzOVMxRXEyblNDTWVkcUpZeE0tZ3RsYklycmVWZzZWZkg4WXljbjdkeWFQVTBqMjEtR1ZsRF80cWJSMS05YnNVTFJ4d21Ya1BBUkhjenVJTjY1bnJsVjBraFQ0amJzWDRRZjdGWElzb21B?oc=5",
+        "publishedAt": "2026-12-01T16:00:00+08:00",
+        "status": "平台影集片單線索，尚未核實作品資訊及台灣上架日期",
+        "verified": false
+      },
+      {
+        "title": "艾蜜莉在巴黎",
+        "type": "歐美劇",
         "platform": "Netflix",
         "headline": "2026年12月Netflix片單推薦！宋慧喬、孔劉《夢響年代》、金宇彬化身棒球教練《天賦》、《艾蜜莉在巴黎》最終季10部強檔請收下 - Yahoo新聞",
         "source": "Yahoo新聞",
@@ -4594,21 +4631,17 @@
         "publishedAt": "2026-12-02T16:00:00+08:00",
         "status": "平台影集片單線索，尚未核實作品資訊及台灣上架日期",
         "verified": false
-      },
-      {
-        "title": null,
-        "type": "綜藝",
-        "platform": "HBO Max",
-        "headline": "HBO Max推薦｜11月上架片單必睇：18部影集/電影/綜藝節目/MAMA直播 - UHK 港生活",
-        "source": "UHK 港生活",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPYXNLdDExMlVHRF9IZlFEOFR2NlVqV21iTGlkQkxER1dwbHBvZjYxaVlWM2VQMVRYNW9mU28yVGM5YnRuNW0ySGk5RmFOcVVlZDlvQkVtNUFaS2Z4UzVrdzZPSG1tWk1HSE1OMUY1bUlmYWxrOWNXR21JZHpoS1E2b3kwMHRrNV9ZLW5nbi1FblowbWxLVUhUOHQwUElwZ0NSNXhxZ050bUc2LWRMSXYweEZwRlhidGcxSEE0cnZ4MTh4TVRLV2IxcHdrVXJ4S0RGNmhkYUdkbkJsQkQ0M1VkZ3FXaDNLMXJMQ3ZhY2otUDJoQkpuYXVVRVl4SWFwSVhpN1JVR0lhNWU4TjVVQ3FfV1hWNA?oc=5",
-        "publishedAt": "2026-12-10T16:00:00+08:00",
-        "status": "平台影集片單線索，尚未核實作品資訊及台灣上架日期",
-        "verified": false
       }
     ],
     "verifiedCount": 116,
-    "newByInterest": null,
+    "newByInterest": {
+      "台劇": 0,
+      "韓劇": 0,
+      "陸劇": 0,
+      "日劇": 0,
+      "歐美劇": 0,
+      "綜藝": 0
+    },
     "countByInterest": {
       "台劇": 11,
       "韓劇": 23,
@@ -4635,6 +4668,11 @@
       "type": "台劇"
     },
     {
+      "title": "欠妳的那場婚禮",
+      "platform": "Netflix",
+      "type": "台劇"
+    },
+    {
       "title": "嗨! 營業中",
       "platform": "Netflix",
       "type": "綜藝"
@@ -4645,17 +4683,12 @@
       "type": "台劇"
     },
     {
-      "title": "欠妳的那場婚禮",
+      "title": "成名在望",
       "platform": "Netflix",
       "type": "台劇"
     },
     {
       "title": "阿松與阿暖",
-      "platform": "Netflix",
-      "type": "台劇"
-    },
-    {
-      "title": "成名在望",
       "platform": "Netflix",
       "type": "台劇"
     },
@@ -4690,9 +4723,9 @@
       "type": "韓劇"
     },
     {
-      "title": "魔鬼的計謀",
+      "title": "金特務：本色回歸",
       "platform": "Netflix",
-      "type": "綜藝"
+      "type": "韓劇"
     },
     {
       "title": "天賦",
@@ -4700,7 +4733,7 @@
       "type": "韓劇"
     },
     {
-      "title": "金特務：本色回歸",
+      "title": "罪藍之路",
       "platform": "Netflix",
       "type": "韓劇"
     },
@@ -4710,14 +4743,19 @@
       "type": "韓劇"
     },
     {
-      "title": "不良一族尋愛記",
+      "title": "魔鬼的計謀",
       "platform": "Netflix",
       "type": "綜藝"
     },
     {
-      "title": "罪藍之路",
+      "title": "獵犬",
       "platform": "Netflix",
       "type": "韓劇"
+    },
+    {
+      "title": "不良一族尋愛記",
+      "platform": "Netflix",
+      "type": "綜藝"
     },
     {
       "title": "亞森·羅蘋",
@@ -4725,9 +4763,9 @@
       "type": "歐美劇"
     },
     {
-      "title": "黑鴿",
+      "title": "莎拉的真偽人生",
       "platform": "Netflix",
-      "type": "歐美劇"
+      "type": "韓劇"
     },
     {
       "title": "毛骨悚然的戀愛",
@@ -4735,12 +4773,17 @@
       "type": "韓劇"
     },
     {
-      "title": "鬼謎東宮",
+      "title": "我的王室死對頭",
       "platform": "Netflix",
       "type": "韓劇"
     },
     {
-      "title": "莎拉的真偽人生",
+      "title": "黑鴿",
+      "platform": "Netflix",
+      "type": "歐美劇"
+    },
+    {
+      "title": "鬼謎東宮",
       "platform": "Netflix",
       "type": "韓劇"
     },
@@ -4753,11 +4796,6 @@
       "title": "菜鳥警察大叔",
       "platform": "Netflix",
       "type": "歐美劇"
-    },
-    {
-      "title": "獵犬",
-      "platform": "Netflix",
-      "type": "韓劇"
     },
     {
       "title": "蓋比的娃娃屋：節日手作烘焙王",
@@ -4793,11 +4831,6 @@
       "title": "4U：玩轉日本瘋很大",
       "platform": "Netflix",
       "type": "日劇"
-    },
-    {
-      "title": "我的王室死對頭",
-      "platform": "Netflix",
-      "type": "韓劇"
     },
     {
       "title": "航海王",
@@ -4870,7 +4903,12 @@
       "type": "韓劇"
     },
     {
-      "title": "你好，星期六 2026",
+      "title": "快乐老家 第二季",
+      "platform": "芒果TV",
+      "type": "綜藝"
+    },
+    {
+      "title": "有你的恋歌 第三季",
       "platform": "芒果TV",
       "type": "綜藝"
     },
@@ -4880,7 +4918,7 @@
       "type": "綜藝"
     },
     {
-      "title": "先出发再说",
+      "title": "你好，星期六 2026",
       "platform": "芒果TV",
       "type": "綜藝"
     },
@@ -4890,7 +4928,7 @@
       "type": "綜藝"
     },
     {
-      "title": "快乐老家 第二季",
+      "title": "先出发再说",
       "platform": "芒果TV",
       "type": "綜藝"
     },
@@ -4940,12 +4978,12 @@
       "type": "綜藝"
     },
     {
-      "title": "爱的修学旅行 第二季",
+      "title": "自然公开课 第二季",
       "platform": "芒果TV",
       "type": "綜藝"
     },
     {
-      "title": "自然公开课 第二季",
+      "title": "爱的修学旅行 第二季",
       "platform": "芒果TV",
       "type": "綜藝"
     },
@@ -4970,7 +5008,7 @@
       "type": "綜藝"
     },
     {
-      "title": "佩你健康",
+      "title": "好一个出道发布会 限定企划",
       "platform": "芒果TV",
       "type": "綜藝"
     },
@@ -4980,17 +5018,12 @@
       "type": "綜藝"
     },
     {
-      "title": "好一个出道发布会 限定企划",
-      "platform": "芒果TV",
-      "type": "綜藝"
-    },
-    {
       "title": "地球之极·侣行 第十一季",
       "platform": "芒果TV",
       "type": "綜藝"
     },
     {
-      "title": "有你的恋歌 第三季",
+      "title": "佩你健康",
       "platform": "芒果TV",
       "type": "綜藝"
     },
@@ -5035,12 +5068,12 @@
       "type": "綜藝"
     },
     {
-      "title": "不想睡的星期五",
+      "title": "肉菜的心理餐桌",
       "platform": "芒果TV",
       "type": "綜藝"
     },
     {
-      "title": "肉菜的心理餐桌",
+      "title": "不想睡的星期五",
       "platform": "芒果TV",
       "type": "綜藝"
     },
