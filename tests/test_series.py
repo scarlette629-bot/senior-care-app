@@ -182,6 +182,21 @@ class SBSTests(unittest.TestCase):
         self.assertIsNone(pending);self.assertEqual(item['type'],'韓劇');self.assertEqual(item['platform'],'SBS')
         self.assertEqual(item['releaseDate'],'2026-10-09');self.assertIn('韓國首播',item['availabilityNote'])
         self.assertEqual(s.merge({'recommendations':[]},{'verified':[item]},NOW,reviewed=[])['recommendations'],[item])
+    def test_sbs_known_current_dramas_are_translated_and_verified(self):
+        for slug in ('goodpartner2', 'ninetosix'):
+            translation=s.SBS_TRANSLATIONS[slug]
+            page='<meta property="og:title" content="'+translation['originalTitle']+'"><meta name="description" content="'+translation['originalDescription']+'">'
+            item,pending=s.parse_sbs(page,slug,NOW)
+            self.assertIsNone(pending)
+            self.assertEqual(item['platform'],'SBS')
+            self.assertEqual(item['type'],'韓劇')
+            self.assertEqual(item['releaseDate'],translation['releaseDate'])
+            self.assertTrue(item['verified'])
+
+    def test_sbs_award_event_is_not_a_drama_slug(self):
+        page='<a href="https://programs.sbs.co.kr/drama/goodpartner2/main"><a href="https://programs.sbs.co.kr/drama/2026drama/main">'
+        self.assertEqual(s.sbs_program_ids(page),['goodpartner2'])
+
     def test_changed_original_requires_translation_review(self):
         item,pending=s.parse_sbs(self.fixture().replace('하얀 가운','수정 가운'),'doctorx',NOW)
         self.assertIsNone(item);self.assertEqual(pending['translationStatus'],'待繁體中文翻譯核對')
