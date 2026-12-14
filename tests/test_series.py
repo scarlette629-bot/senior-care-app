@@ -59,6 +59,7 @@ class SeriesTests(unittest.TestCase):
             if url==s.WETV_HOME:return '<a href="/zh-tw/play/3spckqfxno9qpkz">series</a>'
             if '/zh-tw/play/' in url:return wetv_page(region='泰國')
             if url==s.MANGO_URL:return json.dumps({'code':200,'data':{'hitDocs':[]}})
+            if url==s.MANGO_DRAMA_URL:return json.dumps({'code':200,'data':{'hitDocs':[]}})
             if '/browse/' in url:return '<a href="https://www.netflix.com/tw/title/83124329">title</a>'
             if '/title/' in url:return page(kind='Movie')
             return '<rss><channel></channel></rss>'
@@ -76,6 +77,7 @@ class SeriesTests(unittest.TestCase):
             if url==s.WETV_HOME:return '<a href="/zh-tw/play/3spckqfxno9qpkz">series</a>'
             if '/zh-tw/play/' in url:return wetv_page(region='泰國')
             if url==s.MANGO_URL:return json.dumps({'code':200,'data':{'hitDocs':[]}})
+            if url==s.MANGO_DRAMA_URL:return json.dumps({'code':200,'data':{'hitDocs':[]}})
             if '/browse/' in url:return '<a href="https://www.netflix.com/tw/title/83124329">title</a>'
             if '/title/' in url:return page()
             return '<rss><channel></channel></rss>'
