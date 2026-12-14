@@ -15,7 +15,7 @@ import xml.etree.ElementTree as ET
 
 TZ = dt.timezone(dt.timedelta(hours=8))
 KINDS = ('台劇', '韓劇', '陸劇', '日劇', '歐美劇', '綜藝')
-TITLE_KINDS = {'美人余': '陸劇', '美人餘': '陸劇', '小城良方': '陸劇', '尚公主': '陸劇', '嫁金釵': '陸劇', '嫁金钗': '陸劇', '谷雨': '陸劇', '穀雨': '陸劇', '折月亮': '陸劇'}
+TITLE_KINDS = {'美人余': '陸劇', '美人餘': '陸劇', '小城良方': '陸劇', '尚公主': '陸劇', '嫁金釵': '陸劇', '嫁金钗': '陸劇', '谷雨': '陸劇', '穀雨': '陸劇', '折月亮': '陸劇', '藏海傳': '陸劇', '藏海传': '陸劇'}
 
 
 def classify_candidates(items):
@@ -589,7 +589,7 @@ def build_release_candidates(rows, recommendations=()):
         if item.get('verified') is True and item.get('type') in KINDS:
             for title in [item.get('title'), *item.get('aliases', [])]:
                 if title: known[title]=item['type']
-    known.update({'信號':'韓劇','艾蜜莉在巴黎':'歐美劇','哈利波特':'歐美劇','哈利波特－神秘的魔法石':'歐美劇'})
+    known.update({'信號':'韓劇','艾蜜莉在巴黎':'歐美劇','哈利波特':'歐美劇','哈利波特－神秘的魔法石':'歐美劇','藏海傳':'陸劇','藏海传':'陸劇'})
     movie_titles={'一一','後來，有個克里夫','沙丘','國寶'}
     category_patterns=(
         ('陸劇',r'陸劇|中國大陸|中國劇|國產劇|国产剧'),
