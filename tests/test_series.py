@@ -50,8 +50,11 @@ class SeriesTests(unittest.TestCase):
     def test_success_empty_is_not_source_failure(self):
         def load(url):
             if url==s.SBS_HOME:return '<a href="https://programs.sbs.co.kr/drama/untitled/main">drama</a>'
-            for slug in ('nightmare','dash'):
-                if url==s.SBS_SOURCE_URLS[slug]:return '<html><body>'+' '.join(s.SBS_TRANSLATIONS[slug]['sourceKeywords'])+'</body></html>'
+            for slug,translation in s.SBS_TRANSLATIONS.items():
+                source=s.SBS_SOURCE_URLS.get(slug,'https://programs.sbs.co.kr/drama/'+slug+'/main')
+                if url==source:
+                    if translation.get('sourceKeywords'):return '<html><body>'+' '.join(translation['sourceKeywords'])+'</body></html>'
+                    return '<meta property="og:title" content="'+translation['originalTitle']+'"><meta name="description" content="'+translation['originalDescription']+'">'
             if 'programs.sbs.co.kr' in url:return '<meta property="og:title" content="새 드라마"><meta name="description" content="새로운 드라마를 소개하는 공식 방송사 소개문입니다">'
             if url==s.WETV_HOME:return '<a href="/zh-tw/play/3spckqfxno9qpkz">series</a>'
             if '/zh-tw/play/' in url:return wetv_page(region='泰國')
@@ -64,8 +67,11 @@ class SeriesTests(unittest.TestCase):
     def test_discovered_title_automatically_enters_recommendations(self):
         def load(url):
             if url==s.SBS_HOME:return '<a href="https://programs.sbs.co.kr/drama/untitled/main">drama</a>'
-            for slug in ('nightmare','dash'):
-                if url==s.SBS_SOURCE_URLS[slug]:return '<html><body>'+' '.join(s.SBS_TRANSLATIONS[slug]['sourceKeywords'])+'</body></html>'
+            for slug,translation in s.SBS_TRANSLATIONS.items():
+                source=s.SBS_SOURCE_URLS.get(slug,'https://programs.sbs.co.kr/drama/'+slug+'/main')
+                if url==source:
+                    if translation.get('sourceKeywords'):return '<html><body>'+' '.join(translation['sourceKeywords'])+'</body></html>'
+                    return '<meta property="og:title" content="'+translation['originalTitle']+'"><meta name="description" content="'+translation['originalDescription']+'">'
             if 'programs.sbs.co.kr' in url:return '<meta property="og:title" content="새 드라마"><meta name="description" content="새로운 드라마를 소개하는 공식 방송사 소개문입니다">'
             if url==s.WETV_HOME:return '<a href="/zh-tw/play/3spckqfxno9qpkz">series</a>'
             if '/zh-tw/play/' in url:return wetv_page(region='泰國')
