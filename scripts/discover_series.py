@@ -384,7 +384,7 @@ def parse_sbs(page, slug, now):
         'aliases':[translation['originalTitle']],'url':url,
         'source':'SBS 官方節目介紹（繁體中文翻譯）' if slug!='dash' else 'SBS 官方新聞公告（繁體中文翻譯）',
         'verified':True,'autoDiscovered':True,'verifiedAt':now.isoformat(timespec='seconds'),
-        'availabilityNote':'此為韓國官方公布資訊；台灣播放平台與上架日期請依當地平台公告。'}
+        'availabilityNote':('日期為韓國首播；台灣播放平台與上架日請依當地平台公告。' if translation.get('releaseDate') else '此為韓國官方已公布的待播資訊；台灣上架日請依當地平台公告。')}
     if translation.get('releaseDate'):
         item.update({'catalogueYear':int(translation['releaseDate'][:4]),
             'releasePrecision':'day','releaseStatus':'released'})
