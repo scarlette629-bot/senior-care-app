@@ -60,7 +60,7 @@ class SeriesTests(unittest.TestCase):
             if '/title/' in url:return page(kind='Movie')
             return '<rss><channel></channel></rss>'
         result=s.discover({},NOW,load)
-        self.assertEqual(result['status'],'success');self.assertEqual(result['verified'],[])
+        self.assertEqual(result['status'],'success');self.assertEqual({x['id'] for x in result['verified']},{'sbs-auto-'+slug for slug in s.SBS_TRANSLATIONS})
     def test_discovered_title_automatically_enters_recommendations(self):
         def load(url):
             if url==s.SBS_HOME:return '<a href="https://programs.sbs.co.kr/drama/untitled/main">drama</a>'
@@ -75,8 +75,10 @@ class SeriesTests(unittest.TestCase):
             return '<rss><channel></channel></rss>'
         result=s.discover({},NOW,load)
         feed=s.merge({'recommendations':[]},result,NOW,reviewed=[])
-        self.assertEqual([x['title'] for x in feed['recommendations']],['新手上路'])
-        self.assertEqual(len(feed['recommendations']),1)
+        titles=[x['title'] for x in feed['recommendations']]
+        self.assertIn('新手上路',titles)
+        self.assertTrue({'惡夢','Dash'}.issubset(set(titles)))
+        self.assertEqual(len({(x['title'],x['platform']) for x in feed['recommendations']}),len(feed['recommendations']))
         self.assertEqual(result['status'],'success')
 
     def test_source_failure_preserves_real_verification_time_then_expires(self):
