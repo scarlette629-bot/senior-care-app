@@ -110,6 +110,23 @@ class PlatformReleaseLeadTests(unittest.TestCase):
         wetv=next(x for x in leads if x['platform']=='WeTV')
         self.assertIsNone(wetv['title'])
 
+
+    def test_zanghai_chuan_is_always_classified_as_mainland_drama(self):
+        rows=[
+            {'title':'藏海傳','type':'待核對','headline':'優酷《藏海傳》新劇即將推出'},
+            {'title':'藏海传','type':'待核對','headline':'优酷《藏海传》新剧即将推出'},
+        ]
+        classified=s.classify_candidates(rows)
+        self.assertEqual([x['type'] for x in classified],['陸劇','陸劇'])
+
+    def test_zanghai_chuan_platform_release_lead_is_mainland_drama(self):
+        rows=[{'platform':'優酷','headline':'優酷新劇《藏海傳》最新預告公開','sourceUrl':'https://example.com/zanghai'}]
+        leads=s.build_release_candidates(rows,[])
+        self.assertEqual(len(leads),1)
+        self.assertEqual(leads[0]['title'],'藏海傳')
+        self.assertEqual(leads[0]['type'],'陸劇')
+        self.assertFalse(leads[0]['verified'])
+
     def test_release_leads_are_published_but_not_promoted_as_verified_recommendations(self):
         discovery={'verified':[],'releaseNews':[{'platform':'Netflix','headline':'Netflix新劇《新作品》','sourceUrl':'https://example.com/a','publishedAt':'2026-12-03T10:00:00+08:00'}]}
         out=s.merge({'recommendations':[]},discovery,NOW,reviewed=[])
