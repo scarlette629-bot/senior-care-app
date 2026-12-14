@@ -324,7 +324,11 @@ def sbs_program_ids(page):
     ids=list(dict.fromkeys(re.findall(r'(?:https?:)?//programs\.sbs\.co\.kr/drama/([a-zA-Z0-9_-]+)/',html.unescape(page))))
     if not ids:
         raise ValueError('SBS drama links unavailable')
-    # Award-show hubs are not drama titles; do not add them to the drama catalogue.\n    return [slug for slug in ids if slug != '2026drama'][:20]\n\n\ndef parse_sbs(page, slug, now):
+    # Award-show hubs are not drama titles; do not add them to the drama catalogue.
+    return [slug for slug in ids if slug != '2026drama'][:20]
+
+
+def parse_sbs(page, slug, now):
     from html.parser import HTMLParser
     class Metadata(HTMLParser):
         def __init__(self):
