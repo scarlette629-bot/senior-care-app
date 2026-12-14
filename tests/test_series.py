@@ -204,9 +204,13 @@ class SBSTests(unittest.TestCase):
         with self.assertRaises(ValueError):s.parse_sbs('<html>blocked</html>','doctorx',NOW)
         with self.assertRaises(ValueError):s.sbs_program_ids('blocked')
     def test_failure_keeps_timestamp_then_expires(self):
-        def load(url):return '<a href="https://programs.sbs.co.kr/drama/doctorx/main">title</a>' if url==s.SBS_HOME else self.fixture()
+        def load(url):
+            if url==s.SBS_HOME:return '<a href="https://programs.sbs.co.kr/drama/doctorx/main">title</a>'
+            slug=url.split('/drama/')[1].split('/')[0]
+            translation=s.SBS_TRANSLATIONS[slug]
+            return '<meta property="og:title" content="'+translation['originalTitle']+'"><meta name="description" content="'+translation['originalDescription']+'">'
         items,sources,queue=s.discover_sbs({},NOW,load)
-        self.assertEqual(len(items),1);self.assertEqual(queue,[])
+        self.assertEqual(len(items),3);self.assertEqual(queue,[])
         def fail(url):raise OSError('blocked')
         saved,_,_=s.discover_sbs({'verified':items},NOW+dt.timedelta(days=1),fail)
         self.assertEqual(saved[0]['verifiedAt'],items[0]['verifiedAt'])
