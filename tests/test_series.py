@@ -193,6 +193,22 @@ class SBSTests(unittest.TestCase):
             self.assertEqual(item['releaseDate'],translation['releaseDate'])
             self.assertTrue(item['verified'])
 
+    def test_sbs_upcoming_titles_use_official_source_fallbacks(self):
+        nightmare='<html><body>악몽 방송일시 2027년 방송예정 김남길 이유미</body></html>'
+        item,pending=s.parse_sbs(nightmare,'nightmare',NOW)
+        self.assertIsNone(pending)
+        self.assertEqual(item['title'],'惡夢')
+        self.assertEqual(item['releaseStatus'],'upcoming')
+        self.assertEqual(item['releaseWindow'],'預計2027年播出')
+        self.assertNotIn('releaseDate',item)
+        dash='<html><body>Dash Shin Hae Sun Kim Jun Han Park Bo Kyoung scheduled to premiere in February 2027</body></html>'
+        item,pending=s.parse_sbs(dash,'dash',NOW)
+        self.assertIsNone(pending)
+        self.assertEqual(item['title'],'Dash')
+        self.assertEqual(item['releaseStatus'],'upcoming')
+        self.assertEqual(item['releaseWindow'],'預計2027年2月首播')
+        self.assertNotIn('releaseDate',item)
+
     def test_sbs_award_event_is_not_a_drama_slug(self):
         page='<a href="https://programs.sbs.co.kr/drama/goodpartner2/main"><a href="https://programs.sbs.co.kr/drama/2026drama/main">'
         self.assertEqual(s.sbs_program_ids(page),['goodpartner2'])
@@ -206,11 +222,13 @@ class SBSTests(unittest.TestCase):
     def test_failure_keeps_timestamp_then_expires(self):
         def load(url):
             if url==s.SBS_HOME:return '<a href="https://programs.sbs.co.kr/drama/doctorx/main">title</a>'
-            slug=url.split('/drama/')[1].split('/')[0]
+            slug=next(key for key in s.SBS_TRANSLATIONS if s.SBS_SOURCE_URLS.get(key,'https://programs.sbs.co.kr/drama/'+key+'/main')==url)
             translation=s.SBS_TRANSLATIONS[slug]
+            if translation.get('sourceKeywords'):return '<html><body>'+' '.join(translation['sourceKeywords'])+'</body></html>'
             return '<meta property="og:title" content="'+translation['originalTitle']+'"><meta name="description" content="'+translation['originalDescription']+'">'
         items,sources,queue=s.discover_sbs({},NOW,load)
-        self.assertEqual(len(items),3);self.assertEqual(queue,[])
+        self.assertEqual(len(items),5);self.assertEqual(queue,[])
+        self.assertTrue(all(source['status']=='success' for source in sources))
         def fail(url):raise OSError('blocked')
         saved,_,_=s.discover_sbs({'verified':items},NOW+dt.timedelta(days=1),fail)
         self.assertEqual(saved[0]['verifiedAt'],items[0]['verifiedAt'])
