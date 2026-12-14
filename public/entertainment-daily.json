@@ -5236,15 +5236,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
-    "checkedAt": "2026-12-14T17:44:09+08:00",
-    "updatedAt": "2026-12-14T17:44:09+08:00",
-    "lastSuccessfulAt": "2026-12-14T17:44:09+08:00",
+    "checkedAt": "2026-12-14T21:58:35+08:00",
+    "updatedAt": "2026-12-14T21:58:35+08:00",
+    "lastSuccessfulAt": "2026-12-14T21:58:35+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-14T17:44:09+08:00",
+        "checkedAt": "2026-12-14T21:58:35+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5258,7 +5258,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-14T17:44:09+08:00",
+        "checkedAt": "2026-12-14T21:58:35+08:00",
         "itemCount": 3,
         "provider": "Google News",
         "attempts": [
@@ -5272,8 +5272,8 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-14T17:44:09+08:00",
-        "itemCount": 2,
+        "checkedAt": "2026-12-14T21:58:35+08:00",
+        "itemCount": 3,
         "provider": "Google News",
         "attempts": [
           {
@@ -5288,8 +5288,19 @@
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
       {
+        "id": "weekly-dd6ea58604a36ba8",
+        "title": "啦啦隊歌姬檸檬取代籃籃 《綜藝大集合》 ！瓜哥讚不絕口 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOMzlNcVhBbmRGQWtJTFhsU1ZRdV9mUFdzbS1KLWhLd0o2djJiSnVjLVgxaC1TY21xbjJrVnJ4ZlVWbzhVcjR6VDNTb1dHMXdrVUplUzVMYm9pWXZVa1FMVGllZzBEUzduV1BmMHFvTjl3LUlucng0NXVscWRNcGlFRWVQMjJncmZFVlFiZVFNQ1lhMkZ5TkJxcEpiSURHd1VLVDA3dVNmWThyX2VFQ2MtLU5hbkxqTWxBS2k5Vk9wUzFpbm1UMi03V0wzdzFKUGFfV2RCWE5wcXZZMFBQT1VGS0RZWWN2azhsUkRzTS0yZ0pIYmlwTmtqMmVnZ1hmYmZOQXpmME45Z0J0T0E4ZUhzRThISHRpRHlwUzhsRHpxUlloczdnelRSVlZJa3BkdnZTaUFyb0VGZnN5WmdNcFJoRlk0emRrVmhTZTU2Z2lzeU9VdTdEdkNJVXBUVVkxQQ?oc=5",
+        "observedAt": "2026-12-14T17:50:38+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-cd6881e45a76586a",
-        "title": "Viu 香港聖誕片單 2026｜13 部劇集及綜藝、原版悠長假期免費 - KONGGOK",
+        "title": "Viu 香港聖誕片單｜13 部劇集綜藝，《好搭檔 2》收視 16%、原版《悠長假期》免費 - KONGGOK",
         "type": "綜藝",
         "source": "KONGGOK",
         "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV1dGX2ZtZ1p1WlRzbTRnQVJITTBTNWlwcFB6c1h4czR3Q0ljMXpEZ21nb2Fxeno3WmpZUXZ2RHA2eFdWTmd4anQwUFJyTU5Odi1CNlZjSVhOQy1PT2Nua0I5cW4wRFBFc05aT2lkaEFla2VST0NRdlBFVFpiRFVkdndmc0tpUUZWellBWUdXWE5UUQ?oc=5",
