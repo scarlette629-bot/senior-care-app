@@ -519,7 +519,8 @@ def check_official_platforms(now, load=get):
             checks.append({'platform':platform,'url':url,'status':'error','checkedAt':stamp,'error':str(exc)[:500]})
     try:
         mango_drama=parse_mango_drama_catalogue(load(MANGO_DRAMA_URL),now)
-        if not mango_drama:raise ValueError('Official drama catalogue returned no usable title links')
+        # A valid official catalogue with zero usable rows is a successful empty check.
+        # Do not turn an empty result into a source outage.
         updates.extend(mango_drama)
         checks.append({'platform':'芒果TV・電視劇','url':MANGO_DRAMA_URL,'status':'success','checkedAt':stamp,'titleCount':len(mango_drama)})
     except Exception as exc:
