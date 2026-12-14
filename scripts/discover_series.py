@@ -317,6 +317,26 @@ SBS_TRANSLATIONS = {
         'releaseDate': '2026-11-25',
         'releaseSourceUrl': 'https://programs.sbs.co.kr/programTemplate/amp/vod/ninetosix/22000640240',
     },
+    'nightmare': {
+        'title': '惡夢',
+        'originalTitle': '악몽',
+        'sourceKeywords': ['악몽', '김남길', '이유미'],
+        'description': '將無法以法律制裁的惡人囚禁於惡夢中的自警團，穿梭夢境與現實，展開奇幻的正義行動。',
+        'cast': '金南佶、李瑜美',
+        'releaseWindow': '預計2027年播出',
+        'releaseStatus': 'upcoming',
+        'releaseSourceUrl': 'https://programs.sbs.co.kr/drama/nightmare/about/89868',
+    },
+    'dash': {
+        'title': 'Dash',
+        'originalTitle': 'Dash',
+        'sourceKeywords': ['Dash', 'Shin Hae Sun', 'Kim Jun Han', 'Park Bo Kyoung'],
+        'description': '女檢察官追查母親死亡真相，卻發現丈夫捲入殺人疑雲；她在權力、婚姻與正義之間追尋真相。',
+        'cast': '申惠善、金准韓、朴寶京',
+        'releaseWindow': '預計2027年2月首播',
+        'releaseStatus': 'upcoming',
+        'releaseSourceUrl': 'https://news.sbs.co.kr/amp/news.amp?news_id=N1008869856',
+    },
 }
 
 
@@ -328,33 +348,50 @@ def sbs_program_ids(page):
     return [slug for slug in ids if slug != '2026drama'][:20]
 
 
+SBS_SOURCE_URLS = {
+    'nightmare': 'https://programs.sbs.co.kr/drama/nightmare/about/89868',
+    'dash': 'https://news.sbs.co.kr/amp/news.amp?news_id=N1008869856',
+}
+
+
 def parse_sbs(page, slug, now):
     from html.parser import HTMLParser
     class Metadata(HTMLParser):
         def __init__(self):
-            super().__init__();self.values={}
+            super().__init__();self.values={};self.parts=[]
         def handle_starttag(self, tag, attrs):
             a=dict(attrs)
             if tag=='meta':
                 self.values[a.get('property') or a.get('name')]=a.get('content','')
+        def handle_data(self, data):
+            if data.strip():self.parts.append(data.strip())
     parser=Metadata();parser.feed(page)
     title=parser.values.get('og:title','').strip()
     synopsis=parser.values.get('description','').strip()
-    if not title or len(synopsis)<10 or not re.search(r'[\uac00-\ud7a3]',title):
-        raise ValueError('SBS official programme metadata unavailable')
-    url='https://programs.sbs.co.kr/drama/'+slug+'/main'
+    body=' '.join(parser.parts)
+    url=SBS_SOURCE_URLS.get(slug,'https://programs.sbs.co.kr/drama/'+slug+'/main')
     translation=SBS_TRANSLATIONS.get(slug)
-    if not translation or title!=translation['originalTitle'] or synopsis!=translation['originalDescription']:
+    if translation and translation.get('sourceKeywords'):
+        if not all(keyword.casefold() in body.casefold() for keyword in translation['sourceKeywords']):
+            raise ValueError('SBS official source content did not match the reviewed title')
+    elif not title or len(synopsis)<10 or not re.search(r'[\uac00-\ud7a3]',title):
+        raise ValueError('SBS official programme metadata unavailable')
+    elif not translation or title!=translation['originalTitle'] or synopsis!=translation['originalDescription']:
         return None,{'id':'sbs-'+slug,'originalTitle':title,'originalDescription':synopsis,
             'type':'韓劇','source':'SBS 官方節目頁','sourceUrl':url,
             'discoveredAt':now.isoformat(timespec='seconds'),'translationStatus':'待繁體中文翻譯核對'}
     item={**translation,'id':'sbs-auto-'+slug,'type':'韓劇','platform':'SBS',
-        'aliases':[translation['originalTitle']],'url':url,'source':'SBS 官方節目介紹（繁體中文翻譯）',
+        'aliases':[translation['originalTitle']],'url':url,
+        'source':'SBS 官方節目介紹（繁體中文翻譯）' if slug!='dash' else 'SBS 官方新聞公告（繁體中文翻譯）',
         'verified':True,'autoDiscovered':True,'verifiedAt':now.isoformat(timespec='seconds'),
-        'catalogueYear':int(translation['releaseDate'][:4]),'releasePrecision':'day','releaseStatus':'released',
-        'availabilityNote':'日期為韓國首播；台灣播放平台與上架日請依當地平台公告。'}
+        'availabilityNote':'此為韓國官方公布資訊；台灣播放平台與上架日期請依當地平台公告。'}
+    if translation.get('releaseDate'):
+        item.update({'catalogueYear':int(translation['releaseDate'][:4]),
+            'releasePrecision':'day','releaseStatus':'released'})
+    else:
+        item.update({'catalogueYear':int(re.search(r'20\d{2}',translation.get('releaseWindow','')).group()),
+            'releasePrecision':'unknown','releaseStatus':'upcoming'})
     return item,None
-
 
 def discover_sbs(previous, now, load=get):
     stamp=now.isoformat(timespec='seconds');sources=[];items=[];queue=[]
@@ -365,7 +402,7 @@ def discover_sbs(previous, now, load=get):
     except Exception as exc:
         sources.append({'url':SBS_HOME,'status':'error','checkedAt':stamp,'error':str(exc)[:180]})
     for slug in dict.fromkeys(slugs):
-        url='https://programs.sbs.co.kr/drama/'+slug+'/main'
+        url=SBS_SOURCE_URLS.get(slug,'https://programs.sbs.co.kr/drama/'+slug+'/main')
         try:
             item,pending=parse_sbs(load(url),slug,now)
             if item:items.append(item)
@@ -677,7 +714,7 @@ def merge(feed, discovery, now, reviewed=None):
     auto = []
     for item in discovery.get('verified', []):
         age = now - dt.datetime.fromisoformat(item['verifiedAt'])
-        if dt.timedelta(0) <= age <= dt.timedelta(days=7) and (item.get('catalogueYear') == now.year or item['id'].startswith('mango-auto-')) and (item['title'], item['platform']) not in titles:
+        if dt.timedelta(0) <= age <= dt.timedelta(days=7) and (item.get('catalogueYear') == now.year or item.get('releaseStatus') == 'upcoming' or item['id'].startswith('mango-auto-')) and (item['title'], item['platform']) not in titles:
             auto.append(item)
     evidence=load_release_evidence()
     feed['recommendations'] = [apply_release_evidence(item,evidence.get(item['id'].removeprefix('netflix-auto-'))) for item in manual + auto]
