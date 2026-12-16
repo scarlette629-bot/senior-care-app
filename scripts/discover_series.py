@@ -706,6 +706,8 @@ def build_release_candidates(rows, recommendations=()):
     return result
 
 def merge(feed, discovery, now, reviewed=None):
+    # Refresh the top-level timestamp whenever the daily discovery pipeline publishes a new feed.
+    feed['updatedAt'] = now.astimezone(TZ).isoformat(timespec='seconds')
     manual = [x for x in feed.get('recommendations', []) if not x.get('autoDiscovered')]
     recent_path=Path(__file__).resolve().parents[1]/'data/series-recent-reviewed.json'
     recent=reviewed if reviewed is not None else json.loads(recent_path.read_text()) if recent_path.exists() else []
