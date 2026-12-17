@@ -5411,15 +5411,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
-    "checkedAt": "2026-12-17T13:47:30+08:00",
-    "updatedAt": "2026-12-17T13:47:30+08:00",
-    "lastSuccessfulAt": "2026-12-17T13:47:30+08:00",
+    "checkedAt": "2026-12-18T00:31:38+08:00",
+    "updatedAt": "2026-12-18T00:31:38+08:00",
+    "lastSuccessfulAt": "2026-12-18T00:31:38+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-17T13:47:30+08:00",
+        "checkedAt": "2026-12-18T00:31:38+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5433,7 +5433,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-17T13:47:30+08:00",
+        "checkedAt": "2026-12-18T00:31:38+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5447,7 +5447,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-17T13:47:30+08:00",
+        "checkedAt": "2026-12-18T00:31:38+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5463,12 +5463,34 @@
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
       {
-        "id": "weekly-4af390ca439f80be",
-        "title": "翁立友上《綜藝一級棒》當評審！笑稱「像當皇帝」 康康聽完秒虧「不好賺齁」 - LIFE 生活網",
+        "id": "weekly-f2be30fddc42e94d",
+        "title": "林青霞超美博士照公開！再拿香港中大榮譽學位：這份光照亮了我 | 綜藝 | 娛樂 - NOWnews今日新聞",
         "type": "綜藝",
-        "source": "LIFE 生活網",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNa09pRHgtX2lGQWVITFFPS1gzTjJLQ014TXRxcWVuVjJvN1dDdnhJREplSlFSZk1ubFVZcGRNZmo3MW1mRUNsT19KVkNYQTNERnZLSUFTYmZENDNybTNjdXpfYVhJUTA3bXhzYUtIUTJXQTRZUnd2VXg4WW5RNEE2SHhzaWdQQzM1SEVwbXg1Y05admZGY2h6QzdsQUdMb180d0VsRnItV1hVbkMyLUFZS1VfUzdUbFJvMHA0YTdzbC1mWHptYzY0dldHUTNid2xqNWE3NU5lcmE2TEdUem5OenNiZnlNWWt6TnlQZ1R5c0ZCbkZqcWxraUpzQUtLa3ZzcGcyRmk5YjdZTEFMWVh6VXBVRDlPTUJ6aG5rZ2xUaW80NEx3d29qY2tyZVdRZnEtaDhidFgyLVEwdGNFb2dyd2lGaVNHN2R0UkFpcnEycXZaYVQwaExsSnYwNDU1enBVRDVUQmVCWE5EclI3Snc?oc=5",
-        "observedAt": "2026-12-17T11:47:44+08:00",
+        "source": "NOWnews今日新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TQ3FxaWRuaTk1ZWNERnBfcHRqM2hlU0U0UDk2QURjTjRkNzBBdGRkY1pHT3JxNmFYVjFlalBiSzNDR1k0VDNvYjE2V1g?oc=5",
+        "observedAt": "2026-12-17T20:23:34+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-0b94c0742cd8064e",
+        "title": "李雅英拋下主持脫逃！《綜藝新時代》才錄一半眾人傻眼了：要去哪裡 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMikANBVV95cUxNZzlveWpZaG4zRjN1TDNvSmNMTDI2ejZpRTVRQ2RHNnpZUi10d3JiVEpXb1FORncwVWlYWEZyQ0gwRWMzMkk0SHlsZGg1MjdXc1J6WEI1T1BLNWlPbmUwNWNoT1pud2xYdk9oZWxISjBsa0gxRjlJMEVKLWw3ZTZRUlp0TGZFQmRESmF5MjVXd2N6ek84NVRmU0dnYjIySF8teGNMbXhxN0Y3OXgxOHVzaGhDWE9DTl9rOE1abTl2eEhfNkVDcnhDRC0xeklncy1aNjRnU1VEaWJqYkdadUMxLWRmblFFVzNwYlZDdldndVAzc1ZEQXBlVHI4eVdRTVZ6SXJnTzl5SzU5T3lfbER0VEF2NTBWbnhiUHhOcGtmOUZ4eGFhc1VoNktFLWl0Y3Jqd3R3OUdvcHBJeVhpYU90Q2laUlRlMnI4RU1YQlhRSWpkcWtOVkxEb1I0S0JFNUptMEFLQkFNZjhGLUp2NXBFbkJ5b3NxeDVwYWFDV1VidGh2bURfMW5LREh5S0xEWlA1?oc=5",
+        "observedAt": "2026-12-17T17:30:10+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-36cccc235686d263",
+        "title": "檸檬許願明年《綜藝新時代》入圍金鐘！如果沒入圍把無尊拿去餵鯊魚全場笑翻 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxOT1lqcEVyeXB6Ti1Ta2VkdndLaDA0QkpILUZDUzZoRlJGNFpVeWVTd3lRcFBLV1ZmeWhDdHplNFBMNC04bmM3OFdkSHZQWkRDa3N2Ym5Ec196anphUW43SVpSa0VtNS0xandCYWZfRDBSNXdxZW9RUF9zTWc1eDF5VlRzTmxlY0lEUFBFWUtwT0t1WDloSThSSENtVFRnZ2xLenV0elVMY3hkT2xYN2k4a19vbk94N0NXc1VQa3VjNjZwLVp0Z3RQRVYwZTZKTFRSYnRxbXZlcjkzbTRZdjB6SGZkT0ZqakQxYktCWkZRcl8zd1hqYnhweWVvU0REQko2U2dCQ181Yi1oQjFycmRjcmRLbjZENXdxV0c3YjY3WDFDdmpNUjd5N1hrRmQ4LTNJcDBjWkRoVHpuZi1SR2E4U3hxVWpUSlhSM0xPTnBqZ3plYUdGZVIwMndsNXRaYU53Ymp2dEtQZnN0dHB0cC12czhpNWUtQnpNMHlIY2VFT2dHZmU1WDdDQ1VmekZUczg2akV4YmFxOFEwdWM1VWh3QVJQOWxsS3RJNXJNT2JHSkNOdllSb0h5Z1BGa0Ruc2hVTlJyWlVzek5HalpTNmFpdW5qSHhtMU0?oc=5",
+        "observedAt": "2026-12-17T16:39:34+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -5480,28 +5502,6 @@
         "source": "品傳媒",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93cFpSbmdKcU9EVEJDVEVHellPcVlTR082cWk2SkJpY3hKdHVqLS1vNm5uQ004el9mNkg2elR0cjlOQU9GZ1ZQdHZyY1E1YnM?oc=5",
         "observedAt": "2026-12-17T09:38:58+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-5d55c68d8a6547c3",
-        "title": "田馥甄新專輯遭中國節目抄襲？網全怒了 - 鏡週刊Mirror Media",
-        "type": "綜藝",
-        "source": "鏡週刊Mirror Media",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwMjc3OEFQaW4yMkhYM21YbG5qM3ZNMGpiQjFGd2F5YWg3Wi1BbG1ROENKT3dwWi1BUjE5d19qRFZwcEc1c0FOVy03SGRWNGNSN283WkhxR2dzNEFz?oc=5",
-        "observedAt": "2026-12-17T08:16:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-4f918425ab7e4ca1",
-        "title": "傳開淫趴、拍多P片散播遭逮！20歲榮梓杉狂被點名 公司認已解約 | 綜藝 | 娛樂 - NOWnews今日新聞",
-        "type": "綜藝",
-        "source": "NOWnews今日新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pa2ZOM3RsVlBSZUNIczA2dG9tT191U3FOdzZ0eWx6ZlJqalZTUzVGdTU3UlBHc0ltQVk0QVpCRHJTNjU4cHpPNko4MXQ?oc=5",
-        "observedAt": "2026-12-17T07:43:26+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
