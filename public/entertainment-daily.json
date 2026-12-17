@@ -5140,15 +5140,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
-    "checkedAt": "2026-12-17T09:57:10+08:00",
-    "updatedAt": "2026-12-17T09:57:10+08:00",
-    "lastSuccessfulAt": "2026-12-17T09:57:10+08:00",
+    "checkedAt": "2026-12-17T13:47:30+08:00",
+    "updatedAt": "2026-12-17T13:47:30+08:00",
+    "lastSuccessfulAt": "2026-12-17T13:47:30+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-17T09:57:10+08:00",
+        "checkedAt": "2026-12-17T13:47:30+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5162,7 +5162,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-17T09:57:10+08:00",
+        "checkedAt": "2026-12-17T13:47:30+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5176,7 +5176,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-17T09:57:10+08:00",
+        "checkedAt": "2026-12-17T13:47:30+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5191,6 +5191,17 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
+      {
+        "id": "weekly-4af390ca439f80be",
+        "title": "翁立友上《綜藝一級棒》當評審！笑稱「像當皇帝」 康康聽完秒虧「不好賺齁」 - LIFE 生活網",
+        "type": "綜藝",
+        "source": "LIFE 生活網",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNa09pRHgtX2lGQWVITFFPS1gzTjJLQ014TXRxcWVuVjJvN1dDdnhJREplSlFSZk1ubFVZcGRNZmo3MW1mRUNsT19KVkNYQTNERnZLSUFTYmZENDNybTNjdXpfYVhJUTA3bXhzYUtIUTJXQTRZUnd2VXg4WW5RNEE2SHhzaWdQQzM1SEVwbXg1Y05admZGY2h6QzdsQUdMb180d0VsRnItV1hVbkMyLUFZS1VfUzdUbFJvMHA0YTdzbC1mWHptYzY0dldHUTNid2xqNWE3NU5lcmE2TEdUem5OenNiZnlNWWt6TnlQZ1R5c0ZCbkZqcWxraUpzQUtLa3ZzcGcyRmk5YjdZTEFMWVh6VXBVRDlPTUJ6aG5rZ2xUaW80NEx3d29qY2tyZVdRZnEtaDhidFgyLVEwdGNFb2dyd2lGaVNHN2R0UkFpcnEycXZaYVQwaExsSnYwNDU1enBVRDVUQmVCWE5EclI3Snc?oc=5",
+        "observedAt": "2026-12-17T11:47:44+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
       {
         "id": "weekly-48c4c8a43d5c34ff",
         "title": "水谷隼上日本綜藝自曝投資虧損 東京奧運8000萬日圓獎金一瞬間沒了 - 品傳媒",
@@ -5352,17 +5363,6 @@
         "source": "自由娛樂",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VbEV5WTdvcG9RRGI4eFprdXZsSHVjZjd3b1hPVl9UcU9BTXYzODQwT29vVzdJMWROSE5pUWItd2lMTy1ieUZQN2J5NjJya3FVWUJYSmNwM3ltc1dR0gFiQVVfeXFMTWZ6TVlGcmF5cUtwS0VFNV9wVmFFR0tPWVNiRHRDSFNua2ZOYV9raWE4MkRhZWhYLWE0VVh5T0ExT3poM0RhbXZtNkczSEtjMXVCZkJDU2FvT0tZelJKNUhWUFE?oc=5",
         "observedAt": "2026-12-14T11:28:05+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-d6db408f0ce6c606",
-        "title": "韓籍啦啦隊女神人氣下滑？安芝儇1日店長到場率4成 粉點關鍵原因 | 綜藝 | 娛樂 - NOWnews今日新聞",
-        "type": "綜藝",
-        "source": "NOWnews今日新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4cG5Hdnh3TmRadWVZT1RFcEFhOHlIR3NTcjVTenBwMXRPMlhGNEhzWnJMZUVwUzRUX2dYdGNLdHc2UVUwZEVZMlBvZlE?oc=5",
-        "observedAt": "2026-12-14T09:03:23+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
