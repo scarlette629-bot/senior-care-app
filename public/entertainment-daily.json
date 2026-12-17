@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.04",
-  "updatedAt": "2026-12-17T19:09:24+08:00",
+  "updatedAt": "2026-12-17T21:29:30+08:00",
   "categories": {
     "陸劇": [
       {
@@ -3283,7 +3283,7 @@
   "cpblDataMode": "official",
   "cpblValidUntil": "2026-12-17T18:05:55+08:00",
   "chinaDramaNewTitles": {
-    "checkedAt": "2026-12-17T14:09+08:00",
+    "checkedAt": "2026-12-17T21:29+08:00",
     "items": [
       {
         "title": "此刻的生活",
@@ -3340,61 +3340,63 @@
         "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SeG5rYTJXSUtQRFZ0Q1F2VlpMTGF2czFuOHhBY20wTUMwcEFSbnN2aXVtU1JQMU0xR3lKZVdWV2c1VHpkQ1ZOYWV6QzDSAVJBVV95cUxPVHRkX2NHRTlHX0RySFo2OXB3U2Y4clVOSDJVSE9laGYydWo0Xzh3NHhvOXRodTBBQnFxSEttZ0FCVjc3SlRHMVJKS2drQ2R1by13?oc=5",
         "status": "新聞提及（尚未核實正式開播）",
         "headline": "《兩京十五日》結局劇荒？10部Netflix「稱不上零負評但意外好看」陸劇！這部追過都推 - BEAUTY美人圈"
-      },
-      {
-        "title": "蘭香如故",
-        "publishedAt": "2026-12-03T16:00+08:00",
-        "source": "udn 女子漾",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JY2QwdkVzbzFKdnZ0alZQMktzREN5cWRITkpJM2JhdW51MXRnWHdfdVRPcDJmYk1yd1JkMEdlVzdMU3lmQlNRdEdEQlQyVmlIdzFRTW42U2NsV1Ry0gFiQVVfeXFMUE9XaHFVNmVFMXpXaHZKSEJLbTZiN0UtcW4xeFN2YzVNY0R5T3N4bW1tTE1XTUJNdHhMTUtwbS1XZEgtcmRFRUVDakF1MmJDcUhSYjlIU2YtdWFwUUZ4bmFpQWc?oc=5",
-        "status": "新聞提及（尚未核實正式開播）",
-        "headline": "2026下半年「高口碑值得追陸劇」TOP7！《蘭香如故》宅鬥太精彩、這部男主逆襲有看都愛 - udn 女子漾"
       }
     ],
     "lastSuccessfulAt": "2026-12-17T14:09+08:00",
-    "status": "success",
+    "status": "failed",
     "sources": [
       {
         "query": "愛奇藝 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "success"
+        "status": "error",
+        "error": "HTTP Error 503: Service Unavailable"
       },
       {
         "query": "WeTV 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "success"
+        "status": "error",
+        "error": "HTTP Error 503: Service Unavailable"
       },
       {
         "query": "騰訊視頻 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "success"
+        "status": "error",
+        "error": "HTTP Error 503: Service Unavailable"
       },
       {
         "query": "優酷 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "success"
+        "status": "error",
+        "error": "HTTP Error 503: Service Unavailable"
       },
       {
         "query": "芒果TV 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "success"
+        "status": "error",
+        "error": "HTTP Error 503: Service Unavailable"
       },
       {
         "query": "Netflix 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "success"
+        "status": "error",
+        "error": "HTTP Error 503: Service Unavailable"
       },
       {
         "query": "HBO Max 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "success"
+        "status": "error",
+        "error": "HTTP Error 503: Service Unavailable"
       },
       {
         "query": "陸劇 2026 十二月 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "success"
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "query": "陸劇 2026 十一月 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "success"
+        "status": "error",
+        "error": "HTTP Error 503: Service Unavailable"
       },
       {
         "query": "國產劇 今日開播 定檔 新劇 when:14d",
-        "status": "success"
+        "status": "error",
+        "error": "HTTP Error 503: Service Unavailable"
       }
     ],
-    "freshCount": 7,
+    "freshCount": 0,
     "method": "最近14天新聞提及的劇名，待官方核實後才能視為已開播"
   },
   "seriesDiscovery": {
@@ -5641,24 +5643,9 @@
   "weeklyStreaming": {
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
-    "updatedAt": "2026-12-17T14:09+08:00",
+    "updatedAt": "2026-12-17T21:29+08:00",
     "market": "台灣關注的三大串流平台",
     "method": "官方新公告或本週新上架優先；其餘為當週相關消息，不宣稱平台排行",
-    "items": [
-      {
-        "id": "rss-韓劇-0-20261214",
-        "title": "《信號2》苦等10年開播！線上看更新時間、演員角色、三大劇情亮點整理 - TVBS新聞",
-        "type": "韓劇",
-        "interests": [
-          "韓劇"
-        ],
-        "platform": "HBO Max",
-        "eventAt": "2026-12-14T10:54+08:00",
-        "eventLabel": "本週媒體消息（非官方熱度榜）",
-        "source": "TVBS新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUSWhEbDRDOTkzQ0VfU084ZzVzMFNyQ0ZjakQ0Sk9vcWd6a2hCSkE5TFFjaW9MekxhazJ2MFh6QjVRVXJGZWpmX2g2dTREQjh4eUlmdVRBc1l5NU56alEySVVn?oc=5",
-        "evidenceType": "本週新聞"
-      }
-    ]
+    "items": []
   }
 }
