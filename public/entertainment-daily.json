@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.04",
-  "updatedAt": "2026-12-18T14:17:03+08:00",
+  "updatedAt": "2026-12-18T21:01:42+08:00",
   "categories": {
     "陸劇": [
       {
@@ -118,16 +118,16 @@
         "source": "TVBS新聞"
       },
       {
-        "title": "OTT 列強入侵：中國視頻網登台之騰訊 WeTv 也來了，真正剉咧等是誰？ - 立報傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqS1ktNzFlaF9BZ1FVY1R4TGlScXpqbk1jeng0UGJpaFZ3X09jTm1jSmJ0YU1YdGpZQ2ZEd3ZfUkZ6LVpaQTBKZ9IBSEFVX3lxTFBqS1ktNzFlaF9BZ1FVY1R4TGlScXpqbk1jeng0UGJpaFZ3X09jTm1jSmJ0YU1YdGpZQ2ZEd3ZfUkZ6LVpaQTBKZw?oc=5",
-        "published": "Mon, 20 May 2019 07:00:00 GMT",
-        "source": "立報傳媒"
-      },
-      {
         "title": "紅果短劇到底在紅什麼？一堆人看到天亮 連Netflix都退訂了 | 戲劇 | 娛樂 - NOWnews今日新聞",
         "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sLW05ZGl5SWVVY3llRXdYejFVZk00cWpDeUdEVW55S3E1WTFNYi1JY09lanl2Z1lWaDhNYXo5SzRlX2Y0TUhYdmZwcGE?oc=5",
         "published": "Tue, 20 Oct 2026 07:00:00 GMT",
         "source": "NOWnews今日新聞"
+      },
+      {
+        "title": "大陸短劇APP登榜雙平台榜首，台灣網友直呼“太上頭” - www.hkcna.hk",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54LXJhX0VhSzRBZVlDVHluZ1M3NlRhT09xOXBQTEhUcEt5eHQtMi1Bd0w5eDN6T3VKWnpmR0R0MkZXdTA5UjV2UmxQeXJfMWNMSzdadldqRHNsbEtrLXVueWQxSGVGVFVVaFg3MVdwbw?oc=5",
+        "published": "Wed, 21 Oct 2026 07:00:00 GMT",
+        "source": "www.hkcna.hk"
       }
     ],
     "日劇": [
@@ -1855,50 +1855,6 @@
       "verificationStale": true
     },
     {
-      "id": "netflix-auto-80223108",
-      "title": "日落豪宅",
-      "type": "綜藝",
-      "platform": "Netflix",
-      "cast": "官方尚未提供",
-      "description": "歐本海姆集團的頂尖代理人向洛杉磯富裕買家推銷奢華生活。人際關係至關重要，這往往意味著有好戲可看了。",
-      "source": "Netflix 台灣官方作品頁（自動核對）",
-      "url": "https://www.netflix.com/tw/title/80223108",
-      "verified": true,
-      "verifiedAt": "2026-12-11T20:09:16+08:00",
-      "autoDiscovered": true,
-      "releasePrecision": "year",
-      "releaseWindow": "2026 年作品；確切上架日未核實",
-      "releaseStatus": "catalogue-listed",
-      "releaseSourceUrl": "https://www.netflix.com/tw/title/80223108",
-      "catalogueYear": 2026,
-      "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
-      "platformAvailabilityVerified": false,
-      "firstSeenAt": "2026-12-04T19:10:53+08:00",
-      "verificationStale": true
-    },
-    {
-      "id": "netflix-auto-81717936",
-      "title": "盲婚試愛：南非篇",
-      "type": "綜藝",
-      "platform": "Netflix",
-      "cast": "蒂內歐·蘭迦、佐希勒蘭迦",
-      "description": "在南非，愛情真的是盲目的嗎？這場愛情實驗由蘭迦夫婦蒂內歐和索洛擔綱主持，看南非的單身男女在不見面的情況下約會交流，期望覓得恆久遠的愛。",
-      "source": "Netflix 台灣官方作品頁（自動核對）",
-      "url": "https://www.netflix.com/tw/title/81717936",
-      "verified": true,
-      "verifiedAt": "2026-12-11T20:09:16+08:00",
-      "autoDiscovered": true,
-      "releasePrecision": "year",
-      "releaseWindow": "2026 年作品；確切上架日未核實",
-      "releaseStatus": "catalogue-listed",
-      "releaseSourceUrl": "https://www.netflix.com/tw/title/81717936",
-      "catalogueYear": 2026,
-      "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
-      "platformAvailabilityVerified": false,
-      "firstSeenAt": "2026-12-04T19:10:53+08:00",
-      "verificationStale": true
-    },
-    {
       "id": "mango-auto-822501",
       "title": "你好，星期六 2026",
       "type": "綜藝",
@@ -3227,8 +3183,40 @@
   "cpblDataMode": "official",
   "cpblValidUntil": "2026-12-18T22:08:58+08:00",
   "chinaDramaNewTitles": {
-    "checkedAt": "2026-12-18T13:38+08:00",
+    "checkedAt": "2026-12-18T21:01+08:00",
     "items": [
+      {
+        "title": "廣州風雲",
+        "publishedAt": "2026-12-18T19:30+08:00",
+        "source": "Cyber Revue",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxZ3RNeHN2UkhCMHFfXzNLdnlWSHpTbGwzQVJnbEJnSHJuV01sT01ZQnpaUHFaUFdNZkZLTU1oall1VW1vWkJYdjByUGIyMFZUQmxDMzRxMUlEUQ?oc=5",
+        "status": "新聞提及（尚未核實正式開播）",
+        "headline": "陸劇《廣州風雲》12 月 16 日愛奇藝開播｜朱亞文、俞灝明、文詠珊三強入局，曹盾執導清代十三行商海傳奇 - Cyber Revue"
+      },
+      {
+        "title": "心訴",
+        "publishedAt": "2026-12-18T19:30+08:00",
+        "source": "Cyber Revue",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NRXUwanB1Rmh4U3V1SDFjZ1JCdkQzdURlRFN1bzF4WTljV2QyWXdyVmdySC04NF9Ddl9tQWNTaGo3N3NtS3ZoMDVSb002T2M?oc=5",
+        "status": "新聞提及（尚未核實正式開播）",
+        "headline": "陸劇《心訴》12 月 18 日愛奇藝開播｜王陽、孫千昔日師徒法庭針鋒相對，30 集 12 案直擊法理與人心 - Cyber Revue"
+      },
+      {
+        "title": "明日樂園",
+        "publishedAt": "2026-12-18T19:30+08:00",
+        "source": "Cyber Revue",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Bd3FLS1lqNTVEaS1pcFFTRU5Xd2l0bTBhSFpnQXJ6SGFvb2E3R1NHLW5vbFVWM2t0VEdWNUk0dlkzZU1xS2hueThINTNKRko3cF83c1NKWEFaU1MydlBF?oc=5",
+        "status": "新聞提及（尚未核實正式開播）",
+        "headline": "陸劇《明日樂園》12 月 24 日騰訊視頻 WeTV 開播｜鍾楚曦、尹昉闖極端高溫末世副本，女頻無限流首部改編 - Cyber Revue"
+      },
+      {
+        "title": "新聊齋",
+        "publishedAt": "2026-12-18T19:30+08:00",
+        "source": "Cyber Revue",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xNkZPQTQyWlVGM2NrbEVqNlBLbmcyNUdCM2hFYmNpbV9kZEQxWXdiZ2stdGlUaFNpZklSV05kaW1xREhhYlhvTGZfVnRNX0xfcGFuamtQZHVJdw?oc=5",
+        "status": "新聞提及（尚未核實正式開播）",
+        "headline": "陸劇《新聊齋》12 月 16 日 Disney+ 上線｜張淼怡、常華森人狐結伴穿梭六大志怪單元，宋祖兒演樹妖姥姥 - Cyber Revue"
+      },
       {
         "title": "雲初令",
         "publishedAt": "2026-12-17T18:38+08:00",
@@ -3276,18 +3264,10 @@
         "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1falFnTnNtYW5TSXJiRFdiS2tscVYzQnZIT1pHeDNtQ0ZIZ2U5YjdHb1FpOTFuWlRrZVo3UjJ6Y180b0djaF9uM1hvV20tMzRFek1hNUNHM1A?oc=5",
         "status": "新聞提及（尚未核實正式開播）",
         "headline": "大IP也救不了！2026網評10部超爛陸劇：《折月亮》期待落空，張凌赫「這部」也翻車 - 女人我最大"
-      },
-      {
-        "title": "兩京十五日",
-        "publishedAt": "2026-12-04T16:00+08:00",
-        "source": "BEAUTY美人圈",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5SeG5rYTJXSUtQRFZ0Q1F2VlpMTGF2czFuOHhBY20wTUMwcEFSbnN2aXVtU1JQMU0xR3lKZVdWV2c1VHpkQ1ZOYWV6QzDSAVJBVV95cUxPVHRkX2NHRTlHX0RySFo2OXB3U2Y4clVOSDJVSE9laGYydWo0Xzh3NHhvOXRodTBBQnFxSEttZ0FCVjc3SlRHMVJKS2drQ2R1by13?oc=5",
-        "status": "新聞提及（尚未核實正式開播）",
-        "headline": "《兩京十五日》結局劇荒？10部Netflix「稱不上零負評但意外好看」陸劇！這部追過都推 - BEAUTY美人圈"
       }
     ],
     "lastSuccessfulAt": "2026-12-18T13:38+08:00",
-    "status": "success",
+    "status": "partial",
     "sources": [
       {
         "query": "愛奇藝 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
@@ -3299,7 +3279,8 @@
       },
       {
         "query": "騰訊視頻 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "success"
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "query": "優酷 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
@@ -3330,7 +3311,7 @@
         "status": "success"
       }
     ],
-    "freshCount": 6,
+    "freshCount": 9,
     "method": "最近14天新聞提及的劇名，待官方核實後才能視為已開播"
   },
   "seriesDiscovery": {
@@ -5952,7 +5933,7 @@
   "weeklyStreaming": {
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
-    "updatedAt": "2026-12-18T13:38+08:00",
+    "updatedAt": "2026-12-18T21:01+08:00",
     "market": "台灣關注的三大串流平台",
     "method": "官方新公告或本週新上架優先；其餘為當週相關消息，不宣稱平台排行",
     "items": [
