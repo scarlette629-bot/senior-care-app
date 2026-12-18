@@ -5701,15 +5701,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
-    "checkedAt": "2026-12-18T13:16:48+08:00",
-    "updatedAt": "2026-12-18T13:16:48+08:00",
-    "lastSuccessfulAt": "2026-12-18T13:16:48+08:00",
+    "checkedAt": "2026-12-19T00:13:29+08:00",
+    "updatedAt": "2026-12-19T00:13:29+08:00",
+    "lastSuccessfulAt": "2026-12-19T00:13:29+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-18T13:16:48+08:00",
+        "checkedAt": "2026-12-19T00:13:29+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5723,7 +5723,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-18T13:16:48+08:00",
+        "checkedAt": "2026-12-19T00:13:29+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5737,7 +5737,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-18T13:16:48+08:00",
+        "checkedAt": "2026-12-19T00:13:29+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5753,23 +5753,23 @@
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
       {
+        "id": "weekly-05881a958c12fd53",
+        "title": "岳雲鵬加盟《先出發再說》 綜藝常客被仨「P」人整不會了 - 香港商报",
+        "type": "綜藝",
+        "source": "香港商报",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05ZnFtaVYzOHlFVThoa3hVUzN1YUV3anY5VUdwYmluNnFqRG1JOVlVNVg1X2JxTHpmTHJGNjRQSW9WQmxiZHVObUdNZ0Y4Rk1takhFek9zSWowSnVyQmFKVVN4R2dQM2ltbVRfNVoxODMwSFpKN2c?oc=5",
+        "observedAt": "2026-12-18T17:52:46+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-d8ad70635c428d56",
         "title": "謝忻驚爆「老本早吃完」認與胡瓜聯繫！談重返綜藝圈全說了 - Yahoo新聞",
         "type": "綜藝",
         "source": "Yahoo新聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPY08zMlkwRWxlM080eEJoLVVMZERzR3BkejlzaXJCWm13NXljRFVDb2FSTVR6SUVjbXBDWDdkUmZ3c2s2OTJzZUN0RHEzNk1hZzc3dm42MWF6em1YQnNEWkV0SWZDWHNVbl9ValhlejFDQkZMc1UyaGozVGwwWVNWLXEzTzdyQnJmLUtNNnVZMlRMTUxjVllPcUVqckxRS1JpcVhQcVFaX1FFbkt0NVZ4NjRXUHA1cnNFQUtBSzJmbm5JamlsX3lCSmtFM1N5Q3RCQl9MaHZtbGhRN1VDbnF3RXViWGp0elJmWTVSY1FjUjFyMXlib1J3Tzk5T2FxT2VZeFRacTdFc21zTV9CTVBJMWN6dHdMaDZsRnI0NVZyd2xjZGtocENzX0dVbFFaNXdXMWRaeGZSck96d3dudHItR0xLbDlscS1IV0JreVRGd2RJQlMtSFRsX1I3b2RsRnUwSFVSQ1UwXzd3cEpmWDkwN2J2T1ZQUEk?oc=5",
         "observedAt": "2026-12-18T11:21:56+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-f2be30fddc42e94d",
-        "title": "林青霞超美博士照公開！再拿香港中大榮譽學位：這份光照亮了我 | 綜藝 | 娛樂 - NOWnews今日新聞",
-        "type": "綜藝",
-        "source": "NOWnews今日新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TQ3FxaWRuaTk1ZWNERnBfcHRqM2hlU0U0UDk2QURjTjRkNzBBdGRkY1pHT3JxNmFYVjFlalBiSzNDR1k0VDNvYjE2V1g?oc=5",
-        "observedAt": "2026-12-17T20:23:34+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
