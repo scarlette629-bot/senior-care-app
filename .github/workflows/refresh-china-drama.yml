@@ -74,11 +74,16 @@ jobs:
             if git push origin HEAD:main; then break; fi
             if [ "$attempt" = 5 ]; then exit 1; fi
           done
-      - name: Check source health after publishing fallback
+      - name: Report source health after publishing fallback
+        if: always()
         run: |
           python3 - <<'PY'
           import json
           from pathlib import Path
           feed=json.loads(Path("public/entertainment-daily.json").read_text())["chinaDramaNewTitles"]
-          assert feed["status"] == "success", "One or more drama news sources failed; fallback published"
+          status=feed.get("status", "unknown")
+          print(f"China drama source health: {status}")
+          print(f"Published fallback/current titles: {len(feed.get('items', []))}")
+          if status != "success":
+              print("::warning::Some upstream news sources were unavailable. Existing verified items were retained; inspect sources before treating this feed as fully refreshed.")
           PY
