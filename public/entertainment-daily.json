@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.04",
-  "updatedAt": "2026-12-18T08:46:47+08:00",
+  "updatedAt": "2026-12-18T09:03:17+08:00",
   "categories": {
     "陸劇": [
       {
@@ -118,16 +118,16 @@
         "source": "TVBS新聞"
       },
       {
-        "title": "紅果短劇到底在紅什麼？一堆人看到天亮 連Netflix都退訂了 | 戲劇 | 娛樂 - NOWnews今日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sLW05ZGl5SWVVY3llRXdYejFVZk00cWpDeUdEVW55S3E1WTFNYi1JY09lanl2Z1lWaDhNYXo5SzRlX2Y0TUhYdmZwcGE?oc=5",
-        "published": "Tue, 20 Oct 2026 07:00:00 GMT",
-        "source": "NOWnews今日新聞"
-      },
-      {
         "title": "OTT 列強入侵：中國視頻網登台之騰訊 WeTv 也來了，真正剉咧等是誰？ - 立報傳媒",
         "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqS1ktNzFlaF9BZ1FVY1R4TGlScXpqbk1jeng0UGJpaFZ3X09jTm1jSmJ0YU1YdGpZQ2ZEd3ZfUkZ6LVpaQTBKZ9IBSEFVX3lxTFBqS1ktNzFlaF9BZ1FVY1R4TGlScXpqbk1jeng0UGJpaFZ3X09jTm1jSmJ0YU1YdGpZQ2ZEd3ZfUkZ6LVpaQTBKZw?oc=5",
         "published": "Mon, 20 May 2019 07:00:00 GMT",
         "source": "立報傳媒"
+      },
+      {
+        "title": "大陸短劇APP登榜雙平台榜首，台灣網友直呼“太上頭” - www.hkcna.hk",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54LXJhX0VhSzRBZVlDVHluZ1M3NlRhT09xOXBQTEhUcEt5eHQtMi1Bd0w5eDN6T3VKWnpmR0R0MkZXdTA5UjV2UmxQeXJfMWNMSzdadldqRHNsbEtrLXVueWQxSGVGVFVVaFg3MVdwbw?oc=5",
+        "published": "Wed, 21 Oct 2026 07:00:00 GMT",
+        "source": "www.hkcna.hk"
       }
     ],
     "日劇": [
@@ -3210,14 +3210,14 @@
     "羽球": [],
     "桌球": []
   },
-  "cpblLastAttemptAt": "2026-12-18T07:31:27+08:00",
+  "cpblLastAttemptAt": "2026-12-18T09:03:17+08:00",
   "cpblAsOfDate": "2026-12-18",
-  "cpblLastSuccessAt": "2026-12-18T07:31:27+08:00",
+  "cpblLastSuccessAt": "2026-12-18T09:03:17+08:00",
   "cpblSyncError": null,
   "cpblDataMode": "official",
-  "cpblValidUntil": "2026-12-18T10:31:27+08:00",
+  "cpblValidUntil": "2026-12-18T12:03:17+08:00",
   "chinaDramaNewTitles": {
-    "checkedAt": "2026-12-18T08:46+08:00",
+    "checkedAt": "2026-12-18T09:03+08:00",
     "items": [
       {
         "title": "雲初令",
@@ -3276,7 +3276,7 @@
         "headline": "《兩京十五日》結局劇荒？10部Netflix「稱不上零負評但意外好看」陸劇！這部追過都推 - BEAUTY美人圈"
       }
     ],
-    "lastSuccessfulAt": "2026-12-18T08:46+08:00",
+    "lastSuccessfulAt": "2026-12-18T09:03+08:00",
     "status": "success",
     "sources": [
       {
@@ -4717,22 +4717,15 @@
         "verified": false
       }
     ],
-    "verifiedCount": 119,
-    "newByInterest": {
-      "台劇": 0,
-      "韓劇": 1,
-      "陸劇": 0,
-      "日劇": 0,
-      "歐美劇": 0,
-      "綜藝": 1
-    },
+    "verifiedCount": 116,
+    "newByInterest": null,
     "countByInterest": {
       "台劇": 10,
       "韓劇": 23,
       "陸劇": 16,
       "日劇": 4,
-      "歐美劇": 15,
-      "綜藝": 51
+      "歐美劇": 14,
+      "綜藝": 49
     }
   },
   "seriesDiscoveryLastSnapshot": [
@@ -4978,21 +4971,6 @@
     },
     {
       "title": "盲婚試愛：南非篇",
-      "platform": "Netflix",
-      "type": "綜藝"
-    },
-    {
-      "title": "戀愛陷阱大實驗",
-      "platform": "Netflix",
-      "type": "綜藝"
-    },
-    {
-      "title": "傲慢與偏見",
-      "platform": "Netflix",
-      "type": "歐美劇"
-    },
-    {
-      "title": "盲婚試愛：阿拉伯篇",
       "platform": "Netflix",
       "type": "綜藝"
     },
@@ -5335,15 +5313,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
-    "checkedAt": "2026-12-18T00:31:38+08:00",
-    "updatedAt": "2026-12-18T00:31:38+08:00",
-    "lastSuccessfulAt": "2026-12-18T00:31:38+08:00",
+    "checkedAt": "2026-12-18T09:03:17+08:00",
+    "updatedAt": "2026-12-18T09:03:17+08:00",
+    "lastSuccessfulAt": "2026-12-18T09:03:17+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-18T00:31:38+08:00",
+        "checkedAt": "2026-12-18T09:03:17+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5357,7 +5335,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-18T00:31:38+08:00",
+        "checkedAt": "2026-12-18T09:03:17+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5371,7 +5349,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-18T00:31:38+08:00",
+        "checkedAt": "2026-12-18T09:03:17+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5420,6 +5398,17 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
+        "id": "weekly-bd7742bc6c3e7128",
+        "title": "翁立友上《綜藝一級棒》當評審！笑稱像當皇帝 康康秒虧：不好賺齁 - LIFE 生活網",
+        "type": "綜藝",
+        "source": "LIFE 生活網",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQUkU5NUM2eVFjRUtiQjBaSE1ieHBJZm5Uck82YktGX1lEbTNTVnBYVFg4djRNMDVFUjJJcUFZNjFDQkVZUVdCbHhHRmZXbmZHb0tYOHd3eUhMQkhvMU9OX2dHa3BSY0Z3enpZVFdGT1QwT01YaXY0VVo4ekpHM0Y1RmFHUlJfYVJRN1B2XzRMUHgteUliOVFuR3FzWF9yUGE5RmVzS2xsYno1dDdtSzNnOGJQZ0ZCM0ZZMERCZ2xjY2d3QnhfZlpHcDE1V3AxUzJmVmFIRUZuQlJYS0FCQUgxaDFNNFpqNmRHVjNtamd4MENwU3ZJcVhyeUZqank0N0FuRGFlU3daVDhEbGx1ZkZoUWpkR0Z2aWhFSVQyeENUaFFtcEpGczRfZ0RvWl9HN2hDanZtcmNRdTlFVnR5X3BEOS1tOXhXOHp6TDRSeFNuQUNGZzJlNWs5SUVySWxvNUE0YWI5a1pKNGlIUzBwQlJBT2lNNGc3UTJtSFE?oc=5",
+        "observedAt": "2026-12-17T11:47:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-48c4c8a43d5c34ff",
         "title": "水谷隼上日本綜藝自曝投資虧損 東京奧運8000萬日圓獎金一瞬間沒了 - 品傳媒",
         "type": "綜藝",
@@ -5448,17 +5437,6 @@
         "source": "Yahoo新聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMikANBVV95cUxPSmlGYS1DcGUzYS01MXc5OUcxd1lseVR3NTIzdVRkdWFqbmh5Y1h2NlNsWG4wRmFVdV9lbVNCSDVzRExxb3k3OW1Hbk1MQ05NZ0Jhb1pNYkFndXZMeV9mTDRrRFB0MV96T3FHOXR5SFpZdDREbndRcFc1dmxQWmhTd1hhRW5xQW1XTkRLSlE4LWJ1aWZJMDBuUThIZGdkaHBpYklpdEtYeFppNTBramw4OWozOTFuUWFGdDNsbzNrQXQtamludlM1RG1wUzZzeklnSVp2N3J3eUROMkVrRnZERFZKdjFWYTJyN3lXMnpDTVVTbHYwN0Q4RDQxRUJxU29jZUtDZXNoMldWanpKYTFtMjR6eG9WblpfQTRBZjVEcUt1V3lXRU9mNlRpWURudFRRaVFlN0h0U0MxTjJlSzdLLTVObm9KRXY3OFNXci10QzRNZTVJRW5rWHhKMWxZV1JsNVlrdzJGME14QS1QQzFfWW1xZy13U2MwMkRkTWxTX3pXa3RZamFkd0NONXRCd3pC?oc=5",
         "observedAt": "2026-12-16T17:30:50+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-5df63860da4eb5fd",
-        "title": "6758 冠亞- 串流收視週榜／台劇《藍調》2連霸！虞書欣「復仇爽劇」空降冠軍- 股市爆料同學會 - CMoney",
-        "type": "台劇",
-        "source": "CMoney",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UNGlFYUZLVDFYTmZ0S1QyTjltdVVoSnBrOXZIY3dpWWJOM09YWVpHVGxRcDR5ZGZrV0dGZ25NUWlxWnRLSEdONndJYVZkVHRHRXQ0NWh1bWg?oc=5",
-        "observedAt": "2026-12-16T17:30:05+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -5519,17 +5497,6 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-0c7cdc16fc70cb07",
-        "title": "綜藝名導「突收病危通知書」！血壓飆到200 驚險情況曝 - TVBS新聞",
-        "type": "綜藝",
-        "source": "TVBS新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CV09PelQ0QzhVMEp1MXhxZGZWZ0MzSW5OdjJRNVc2Y2NpdmxZNUtpbVhMaEZKRWtjcFpoV25MSnlmOHJFMGNKQWZydk5RSVRBYWVSSnVQSXEwQQ?oc=5",
-        "observedAt": "2026-12-15T11:28:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
         "id": "weekly-dd6ea58604a36ba8",
         "title": "啦啦隊歌姬檸檬取代籃籃 《綜藝大集合》 ！瓜哥讚不絕口 - Yahoo新聞",
         "type": "綜藝",
@@ -5552,6 +5519,17 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
+        "id": "weekly-45748b7f8e29ef63",
+        "title": "《逐玉》奪十大戲劇榜首！張凌赫、田曦薇連插曲都帶旺 台劇靠這3部搶攻榜單 - 鏡報",
+        "type": "台劇",
+        "source": "鏡報",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GS0R2UnRxX1ZJUWh1R29jeEVKOERyT01fOXpaUWxHOE80MFNVWkY3NzVZdy05RDRaT2h5ZG1nVmI1NXJrWkxENExoMlFzWjFfQkJF?oc=5",
+        "observedAt": "2026-12-14T14:55:37+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-c6145a21e47898b4",
         "title": "2026年度十大熱門劇評出爐！張凌赫「先婚後愛」奪冠 超猛2台劇霸榜亞季軍 - 自由娛樂",
         "type": "台劇",
@@ -5567,7 +5545,7 @@
   "weeklyStreaming": {
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
-    "updatedAt": "2026-12-18T08:46+08:00",
+    "updatedAt": "2026-12-18T09:03+08:00",
     "market": "台灣關注的三大串流平台",
     "method": "官方新公告或本週新上架優先；其餘為當週相關消息，不宣稱平台排行",
     "items": [
