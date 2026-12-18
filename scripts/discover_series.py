@@ -9,6 +9,8 @@ import json
 import os
 from pathlib import Path
 import re
+import threading
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -59,22 +61,72 @@ DISCOVERY = Path('public/series-discovery.json')
 MANGO_URL = 'https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1'
 
 
+# Pace requests per host across worker threads. This reduces burst traffic
+# without slowing unrelated providers behind a single global limiter.
+_HOST_LOCKS = {}
+_HOST_NEXT_REQUEST = {}
+_HOST_LOCKS_GUARD = threading.Lock()
+_MIN_HOST_INTERVAL = 0.6
+
+
+def _wait_for_host(url):
+    host = urllib.parse.urlparse(url).netloc.lower()
+    with _HOST_LOCKS_GUARD:
+        lock = _HOST_LOCKS.setdefault(host, threading.Lock())
+    with lock:
+        now = time.monotonic()
+        wait = _HOST_NEXT_REQUEST.get(host, now) - now
+        if wait > 0:
+            time.sleep(wait)
+        _HOST_NEXT_REQUEST[host] = time.monotonic() + _MIN_HOST_INTERVAL
+
+
+def _retry_delay(error, attempt):
+    # Honor Retry-After when supplied; otherwise use capped exponential backoff.
+    if isinstance(error, urllib.error.HTTPError):
+        retry_after = error.headers.get('Retry-After') if error.headers else None
+        if retry_after:
+            try:
+                return min(60.0, max(1.0, float(retry_after)))
+            except ValueError:
+                try:
+                    retry_date = email.utils.parsedate_to_datetime(retry_after)
+                    if retry_date.tzinfo is None:
+                        retry_date = retry_date.replace(tzinfo=dt.timezone.utc)
+                    return min(60.0, max(1.0, (retry_date - dt.datetime.now(dt.timezone.utc)).total_seconds()))
+                except (TypeError, ValueError, OverflowError):
+                    pass
+    return min(30.0, 2.0 ** (attempt + 1))
+
+
 def get(url):
     if os.environ.get('WECARE_OFFLINE') == '1':
         raise OSError('Offline test')
     req = urllib.request.Request(url, headers={
-        'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'zh-TW,zh;q=0.9',
+        'User-Agent': 'Mozilla/5.0 (compatible; WeCareSeriesBot/1.0; +https://github.com/scarlette629-bot/senior-care-app)',
+        'Accept': 'application/rss+xml, application/xml, text/html, application/json;q=0.9, */*;q=0.8',
+        'Accept-Language': 'zh-TW,zh;q=0.9',
         'Accept-Encoding': 'identity', 'Connection': 'close'})
-    for attempt in range(3):
+    for attempt in range(4):
         try:
-            with urllib.request.urlopen(req, timeout=25) as response:
-                return response.read().decode('utf-8')
+            _wait_for_host(url)
+            with urllib.request.urlopen(req, timeout=30) as response:
+                body = response.read()
+                charset = response.headers.get_content_charset() or 'utf-8'
+                return body.decode(charset, errors='replace')
         except (http.client.IncompleteRead, urllib.error.URLError, TimeoutError) as error:
-            # Retry transient failures, never publish a truncated response.
+            # 4xx responses other than rate limiting are permanent for this URL.
             if isinstance(error, urllib.error.HTTPError) and error.code < 500 and error.code != 429:
                 raise
-            if attempt == 2:
+            if attempt == 3:
                 raise
+            delay = _retry_delay(error, attempt)
+            print(f'Fetch retry {attempt + 1}/3 after {type(error).__name__}: {urlparse_host(url)}; wait {delay:.1f}s', flush=True)
+            time.sleep(delay)
+
+
+def urlparse_host(url):
+    return urllib.parse.urlparse(url).netloc
 
 
 def text(value):
@@ -278,7 +330,7 @@ def discover_wetv(previous, now, load=get):
     # concurrency so one slow page cannot serialize the entire daily refresh.
     # pool.map preserves input order; results are merged on this thread only.
     unique_ids=list(dict.fromkeys(ids))
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         for item,source in pool.map(verify_wetv_title,unique_ids):
             if item:
                 items.append(item)
