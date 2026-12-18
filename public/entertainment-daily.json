@@ -5313,15 +5313,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
-    "checkedAt": "2026-12-18T09:03:17+08:00",
-    "updatedAt": "2026-12-18T09:03:17+08:00",
-    "lastSuccessfulAt": "2026-12-18T09:03:17+08:00",
+    "checkedAt": "2026-12-18T13:16:48+08:00",
+    "updatedAt": "2026-12-18T13:16:48+08:00",
+    "lastSuccessfulAt": "2026-12-18T13:16:48+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-18T09:03:17+08:00",
+        "checkedAt": "2026-12-18T13:16:48+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5335,7 +5335,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-18T09:03:17+08:00",
+        "checkedAt": "2026-12-18T13:16:48+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5349,7 +5349,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-18T09:03:17+08:00",
+        "checkedAt": "2026-12-18T13:16:48+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5364,6 +5364,17 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
+      {
+        "id": "weekly-d8ad70635c428d56",
+        "title": "謝忻驚爆「老本早吃完」認與胡瓜聯繫！談重返綜藝圈全說了 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPY08zMlkwRWxlM080eEJoLVVMZERzR3BkejlzaXJCWm13NXljRFVDb2FSTVR6SUVjbXBDWDdkUmZ3c2s2OTJzZUN0RHEzNk1hZzc3dm42MWF6em1YQnNEWkV0SWZDWHNVbl9ValhlejFDQkZMc1UyaGozVGwwWVNWLXEzTzdyQnJmLUtNNnVZMlRMTUxjVllPcUVqckxRS1JpcVhQcVFaX1FFbkt0NVZ4NjRXUHA1cnNFQUtBSzJmbm5JamlsX3lCSmtFM1N5Q3RCQl9MaHZtbGhRN1VDbnF3RXViWGp0elJmWTVSY1FjUjFyMXlib1J3Tzk5T2FxT2VZeFRacTdFc21zTV9CTVBJMWN6dHdMaDZsRnI0NVZyd2xjZGtocENzX0dVbFFaNXdXMWRaeGZSck96d3dudHItR0xLbDlscS1IV0JreVRGd2RJQlMtSFRsX1I3b2RsRnUwSFVSQ1UwXzd3cEpmWDkwN2J2T1ZQUEk?oc=5",
+        "observedAt": "2026-12-18T11:21:56+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
       {
         "id": "weekly-f2be30fddc42e94d",
         "title": "林青霞超美博士照公開！再拿香港中大榮譽學位：這份光照亮了我 | 綜藝 | 娛樂 - NOWnews今日新聞",
@@ -5398,17 +5409,6 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-bd7742bc6c3e7128",
-        "title": "翁立友上《綜藝一級棒》當評審！笑稱像當皇帝 康康秒虧：不好賺齁 - LIFE 生活網",
-        "type": "綜藝",
-        "source": "LIFE 生活網",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQUkU5NUM2eVFjRUtiQjBaSE1ieHBJZm5Uck82YktGX1lEbTNTVnBYVFg4djRNMDVFUjJJcUFZNjFDQkVZUVdCbHhHRmZXbmZHb0tYOHd3eUhMQkhvMU9OX2dHa3BSY0Z3enpZVFdGT1QwT01YaXY0VVo4ekpHM0Y1RmFHUlJfYVJRN1B2XzRMUHgteUliOVFuR3FzWF9yUGE5RmVzS2xsYno1dDdtSzNnOGJQZ0ZCM0ZZMERCZ2xjY2d3QnhfZlpHcDE1V3AxUzJmVmFIRUZuQlJYS0FCQUgxaDFNNFpqNmRHVjNtamd4MENwU3ZJcVhyeUZqank0N0FuRGFlU3daVDhEbGx1ZkZoUWpkR0Z2aWhFSVQyeENUaFFtcEpGczRfZ0RvWl9HN2hDanZtcmNRdTlFVnR5X3BEOS1tOXhXOHp6TDRSeFNuQUNGZzJlNWs5SUVySWxvNUE0YWI5a1pKNGlIUzBwQlJBT2lNNGc3UTJtSFE?oc=5",
-        "observedAt": "2026-12-17T11:47:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
         "id": "weekly-48c4c8a43d5c34ff",
         "title": "水谷隼上日本綜藝自曝投資虧損 東京奧運8000萬日圓獎金一瞬間沒了 - 品傳媒",
         "type": "綜藝",
@@ -5437,6 +5437,17 @@
         "source": "Yahoo新聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMikANBVV95cUxPSmlGYS1DcGUzYS01MXc5OUcxd1lseVR3NTIzdVRkdWFqbmh5Y1h2NlNsWG4wRmFVdV9lbVNCSDVzRExxb3k3OW1Hbk1MQ05NZ0Jhb1pNYkFndXZMeV9mTDRrRFB0MV96T3FHOXR5SFpZdDREbndRcFc1dmxQWmhTd1hhRW5xQW1XTkRLSlE4LWJ1aWZJMDBuUThIZGdkaHBpYklpdEtYeFppNTBramw4OWozOTFuUWFGdDNsbzNrQXQtamludlM1RG1wUzZzeklnSVp2N3J3eUROMkVrRnZERFZKdjFWYTJyN3lXMnpDTVVTbHYwN0Q4RDQxRUJxU29jZUtDZXNoMldWanpKYTFtMjR6eG9WblpfQTRBZjVEcUt1V3lXRU9mNlRpWURudFRRaVFlN0h0U0MxTjJlSzdLLTVObm9KRXY3OFNXci10QzRNZTVJRW5rWHhKMWxZV1JsNVlrdzJGME14QS1QQzFfWW1xZy13U2MwMkRkTWxTX3pXa3RZamFkd0NONXRCd3pC?oc=5",
         "observedAt": "2026-12-16T17:30:50+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-5df63860da4eb5fd",
+        "title": "6758 冠亞- 串流收視週榜／台劇《藍調》2連霸！虞書欣「復仇爽劇」空降冠軍- 股市爆料同學會 - CMoney",
+        "type": "台劇",
+        "source": "CMoney",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UNGlFYUZLVDFYTmZ0S1QyTjltdVVoSnBrOXZIY3dpWWJOM09YWVpHVGxRcDR5ZGZrV0dGZ25NUWlxWnRLSEdONndJYVZkVHRHRXQ0NWh1bWg?oc=5",
+        "observedAt": "2026-12-16T17:30:05+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -5514,17 +5525,6 @@
         "source": "Bella.tw儂儂",
         "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWNYdFBYSWdFcGUtT1EwMUtjcXI0Y3N3UGlpbTNUbmFrcWZlZV9UNG9zRXpLVkI5QWlQYTJQdTFRbk5oTWxDOHdQZDZUMThPRFFyVnZlcGxqRlJoMFRkWWNwb0F3ZzFYSjZZbFRTcVQxTnR3d01IV05fYnZhaGZ6QlZDNmhJcGl4aU5OQlRGQzJFZk9weEZ3Y3dMRGw?oc=5",
         "observedAt": "2026-12-14T15:18:02+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-45748b7f8e29ef63",
-        "title": "《逐玉》奪十大戲劇榜首！張凌赫、田曦薇連插曲都帶旺 台劇靠這3部搶攻榜單 - 鏡報",
-        "type": "台劇",
-        "source": "鏡報",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GS0R2UnRxX1ZJUWh1R29jeEVKOERyT01fOXpaUWxHOE80MFNVWkY3NzVZdy05RDRaT2h5ZG1nVmI1NXJrWkxENExoMlFzWjFfQkJF?oc=5",
-        "observedAt": "2026-12-14T14:55:37+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
