@@ -107,18 +107,20 @@ def get(url):
         'Accept': 'application/rss+xml, application/xml, text/html, application/json;q=0.9, */*;q=0.8',
         'Accept-Language': 'zh-TW,zh;q=0.9',
         'Accept-Encoding': 'identity', 'Connection': 'close'})
-    for attempt in range(4):
+    for attempt in range(3):
         try:
             _wait_for_host(url)
             with urllib.request.urlopen(req, timeout=30) as response:
                 body = response.read()
-                charset = response.headers.get_content_charset() or 'utf-8'
+                charset = response.headers.get_content_charset() if response.headers else None
+                if not isinstance(charset, str) or not charset.strip():
+                    charset = 'utf-8'
                 return body.decode(charset, errors='replace')
         except (http.client.IncompleteRead, urllib.error.URLError, TimeoutError) as error:
             # 4xx responses other than rate limiting are permanent for this URL.
             if isinstance(error, urllib.error.HTTPError) and error.code < 500 and error.code != 429:
                 raise
-            if attempt == 3:
+            if attempt == 2:
                 raise
             delay = _retry_delay(error, attempt)
             print(f'Fetch retry {attempt + 1}/3 after {type(error).__name__}: {urlparse_host(url)}; wait {delay:.1f}s', flush=True)
