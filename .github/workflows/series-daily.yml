@@ -30,26 +30,54 @@ jobs:
         id: discover
         continue-on-error: true
         run: python scripts/discover_series.py
-      - name: Publish titles and source health
-        if: steps.discover.outcome == 'success'
+      - name: Publish complete or partial source results
+        id: publish
+        if: always()
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Save the new source results before refreshing the isolated CI checkout.
+          set -euo pipefail
           snapshot="$RUNNER_TEMP/wecare-series-discovery.json"
+          test -s public/series-discovery.json
           cp public/series-discovery.json "$snapshot"
+          # Publish a partial snapshot when at least one source produced fresh,
+          # verified titles. A failed Netflix endpoint must not block SBS,
+          # WeTV, Mango TV, or other independently verified sources.
+          python - "$snapshot" <<'PY'
+          import datetime as dt, json, sys
+          from pathlib import Path
+          data=json.loads(Path(sys.argv[1]).read_text())
+          if data.get("status") not in ("success", "partial"):
+              raise SystemExit("No publishable discovery snapshot")
+          now=dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
+          fresh=[]
+          for item in data.get("verified", []):
+              if item.get("verificationStale"):
+                  continue
+              try:
+                  age=now-dt.datetime.fromisoformat(item["verifiedAt"])
+              except (KeyError, TypeError, ValueError):
+                  continue
+              if dt.timedelta(0) <= age <= dt.timedelta(days=7):
+                  fresh.append(item)
+          if not fresh:
+              raise SystemExit("No fresh verified titles; keep the previous published feed")
+          print(f"Publishing {data.get('status')} snapshot with {len(fresh)} fresh verified titles")
+          PY
           for attempt in 1 2 3; do
             git fetch origin main
             git reset --hard FETCH_HEAD
             cp "$snapshot" public/series-discovery.json
-            python -c 'import sys,json,datetime as dt; from pathlib import Path; sys.path.insert(0,"scripts"); from discover_series import merge,TZ; p=Path("public/entertainment-daily.json"); now=dt.datetime.now(TZ); feed=merge(json.loads(p.read_text()),json.loads(Path("public/series-discovery.json").read_text()),now); p.write_text(json.dumps(feed,ensure_ascii=False,indent=2)+"\n")'
+            python -c 'import sys,json,datetime as dt; from pathlib import Path; sys.path.insert(0,"scripts"); from discover_series import merge,TZ; p=Path("public/entertainment-daily.json"); now=dt.datetime.now(TZ); feed=merge(json.loads(p.read_text()),json.loads(Path("public/series-discovery.json").read_text()),now); p.write_text(json.dumps(feed,ensure_ascii=False,indent=2)+"\\n")'
             git add public/entertainment-daily.json public/series-discovery.json
             if git diff --cached --quiet; then exit 0; fi
-            git commit -m "data: discover and verify daily new series"
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "data: publish daily series discovery results"
             if git push origin HEAD:main; then exit 0; fi
           done
           echo "::error::Could not publish source results after three concurrent-update retries"
           exit 1
-      - name: Report incomplete source checks
-        if: steps.discover.outcome == 'failure'
-        run: exit 1
+      - name: Fail only when no usable partial snapshot can be published
+        if: always() && steps.discover.outcome == 'failure' && steps.publish.outcome != 'success'
+        run: |
+          echo "::error::Discovery failed and no fresh verified partial snapshot was available"
+          exit 1
