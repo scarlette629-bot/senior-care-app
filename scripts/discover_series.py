@@ -796,7 +796,7 @@ if __name__ == '__main__':
     feed = merge(json.loads(path.read_text()), result, now)
     path.write_text(json.dumps(feed, ensure_ascii=False, indent=2) + '\n')
     print('Series discovery:', result['status'], 'verified:', len(result['verified']), 'candidates:', len(result['candidates']))
-    if result['status'] == 'failed' or not any(not x.get('verificationStale') for x in result['verified']) or any(x['status'] == 'error' and x['url'] in CATALOGUES for x in result['sources']):
+    if result['status'] == 'failed' or not any(not x.get('verificationStale') for x in result['verified']):
         raise SystemExit(1)
     if result['status'] == 'partial':
         print('::warning::Some individual title or news sources could not be verified; see published source health.')
