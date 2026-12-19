@@ -6534,15 +6534,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
-    "checkedAt": "2026-12-19T13:05:57+08:00",
-    "updatedAt": "2026-12-19T13:05:57+08:00",
-    "lastSuccessfulAt": "2026-12-19T13:05:57+08:00",
+    "checkedAt": "2026-12-19T23:27:38+08:00",
+    "updatedAt": "2026-12-19T23:27:38+08:00",
+    "lastSuccessfulAt": "2026-12-19T23:27:38+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-19T13:05:57+08:00",
+        "checkedAt": "2026-12-19T23:27:38+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -6556,7 +6556,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-19T13:05:57+08:00",
+        "checkedAt": "2026-12-19T23:27:38+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -6570,7 +6570,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-19T13:05:57+08:00",
+        "checkedAt": "2026-12-19T23:27:38+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -6585,6 +6585,17 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
+      {
+        "id": "weekly-46fdf8060416e200",
+        "title": "被爆增大手術下體壞死！王鶴棣節目鬆口「這有什麼」來賓全嚇傻 | 綜藝 | 娛樂 - NOWnews今日新聞",
+        "type": "綜藝",
+        "source": "NOWnews今日新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1MG1BM2JMcnkxUWdUOXVQWTVZTnY4V09yZm5UOEVBdmJPekRPdmMyUVJfQWpUSUFTTGJ6ekVqXzRsRTN2XzlEdDNjeHA?oc=5",
+        "observedAt": "2026-12-19T20:04:26+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
       {
         "id": "weekly-05881a958c12fd53",
         "title": "岳雲鵬加盟《先出發再說》 綜藝常客被仨「P」人整不會了 - 香港商报",
@@ -6603,17 +6614,6 @@
         "source": "Yahoo新聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPY08zMlkwRWxlM080eEJoLVVMZERzR3BkejlzaXJCWm13NXljRFVDb2FSTVR6SUVjbXBDWDdkUmZ3c2s2OTJzZUN0RHEzNk1hZzc3dm42MWF6em1YQnNEWkV0SWZDWHNVbl9ValhlejFDQkZMc1UyaGozVGwwWVNWLXEzTzdyQnJmLUtNNnVZMlRMTUxjVllPcUVqckxRS1JpcVhQcVFaX1FFbkt0NVZ4NjRXUHA1cnNFQUtBSzJmbm5JamlsX3lCSmtFM1N5Q3RCQl9MaHZtbGhRN1VDbnF3RXViWGp0elJmWTVSY1FjUjFyMXlib1J3Tzk5T2FxT2VZeFRacTdFc21zTV9CTVBJMWN6dHdMaDZsRnI0NVZyd2xjZGtocENzX0dVbFFaNXdXMWRaeGZSck96d3dudHItR0xLbDlscS1IV0JreVRGd2RJQlMtSFRsX1I3b2RsRnUwSFVSQ1UwXzd3cEpmWDkwN2J2T1ZQUEk?oc=5",
         "observedAt": "2026-12-18T11:21:56+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-0b94c0742cd8064e",
-        "title": "李雅英拋下主持脫逃！《綜藝新時代》才錄一半眾人傻眼了：要去哪裡 - Yahoo新聞",
-        "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMikANBVV95cUxNZzlveWpZaG4zRjN1TDNvSmNMTDI2ejZpRTVRQ2RHNnpZUi10d3JiVEpXb1FORncwVWlYWEZyQ0gwRWMzMkk0SHlsZGg1MjdXc1J6WEI1T1BLNWlPbmUwNWNoT1pud2xYdk9oZWxISjBsa0gxRjlJMEVKLWw3ZTZRUlp0TGZFQmRESmF5MjVXd2N6ek84NVRmU0dnYjIySF8teGNMbXhxN0Y3OXgxOHVzaGhDWE9DTl9rOE1abTl2eEhfNkVDcnhDRC0xeklncy1aNjRnU1VEaWJqYkdadUMxLWRmblFFVzNwYlZDdldndVAzc1ZEQXBlVHI4eVdRTVZ6SXJnTzl5SzU5T3lfbER0VEF2NTBWbnhiUHhOcGtmOUZ4eGFhc1VoNktFLWl0Y3Jqd3R3OUdvcHBJeVhpYU90Q2laUlRlMnI4RU1YQlhRSWpkcWtOVkxEb1I0S0JFNUptMEFLQkFNZjhGLUp2NXBFbkJ5b3NxeDVwYWFDV1VidGh2bURfMW5LREh5S0xEWlA1?oc=5",
-        "observedAt": "2026-12-17T17:30:10+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -6685,12 +6685,23 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-10aef8f161424623",
-        "title": "串流收視週榜／台劇《藍調》2連霸！虞書欣「復仇爽劇」空降冠軍 - ETtoday星光雲",
+        "id": "weekly-0f074ac83b08e163",
+        "title": "串流收視週榜／台劇《藍調》2連霸！虞書欣「復仇爽劇」空降冠軍 | ETtoday星光雲 - LINE TODAY",
         "type": "台劇",
-        "source": "ETtoday星光雲",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GbWVmaGhfZGQ2RDJGbmtLaUY5bE1Qc3J4SFFOV0lHQWx0ckFONm0taDZlVm1Tdi1KTFNCbDJWRmY1bVB6Z1UwY1UzQ3pXUdIBTEFVX3lxTE1IRFQ4Y2dhbmU4dnJVZ1cybmwzQ0tJWnRQOFZHM3NPbWplajExTmtDQXZXTXRjOVU5Z01GazZpM1k1TTBmTm5HQW9Kakg?oc=5",
-        "observedAt": "2026-12-16T15:46:00+08:00",
+        "source": "LINE TODAY",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xeklnME9Ob2tyektLZy1KWF93ZTJxWVdUdWlKWFozcXFpY09yd3pINkVsV0tGUXBPZUhzTF9fZkNHZTU1NUg3X2ZuelZ4WU1nV0p3ZGxR?oc=5",
+        "observedAt": "2026-12-16T16:18:05+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-17fa6948d3842000",
+        "title": "盤點／Yahoo公布2026「十大娛樂事件」、「十大熱門戲劇」、「十大台劇」排行 - 緯來新聞網",
+        "type": "台劇",
+        "source": "緯來新聞網",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLXB6OTF3M3ZRdDRIb3E1ak00Q0RwbjlMZjV0eVVIWVE4cm5WZklrZ3Z4TTVxQ256MEk5MVh2ajExUjlLcjVFdXh6WEdNUGdzUjg5ZmNfdU42Q1l5VHFkcHk0NVNLR3ZsclBWX2NTbWtPNkc4Z1MyRDVQRlNBWjlsNkVyNEJ3Zw?oc=5",
+        "observedAt": "2026-12-16T14:45:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -6713,17 +6724,6 @@
         "source": "Yahoo新聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiugRBVV95cUxOX0hrMlNGYXMzWHI0a0tvell3dm5sdE9hbURUM1dqdndNeXUxUVBrYTRqeW9FdjUzSDZBSjFpZTJaRVByMUNydGZWd1UzanBQS0V4TGdDTHhwWUg4SWZqdVMycjZxODc1bHJRTGdWT1ZhQlh1OUJwSjhfTEVBUi1FTlU4SUw5TmpFX28zWndaZ2FiaENoSFU5OWpLbVprMEVaN0Ftb2hYOEpuaGpURXpaeWpKYnVibDJSTzMxZUk3c3ZXSHpudXlsNTRzUU1MeXBESnNnT0owT2tLRHlrS2JPdnNlQlNGZ2F2eWV4S3VwcHVSTnhTZXh5Nk5qY2VXYXlZbVNlM2ZYLWZXWDByeEZHUlc5YzZHa2hXNUpBVFVTY3RwUEljTlhuOC1FbzZNaHI1aVhYdE14UGJfdHhEYWpHV3hRRmVhc3ozVzV0SUkwYktXRGltZUhEZDluOEdoa0gxSFNSREFLcFhkN3lLVmN0TDNTRThiaElQdG5GTEdHQzFWNEljUjFXa1NLT0dyN2lESVBnUDZFczJLb25lZEczTko0V25CYWxBeFZVVDdta2dETmRHSEhtam9xblhBbVBWNy1reDItaWFBaW44U2pWT1FQeGpheG1hTlB2YWZ2LW1KSl9YZEZKQ1l6WEJHX0dFTVpEX1BITHJqbE0xU2pQaXo5cUE1c0dDaF96Snh3cUVESzAybzBPUWZ2Y0dKd2ZwTkJMWGdreS02aHcxaHlTNURnV0Vrem50SFE?oc=5",
         "observedAt": "2026-12-16T10:31:05+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-0c016ff2d6828449",
-        "title": "Yahoo 公布 2026「十大娛樂事件」、「十大熱門戲劇」、「十大台劇」排行榜 - Yahoo新聞",
-        "type": "台劇",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNRHhQTlkwVENjWGpjNmlEZE1yODRxMkpDMGpCR2N0R0FIOGlzbEgwT3NWZ2IyXzd4QzRvT01zOUpwMzZXVEdpU2Y1a2oxZ1Z4OHZCVm5oUjRVUFhZT2F2b0VvOUdORlgzNDVHVHgtUUpaNVJNemdVM0tDUDRKU3JLMTNuWVp6VkhtUVVvWDhncm9MQkRtcmFBV1o4SGN6c0tLUUxGTmRhNXRTYTFkdjlQdlBqTTR1WVZrNldRelh3dFNnVVpJcEJ2cHNwd3oza1pRRFdIN0I5aXJna3VhV18wUV9IUnNZMzhyUDVaM0lVYW9iU2tIOF9DWFNaR2M4dEt6eE1RUFc4Umt6QWhRMGd6VmhkbzdVS0hYVk11dlVrUDNXYThoZXNuc3ZjU19NaHFDSFVKQ1lXQ0JUQ2cxbHBfcnNUOHZkXzRET0RxNFZsX2ZwZVJkSWI1bmZoMWRZbmFOM3NMRm9kS3lSYzRBaExBZ1dYU1o2bjRHaXhOQ1dQWWNuM1R0ek9FVEFjcHZVUmozNlVDM3ZveEczNzR2YXRuOUVkX2hnOFp3LW80VVhheHRhYU91X3gzT3N0NEJFdw?oc=5",
-        "observedAt": "2026-12-16T10:23:07+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
