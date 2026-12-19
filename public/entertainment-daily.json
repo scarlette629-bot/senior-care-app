@@ -3432,12 +3432,12 @@
     "羽球": [],
     "桌球": []
   },
-  "cpblLastAttemptAt": "2026-12-20T04:11:23+08:00",
+  "cpblLastAttemptAt": "2026-12-20T07:49:22+08:00",
   "cpblAsOfDate": "2026-12-20",
   "cpblLastSuccessAt": "2026-12-20T04:11:23+08:00",
-  "cpblSyncError": null,
-  "cpblDataMode": "official",
-  "cpblValidUntil": "2026-12-20T07:11:23+08:00",
+  "cpblSyncError": "官方賽程更新失敗，已隱藏舊資料；請開啟官方賽程確認。",
+  "cpblDataMode": "unavailable",
+  "cpblValidUntil": null,
   "chinaDramaNewTitles": {
     "checkedAt": "2026-12-19T20:32+08:00",
     "items": [
