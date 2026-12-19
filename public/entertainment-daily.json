@@ -5506,15 +5506,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
-    "checkedAt": "2026-12-19T08:56:25+08:00",
-    "updatedAt": "2026-12-19T08:56:25+08:00",
-    "lastSuccessfulAt": "2026-12-19T08:56:25+08:00",
+    "checkedAt": "2026-12-19T13:05:57+08:00",
+    "updatedAt": "2026-12-19T13:05:57+08:00",
+    "lastSuccessfulAt": "2026-12-19T13:05:57+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-19T08:56:25+08:00",
+        "checkedAt": "2026-12-19T13:05:57+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5528,7 +5528,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-19T08:56:25+08:00",
+        "checkedAt": "2026-12-19T13:05:57+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5542,7 +5542,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-19T08:56:25+08:00",
+        "checkedAt": "2026-12-19T13:05:57+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
