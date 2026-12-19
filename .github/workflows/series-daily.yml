@@ -32,7 +32,7 @@ jobs:
         run: python scripts/discover_series.py
       - name: Publish complete or partial source results
         id: publish
-        if: always()
+        if: always() && steps.discover.outcome != 'skipped'
         run: |
           set -euo pipefail
           snapshot="$RUNNER_TEMP/wecare-series-discovery.json"
@@ -66,7 +66,7 @@ jobs:
             git fetch origin main
             git reset --hard FETCH_HEAD
             cp "$snapshot" public/series-discovery.json
-            python -c 'import sys,json,datetime as dt; from pathlib import Path; sys.path.insert(0,"scripts"); from discover_series import merge,TZ; p=Path("public/entertainment-daily.json"); now=dt.datetime.now(TZ); feed=merge(json.loads(p.read_text()),json.loads(Path("public/series-discovery.json").read_text()),now); p.write_text(json.dumps(feed,ensure_ascii=False,indent=2)+"\\n")'
+            python -c 'import sys,json,datetime as dt; from pathlib import Path; sys.path.insert(0,"scripts"); from discover_series import merge,TZ; p=Path("public/entertainment-daily.json"); now=dt.datetime.now(TZ); feed=merge(json.loads(p.read_text()),json.loads(Path("public/series-discovery.json").read_text()),now); p.write_text(json.dumps(feed,ensure_ascii=False,indent=2)+"\n")'
             git add public/entertainment-daily.json public/series-discovery.json
             if git diff --cached --quiet; then exit 0; fi
             git config user.name "github-actions[bot]"
