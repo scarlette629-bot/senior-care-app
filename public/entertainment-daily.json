@@ -5715,15 +5715,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
-    "checkedAt": "2026-12-20T12:55:36+08:00",
-    "updatedAt": "2026-12-20T12:55:36+08:00",
-    "lastSuccessfulAt": "2026-12-20T12:55:36+08:00",
+    "checkedAt": "2026-12-20T23:41:11+08:00",
+    "updatedAt": "2026-12-20T23:41:11+08:00",
+    "lastSuccessfulAt": "2026-12-20T23:41:11+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-20T12:55:36+08:00",
+        "checkedAt": "2026-12-20T23:41:11+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5737,7 +5737,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-20T12:55:36+08:00",
+        "checkedAt": "2026-12-20T23:41:11+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5751,7 +5751,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-20T12:55:36+08:00",
+        "checkedAt": "2026-12-20T23:41:11+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5766,6 +5766,17 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
+      {
+        "id": "weekly-7d3d35611216e0ca",
+        "title": "民視《綜藝大集合》胡瓜霸氣十萬獎金造福鄉親 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNSW1XZUluYjRNLVBxcjRRMTZNT1Z0Y2ZiU0xSZzF1dmY0c2htbmx2bFRsMXdlWmZqTjYwWEYxbGtNbkdqQnZ5MkhtOUJSZWZNZGR5REZaOEcxMmZQaTFOZm9YR0ZhMHZ1bDVmVDBrY09IMGlvREM0M2t3REZhU01fQzlqenRYRno3cWNpQWtOV2ZnVllFd1NYVGdCQ2dYVHJIbUp5WVpFZXptNjlXbzJnRWNwWFNwOEpRWDB0QTFjZUljSmRlMnVzR2M5Zlg5ZVp3eEhCU2lYRGstZFJSRFZTU3J3elJPbDdWYnZOS0QzMGJBbzRWVHFLRzZjNkhMRVd4ZkJwemRCSHMycVJlNWNWeWVVQVNFZGhvR1ctMHVsT3RlOVJ1UDB2LVNtRjd5VHkxWWJsSTlWaHc1Zw?oc=5",
+        "observedAt": "2026-12-20T17:52:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
       {
         "id": "weekly-8cb9bf0c28a21ba2",
         "title": "Netflix「1神片」空降排行榜冠軍！網友狂讚「1女星」撐全場： 台劇真的不能沒有她 - 風傳媒",
@@ -5806,17 +5817,6 @@
         "source": "Yahoo新聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPY08zMlkwRWxlM080eEJoLVVMZERzR3BkejlzaXJCWm13NXljRFVDb2FSTVR6SUVjbXBDWDdkUmZ3c2s2OTJzZUN0RHEzNk1hZzc3dm42MWF6em1YQnNEWkV0SWZDWHNVbl9ValhlejFDQkZMc1UyaGozVGwwWVNWLXEzTzdyQnJmLUtNNnVZMlRMTUxjVllPcUVqckxRS1JpcVhQcVFaX1FFbkt0NVZ4NjRXUHA1cnNFQUtBSzJmbm5JamlsX3lCSmtFM1N5Q3RCQl9MaHZtbGhRN1VDbnF3RXViWGp0elJmWTVSY1FjUjFyMXlib1J3Tzk5T2FxT2VZeFRacTdFc21zTV9CTVBJMWN6dHdMaDZsRnI0NVZyd2xjZGtocENzX0dVbFFaNXdXMWRaeGZSck96d3dudHItR0xLbDlscS1IV0JreVRGd2RJQlMtSFRsX1I3b2RsRnUwSFVSQ1UwXzd3cEpmWDkwN2J2T1ZQUEk?oc=5",
         "observedAt": "2026-12-18T11:21:56+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-0b94c0742cd8064e",
-        "title": "李雅英拋下主持脫逃！《綜藝新時代》才錄一半眾人傻眼了：要去哪裡 - Yahoo新聞",
-        "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMikANBVV95cUxNZzlveWpZaG4zRjN1TDNvSmNMTDI2ejZpRTVRQ2RHNnpZUi10d3JiVEpXb1FORncwVWlYWEZyQ0gwRWMzMkk0SHlsZGg1MjdXc1J6WEI1T1BLNWlPbmUwNWNoT1pud2xYdk9oZWxISjBsa0gxRjlJMEVKLWw3ZTZRUlp0TGZFQmRESmF5MjVXd2N6ek84NVRmU0dnYjIySF8teGNMbXhxN0Y3OXgxOHVzaGhDWE9DTl9rOE1abTl2eEhfNkVDcnhDRC0xeklncy1aNjRnU1VEaWJqYkdadUMxLWRmblFFVzNwYlZDdldndVAzc1ZEQXBlVHI4eVdRTVZ6SXJnTzl5SzU5T3lfbER0VEF2NTBWbnhiUHhOcGtmOUZ4eGFhc1VoNktFLWl0Y3Jqd3R3OUdvcHBJeVhpYU90Q2laUlRlMnI4RU1YQlhRSWpkcWtOVkxEb1I0S0JFNUptMEFLQkFNZjhGLUp2NXBFbkJ5b3NxeDVwYWFDV1VidGh2bURfMW5LREh5S0xEWlA1?oc=5",
-        "observedAt": "2026-12-17T17:30:10+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
