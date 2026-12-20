@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.04",
-  "updatedAt": "2026-12-20T16:15:48+08:00",
+  "updatedAt": "2026-12-20T20:38:49+08:00",
   "categories": {
     "陸劇": [
       {
@@ -3462,7 +3462,7 @@
   "cpblDataMode": "official",
   "cpblValidUntil": "2026-12-20T21:43:41+08:00",
   "chinaDramaNewTitles": {
-    "checkedAt": "2026-12-20T13:19+08:00",
+    "checkedAt": "2026-12-20T20:38+08:00",
     "items": [
       {
         "title": "廣州風雲",
@@ -3535,18 +3535,10 @@
         "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV0RRdlo5bFZ6QWdFZGFSdHF3VERIdFlvY1VLNEZGLVYyRzduSG43b0ROd3R1V0FSMlFVamw5eGpNcTBTWFFjOXpTa0YxNUJMYjVZMk5MelF0dThWb2VPVWNQUjBLc2ljbGZnczYtbXByeDE0OFJHUC1lckZaZEstTWNFTkVqZjBhajV5ck1rOUpDLW1sVjkyZzB3?oc=5",
         "status": "新聞提及（尚未核實正式開播）",
         "headline": "丞磊軍裝造型帥到霸榜！11月陸劇角色人氣排行榜出爐，譚松韻第6名、冠軍竟是《玉簟秋》的她 - ELLE"
-      },
-      {
-        "title": "折月亮",
-        "publishedAt": "2026-12-06T16:00+08:00",
-        "source": "女人我最大",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1falFnTnNtYW5TSXJiRFdiS2tscVYzQnZIT1pHeDNtQ0ZIZ2U5YjdHb1FpOTFuWlRrZVo3UjJ6Y180b0djaF9uM1hvV20tMzRFek1hNUNHM1A?oc=5",
-        "status": "新聞提及（尚未核實正式開播）",
-        "headline": "大IP也救不了！2026網評10部超爛陸劇：《折月亮》期待落空，張凌赫「這部」也翻車 - 女人我最大"
       }
     ],
     "lastSuccessfulAt": "2026-12-20T13:19+08:00",
-    "status": "success",
+    "status": "partial",
     "sources": [
       {
         "query": "愛奇藝 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
@@ -3586,10 +3578,11 @@
       },
       {
         "query": "國產劇 今日開播 定檔 新劇 when:14d",
-        "status": "success"
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       }
     ],
-    "freshCount": 9,
+    "freshCount": 8,
     "method": "最近14天新聞提及的劇名，待官方核實後才能視為已開播"
   },
   "seriesDiscovery": {
@@ -6653,7 +6646,7 @@
   "weeklyStreaming": {
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
-    "updatedAt": "2026-12-20T13:19+08:00",
+    "updatedAt": "2026-12-20T20:38+08:00",
     "market": "台灣關注的三大串流平台",
     "method": "官方新公告或本週新上架優先；其餘為當週相關消息，不宣稱平台排行",
     "items": [
