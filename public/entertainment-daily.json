@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.04",
-  "updatedAt": "2026-12-20T09:02:35+08:00",
+  "updatedAt": "2026-12-20T13:19:37+08:00",
   "categories": {
     "陸劇": [
       {
@@ -3438,7 +3438,7 @@
   "cpblDataMode": "official",
   "cpblValidUntil": "2026-12-20T15:45:05+08:00",
   "chinaDramaNewTitles": {
-    "checkedAt": "2026-12-20T08:12+08:00",
+    "checkedAt": "2026-12-20T13:19+08:00",
     "items": [
       {
         "title": "廣州風雲",
@@ -3521,8 +3521,8 @@
         "headline": "大IP也救不了！2026網評10部超爛陸劇：《折月亮》期待落空，張凌赫「這部」也翻車 - 女人我最大"
       }
     ],
-    "lastSuccessfulAt": "2026-12-19T20:32+08:00",
-    "status": "partial",
+    "lastSuccessfulAt": "2026-12-20T13:19+08:00",
+    "status": "success",
     "sources": [
       {
         "query": "愛奇藝 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
@@ -3562,8 +3562,7 @@
       },
       {
         "query": "國產劇 今日開播 定檔 新劇 when:14d",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "success"
       }
     ],
     "freshCount": 9,
@@ -6241,7 +6240,7 @@
   "weeklyStreaming": {
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20",
-    "updatedAt": "2026-12-20T08:12+08:00",
+    "updatedAt": "2026-12-20T13:19+08:00",
     "market": "台灣關注的三大串流平台",
     "method": "官方新公告或本週新上架優先；其餘為當週相關消息，不宣稱平台排行",
     "items": [
