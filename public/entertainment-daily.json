@@ -6313,15 +6313,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-21",
     "weekEnd": "2026-12-27",
-    "checkedAt": "2026-12-22T14:40:44+08:00",
-    "updatedAt": "2026-12-22T14:40:44+08:00",
-    "lastSuccessfulAt": "2026-12-22T14:40:44+08:00",
+    "checkedAt": "2026-12-23T01:32:31+08:00",
+    "updatedAt": "2026-12-23T01:32:31+08:00",
+    "lastSuccessfulAt": "2026-12-23T01:32:31+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-22T14:40:44+08:00",
+        "checkedAt": "2026-12-23T01:32:31+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -6335,7 +6335,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-22T14:40:44+08:00",
+        "checkedAt": "2026-12-23T01:32:31+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -6349,8 +6349,8 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-22T14:40:44+08:00",
-        "itemCount": 7,
+        "checkedAt": "2026-12-23T01:32:31+08:00",
+        "itemCount": 8,
         "provider": "Google News",
         "attempts": [
           {
@@ -6365,12 +6365,23 @@
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
       {
-        "id": "weekly-c9af43fab68cc6d6",
-        "title": "星光大賞秒變吃瓜局！綜藝天王「1動作」，《現在就出發》男星戀情疑實錘了？ - Yahoo新聞",
+        "id": "weekly-292bcfa3611e39c4",
+        "title": "坦言初沒把握！胡瓜傳承台灣綜藝本土精神 感謝陳亞蘭付出大量心力 - Yahoo新聞",
         "type": "綜藝",
         "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQa0UwZ2cxUmNYTm5ydGtuMGt3SDZrbTFWVU40Y2lKTWRCQ3UzcWhWT1F4SFBqcnp2Q01pY3pxVEFtdGptd2c5bEloUzM5N3psMXlpZjQyV0QtY1VjWTUxTnluZkdiOElQUmRqeDJrQnlnalBxVFBXSE9hbGEtajhMUGkzdG9WQ19iaVNld3dndkFsQ043cHJEcTR1eDlRWHpSeVU2QjdMOTFmazNjNUxlSmhTMHpsNEVLekI0TUJ3ZlRubUhGcjFBUHJpcG5xXzNETE5GczZhb0M0bVZLNnNlUTh2bkpRUzZrTmFTYWc4OXFRcjZ5NF80U0NoeG1ONWw0cUxYazlEQlBVTURlMDhTUHlaS0pOa3ZuMXVKUVd4MXJTZVFpTi1aWGZuZ3JGaVV6WlFJUDBwcUxSM2JzM3Rodmg2dTZ0RHdZZUtTTDFSd3hYcGpQYWVOUWhzWUZyLU9FVDVMamxSdDl2bXh0cDZ6R0kxRkNEWTJ5YnlDQWgzZTN6TjFFOFh0SVNoaFF1QWV3TmMwenR1bGtGUzBzNVhZNnRqeE1VLV9WdUE?oc=5",
-        "observedAt": "2026-12-22T13:16:38+08:00",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOcFg0YmVZX25TQ0dCM1ZwU0JQdF9sRkVlblBZc09jakZ6cVM5MnlxNzFqRXBtR3pXb1lGWXhaR3l6T3Fjcm1GZ1BldmVUZk1pNjBLMjQ5cGVKbzFmVVV3ZFFUTGJVVGpIbTlJeWNYQlJOUFliVjdqeVZnalFiQXdrS2RzdGJZU1B6ZFZCZThWSmR2d3lXand6SHlvTkgwN3F5b3dob0YwSkZ4T09KOC1XY2R2YkF3WEFFM0JrblRzdWtodUd3Rk9mSndIblR1MlZZa3ZuSG43dlFhcWt5dWYzVkRDZ1o4eEM1cUNiTFk2a2NFeXhPQXBFNlFBbEFMaGFSZmkzZUhMQy1HSlA1VXVKUWQ5TDFjeE1TeWF5YmIxNm83WHNkZ2pFeUhNZVpmeEQzTUxtVHJyend3WkVOaXFfa1Z3TXRMS2thYkJWNGZ5cmdtM09ibTdTT3FHQ3hTY1VyT3Y5enc3VzFQLVlXelduZVFPLWtJZ05JaUJvakZOaWlOLXEtbWU3TWFEbjVxdFIwX251RlBSazZXUHlXS2xYQk9NRFJlcVNBMVhUNTR1dkFwQQ?oc=5",
+        "observedAt": "2026-12-22T21:32:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-9c1b17eb7e55a680",
+        "title": "星光大賞秒變吃瓜局！綜藝天王「1動作」，《現在就出發》男星戀情疑實錘了？ - 造咖",
+        "type": "綜藝",
+        "source": "造咖",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1bXNJSE93b3ZwS2ttbmpBNU0xM0c0QjhLRzNlbTBxWUxGc0p4aW5SZkg3WWtOOG5VeG91Nk5yNm5DRE15R0t1c1EyNHAtcHVkSFlDNmU4MnFmUQ?oc=5",
+        "observedAt": "2026-12-22T12:32:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
