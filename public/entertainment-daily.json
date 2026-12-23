@@ -5795,15 +5795,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-21",
     "weekEnd": "2026-12-27",
-    "checkedAt": "2026-12-23T13:57:00+08:00",
-    "updatedAt": "2026-12-23T13:57:00+08:00",
-    "lastSuccessfulAt": "2026-12-23T13:57:00+08:00",
+    "checkedAt": "2026-12-24T01:14:34+08:00",
+    "updatedAt": "2026-12-24T01:14:34+08:00",
+    "lastSuccessfulAt": "2026-12-24T01:14:34+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-23T13:57:00+08:00",
+        "checkedAt": "2026-12-24T01:14:34+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5817,7 +5817,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-23T13:57:00+08:00",
+        "checkedAt": "2026-12-24T01:14:34+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5831,7 +5831,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-23T13:57:00+08:00",
+        "checkedAt": "2026-12-24T01:14:34+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5858,12 +5858,34 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-c7a218d10786c0f3",
-        "title": "藝人翻紅「事業再攀高峰」 他戰網路綜藝喜迎事業第二春 - Yahoo新聞",
+        "id": "weekly-5a0c6e18d0449c10",
+        "title": "英語學習 App 「Epop」攜手「綜藝天后」小S 在台推出首波品牌廣告 - 商傳媒 - SUN MEDIA",
         "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQOE5QNmVtWXo5dC1xWXRTOFpyUTVXcHpBTnhFakUzazFTbHVjUGpYS3ZVVXNNa21aOEo0QWZSLTRlTDJnOHlWTmtfN3hxYW1Xb0pTX0pueEVWaUNldC1OUm5HNTVzbklhVTJINDNQbWI0SGFYTk93dU42S1g1NjdPMmQzc3k2ZDY5bFNxclA4cnU1Vi1MQ3JQWGxOX2hKWVVyWkNiSmRpT3pwWE8zU3N5NVdxYmxNbm9lNVRGS3lDMXBuUE9QTkpwSExuTjJ5c2JlWmV2Tnp0djkzVDk5ZjA0cDVPaFU0MktYeDNmWWxkOW93Z1dGcHlNX05hYXB4NGRWNWFuUFQ1ZmxLRmcwbGhTbnF2aGdaNXYtdDNjUUo5dm9jSW9FLXk1cUthaURFNVEwNXBqY0U2UU5XeGI0WHRtZE1aeG5OSFlRU1lYQWJPMmtHSHc2Yk85YjhvQjY2UnIySE1aWFBMSEVCUQ?oc=5",
-        "observedAt": "2026-12-23T06:28:53+08:00",
+        "source": "商傳媒 - SUN MEDIA",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOOVhsZEF3ZVVvSVJxcEVtRjdXeUROaWlHWFdTdGtvS1laWFVJdGI3eS1ZbE8zbUVjdmhtUjBaNGhuVnRSTm02TjZuX2FuYVZqMG1KVGNYUXZPSlJhS1FBQ3J3SW1tQmc1MWlWd0NlZnYyYVNWbFR6bDRReTZHNnM1MS1kNHRzcVBMOGpNT3FULXhYY0VoZFp5VjVseDBWTUZDbTFVYTZxRWZYZEYwZktscDY3VFlqQUZ2dFhLRzhRbjJ5NzFFNXVwYWVZQ2Jlc0Z3YzNicURVRTY4RnJhUnhZMkwtWlBrNUZoaUhpUVRSV001VTBtTXBuTzhaYU5jbE44NDhZcmxRQ1h4YlpSYmlwOWltWDNQYzNvYW5VLVNldnhfSmp6NHdWWGVQdEVVenlFbEEycTlqWl84MTFkUEcxX2hlXzdRd05ZUXpiT2I1d2gzRFlGbThqNUdOcFpQckFMNVZ5WjRPZ1RHZ21fMFJlTU5qTmcyWFdxT3l1MjFIcGlkajFUdlpsMXN6S2pQUXd0U09UbVN5bjFlTW9rT3ZYTFE3ODA1NTVCSkE?oc=5",
+        "observedAt": "2026-12-23T11:28:06+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-09243137e307b80e",
+        "title": "《只要有空》收視創本季新高 同時段綜藝教養連19週居冠【綜合】 - 스타뉴스",
+        "type": "綜藝",
+        "source": "스타뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclg1bS14M243djBIUk8zOTd1T3FNS0dESE5jTU9fY3l2ZVNVN1NaWmI0eG5SWkFoQlFxXzZCdWlLMjVLSVRFT0FJYkhESUJQOXBqN2wzWXR3eGtxa3IyNFhFMmJ0STk1VmhOUWVUTE1LRGJaMWMxNGVUVUs4TnotanVXUWQwV2ROZzBR?oc=5",
+        "observedAt": "2026-12-23T08:10:18+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-7b42908acdace7fe",
+        "title": "藝人翻紅「事業再攀高峰」 他戰網路綜藝喜迎事業第二春 - 鏡新聞",
+        "type": "綜藝",
+        "source": "鏡新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxRVdTX1NGNXo3eTRIWkphaUN2MklHa2pHY2JvbzBNYW9yU1kxMTFDMl8tekJQZVh6MW9hZEszbWFKQm5JcS1SMjBDWDNRMWZzSVdFdU9NYw?oc=5",
+        "observedAt": "2026-12-23T06:40:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -5891,12 +5913,12 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-9fd2625890a3bb13",
-        "title": "《綜藝新時代》錄影驚魂！無尊遭鱷魚突襲 全場目睹「爬上身」畫面流出 - Yahoo新聞",
+        "id": "weekly-540b698e10057129",
+        "title": "混血女星「秘戀圈內人2年」沒認愛！綜藝天王1舉動意外洩戀情 - Yahoo新聞",
         "type": "綜藝",
         "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQZWNrdE9YUmRnMjBmMVIzT3JIaVRRdE5ESUxEY2Q4QkkweHFld1R6WW1MMjVsUlVNUklZaXZqMlBKNEZOLUdRa0x1RXFhZGlWLU83aWNueGJCaVNQMXBtQ1l3LThMYzJXczY0eThBV0psOUpzMDlvU2x4ZV9ocVdZOHRDRTdEeDd1SFF3b0lkTzllcnpvZVZ2WnJsdnZhYWFidkpUU3ViUEpiWEQxNi1ma1kxS2ZBMGkwMDZOSlpDdGVjc1dlblY0MVVsR0xleVVVdEw0S29zOHdRX1hSWmJ1R0FwNUVjSzgzNTF0SVhmU0N1WFViSk1EM0FIbm54VWdHam5lVnlHbkp0QnZsYUJvd0R2cTdHZVB5LXJuRUUtOGlGYmU0SUtBUEw5UDRQaWV1ZFBSTWh5aTR3YmZwSWwxMzZCZFFnSWpGLXlDMkZDakNDSmxiTGxVNk5DSVNvSGIwelBSMndpSHlBc29E?oc=5",
-        "observedAt": "2026-12-21T19:37:08+08:00",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQOUhVV012dTl6QVhnU3JYZE9YZ0NQaVdoazZDR3lLZkh3R0V0cHhOYllaRGt0d3BDNk52WDlTRWpRSHZOWVNpMTRHS1pqRTBnLVpBcXlSUVpHdHlobzNlZmg3LXZEZmRTTEZfWi1yZUlJOE52YTRvOWtWdVdZbXVpM2cyNUFpSllNSHBDMWlPR0hCVDM3cTdDalNJVTZnUE03TWJSWEdZMW5HWHBqcGVjUlZ5WmMzdUhSZmdZSUFxM21FSFhEREVTY3UzVU5RMUU2cU8wRjdUX25SbWdmdTZIS2lMdngtSmR2bzRKMXMwbUZiWk9RSkFYaVRETTBGM3hFTm1XSjhyazNyUksyQ2NZemJ6LXotS3lYSVpjX05qcnpVWEJ4VEtPeTFwc0NfbFhieUVTLWlfck90TDY1T05RbDA3VEczTXk3dHRteEM0UzZDak5CQTU1Um4xUkZLamt1bjdVc0MwMGJBQjZ5b2FLdnNCS2QyMHRJenc?oc=5",
+        "observedAt": "2026-12-21T18:13:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -5908,28 +5930,6 @@
         "source": "鏡週刊Mirror Media",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQ2hIQ0RCY3VpbVlmcUI4RHRlTVJHNmZxejRsNVdSOW9XbUU4OWNYZEMxdERUR2JtTWNGYXdyWUtLTExaZ1VUOXYxaUJIdGR3N3BKVUJzZTV3ZFdh?oc=5",
         "observedAt": "2026-12-21T18:08:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-7a953baf19e09b34",
-        "title": "Faker成韓國國家形象代表！政府全新宣傳影片曝光 明年將與IU同登綜藝節目 - Yahoo新聞",
-        "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxObHdlS1lVRlVPRlU0dXk1Y3ZHSWg1UkVwMFpNTFM3RU40bmlfMTRpeUh5SUNQczdBQkRlZTJBYktJV05QbGRiZWNzWEZqeEladkUycFFRT1d5NndRQ0RZX2xPVEpZbU90UVYwb0tqYWo5cmRlN013V0ZoR0Q5MGljeVpjdnRQWC02UTIwMWNJcGtYNldIVVhmeERxd3I5eHBic0RfYWdhT09ORU56YXR3YlJRa2NGOUpPMGhNYjVSYjhPdlNZRFMxRzBKWFcwUnFvbnRwYUgwc2VlZFZEWnNYaDhKU2lsN3dOVUdubnQ1Z3p4YUhMeE1JTWcteHdGQ0lJMnJLb3BCSzdLS05UVnc3QlIyTHFGX1pPVUxYT01XWWxtaFoxVHVQb1BwNVFKZGdUVTBWbW0zV0g1QzdYLUdoZzdnNVlPdDFCMXRIeFBpWlRoT1F5OGJTT1NndmdrR0Nmd09uRTU1ZkNjR3pTM3pMU2owbm9QemRVMHI3Mnp6dXZFTlBJSm03NjF4c1ZiWHh1cGVVc1hWWlZ0QjVRSHZVdFI4UGFGaEFzc3pEemttWVpIbzEyZkpCWGk2NA?oc=5",
-        "observedAt": "2026-12-21T17:00:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-3818c6c09fa60062",
-        "title": "Faker罕見上綜藝！與IU一起登《拜託了冰箱》 電競之神冰箱將首度曝光 - Yahoo新聞",
-        "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMirgNBVV95cUxNR3ZHRG1xMGY1YTljYVpETE5SY2RWSmEwQVRtSUVSX2JmSlZ1M1Z3bXR2S0lCWnZ6TkllaV9TV1pUU2JmOGlEclR4UDB0ZU1MQ0dRZzBVY2NzQlVMclJlNGNtNV9VdVhnV19fNVhKa09iQ0M2a0pEbjhwN25reW5qVDlXNERtN0k1dkZ3ZEN1aVFLUjJXYV92VHVGTVUyeDhtcjJWZ3R5QVZTRGtoMUZaV3FlNEQxdXVxT0trU3Z1cTlCSEFyS1E5eHdyRTZ0RlItbHlOSjVPVERjT3VpVGtxenpIdnpDeEtBR3dYS1dnbmQ3QVNSLU9lWGJVbzE2akREdTltYWFRckpPdjJyOVczRkxyR0puX0FGR1JIUXNlbDhCQ095Q2I4RVdHaUFmRVlMbFo1SUVLY0VqMzBKNlBEb0xnR0lmTHB5LTdpZWIwaTF3ODFwQk9OYmxWak1iSUdtYmFneFpZcldsUWozcUp6NTQ3aXV3XzlVYmRXZVRyVDN6b09WUzhva2pUNmxUWE5uZzBGQ2gyQ1E4OW1YUFZ4dUowX01kVEMzSmozalZB?oc=5",
-        "observedAt": "2026-12-21T16:08:45+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
