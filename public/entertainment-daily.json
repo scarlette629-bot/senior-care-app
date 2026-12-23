@@ -5958,15 +5958,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-21",
     "weekEnd": "2026-12-27",
-    "checkedAt": "2026-12-23T09:50:34+08:00",
-    "updatedAt": "2026-12-23T09:50:34+08:00",
-    "lastSuccessfulAt": "2026-12-23T09:50:34+08:00",
+    "checkedAt": "2026-12-23T13:57:00+08:00",
+    "updatedAt": "2026-12-23T13:57:00+08:00",
+    "lastSuccessfulAt": "2026-12-23T13:57:00+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-23T09:50:34+08:00",
+        "checkedAt": "2026-12-23T13:57:00+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5980,7 +5980,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-23T09:50:34+08:00",
+        "checkedAt": "2026-12-23T13:57:00+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5994,7 +5994,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-23T09:50:34+08:00",
+        "checkedAt": "2026-12-23T13:57:00+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -6010,6 +6010,17 @@
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
       {
+        "id": "weekly-08b478dd62854478",
+        "title": "胡瓜《週末最強大》奪2026年度節目冠軍 淚謝觀眾：找回久違演戲樂趣 - TVBS新聞",
+        "type": "綜藝",
+        "source": "TVBS新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMZU5NVVlqQmVaMGJmTEh2eDBFVDFiWmlmVG1kUGhOcHpvN0tIR2R1bEIxTGlfcFAxN2RnTWVXdVdhTzUtNkxERGQ2b0c0bjRtSnNuNElLeVVFR2wzVGtqd1poZ1g?oc=5",
+        "observedAt": "2026-12-23T13:23:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-c7a218d10786c0f3",
         "title": "藝人翻紅「事業再攀高峰」 他戰網路綜藝喜迎事業第二春 - Yahoo新聞",
         "type": "綜藝",
@@ -6021,12 +6032,12 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-292bcfa3611e39c4",
-        "title": "坦言初沒把握！胡瓜傳承台灣綜藝本土精神 感謝陳亞蘭付出大量心力 - Yahoo新聞",
+        "id": "weekly-a4ba0d2dcf7c2b36",
+        "title": "胡瓜傳承台灣綜藝 感謝陳亞蘭付大量心力 - 鏡週刊Mirror Media",
         "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOcFg0YmVZX25TQ0dCM1ZwU0JQdF9sRkVlblBZc09jakZ6cVM5MnlxNzFqRXBtR3pXb1lGWXhaR3l6T3Fjcm1GZ1BldmVUZk1pNjBLMjQ5cGVKbzFmVVV3ZFFUTGJVVGpIbTlJeWNYQlJOUFliVjdqeVZnalFiQXdrS2RzdGJZU1B6ZFZCZThWSmR2d3lXand6SHlvTkgwN3F5b3dob0YwSkZ4T09KOC1XY2R2YkF3WEFFM0JrblRzdWtodUd3Rk9mSndIblR1MlZZa3ZuSG43dlFhcWt5dWYzVkRDZ1o4eEM1cUNiTFk2a2NFeXhPQXBFNlFBbEFMaGFSZmkzZUhMQy1HSlA1VXVKUWQ5TDFjeE1TeWF5YmIxNm83WHNkZ2pFeUhNZVpmeEQzTUxtVHJyend3WkVOaXFfa1Z3TXRMS2thYkJWNGZ5cmdtM09ibTdTT3FHQ3hTY1VyT3Y5enc3VzFQLVlXelduZVFPLWtJZ05JaUJvakZOaWlOLXEtbWU3TWFEbjVxdFIwX251RlBSazZXUHlXS2xYQk9NRFJlcVNBMVhUNTR1dkFwQQ?oc=5",
-        "observedAt": "2026-12-22T21:32:00+08:00",
+        "source": "鏡週刊Mirror Media",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HbUl2SC1OaVFYTTFIay1fVEl2WWdUcTlkakRzNm16ZnZXR1pnN1dYVjNMUlZpbVNNbWxjdkJEZk1TU3pjbXhhX2NpV2Y5WG0tc0thdURmVnVqaXpKN2c?oc=5",
+        "observedAt": "2026-12-22T21:27:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -6049,17 +6060,6 @@
         "source": "Yahoo新聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQZWNrdE9YUmRnMjBmMVIzT3JIaVRRdE5ESUxEY2Q4QkkweHFld1R6WW1MMjVsUlVNUklZaXZqMlBKNEZOLUdRa0x1RXFhZGlWLU83aWNueGJCaVNQMXBtQ1l3LThMYzJXczY0eThBV0psOUpzMDlvU2x4ZV9ocVdZOHRDRTdEeDd1SFF3b0lkTzllcnpvZVZ2WnJsdnZhYWFidkpUU3ViUEpiWEQxNi1ma1kxS2ZBMGkwMDZOSlpDdGVjc1dlblY0MVVsR0xleVVVdEw0S29zOHdRX1hSWmJ1R0FwNUVjSzgzNTF0SVhmU0N1WFViSk1EM0FIbm54VWdHam5lVnlHbkp0QnZsYUJvd0R2cTdHZVB5LXJuRUUtOGlGYmU0SUtBUEw5UDRQaWV1ZFBSTWh5aTR3YmZwSWwxMzZCZFFnSWpGLXlDMkZDakNDSmxiTGxVNk5DSVNvSGIwelBSMndpSHlBc29E?oc=5",
         "observedAt": "2026-12-21T19:37:08+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-540b698e10057129",
-        "title": "混血女星「秘戀圈內人2年」沒認愛！綜藝天王1舉動意外洩戀情 - Yahoo新聞",
-        "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQOUhVV012dTl6QVhnU3JYZE9YZ0NQaVdoazZDR3lLZkh3R0V0cHhOYllaRGt0d3BDNk52WDlTRWpRSHZOWVNpMTRHS1pqRTBnLVpBcXlSUVpHdHlobzNlZmg3LXZEZmRTTEZfWi1yZUlJOE52YTRvOWtWdVdZbXVpM2cyNUFpSllNSHBDMWlPR0hCVDM3cTdDalNJVTZnUE03TWJSWEdZMW5HWHBqcGVjUlZ5WmMzdUhSZmdZSUFxM21FSFhEREVTY3UzVU5RMUU2cU8wRjdUX25SbWdmdTZIS2lMdngtSmR2bzRKMXMwbUZiWk9RSkFYaVRETTBGM3hFTm1XSjhyazNyUksyQ2NZemJ6LXotS3lYSVpjX05qcnpVWEJ4VEtPeTFwc0NfbFhieUVTLWlfck90TDY1T05RbDA3VEczTXk3dHRteEM0UzZDak5CQTU1Um4xUkZLamt1bjdVc0MwMGJBQjZ5b2FLdnNCS2QyMHRJenc?oc=5",
-        "observedAt": "2026-12-21T18:13:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
