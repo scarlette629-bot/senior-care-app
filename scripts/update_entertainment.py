@@ -6,7 +6,16 @@ try:
     previous=json.loads(previous_path.read_text(encoding="utf-8"))
 except Exception:
     previous={}
-out={"schemaVersion":"1.04","updatedAt":NOW.isoformat(timespec="minutes"),"categories":{},"recommendations":[],"cpblGames":previous.get("cpblGames",[]),"sports":{"棒球":[],"籃球":[],"羽球":[],"桌球":[]}}
+# Preserve top-level sections owned by other refreshers (series discovery,
+# CPBL metadata, weekly topics) instead of silently dropping unknown keys.
+# Sections this script owns are overwritten below.
+out=dict(previous)
+out.update({"schemaVersion":"1.04","date":NOW.date().isoformat(),
+"playlistCheckedAt":NOW.isoformat(timespec="minutes"),
+"updatedAt":NOW.isoformat(timespec="minutes"),"categories":{},"recommendations":[],
+"cpblGames":previous.get("cpblGames",[]),
+"sports":{"棒球":[],"籃球":[],"羽球":[],"桌球":[]}})
+categories_health=[]
 for kind,q in QUERIES.items():
     url="https://news.google.com/rss/search?"+urllib.parse.urlencode({"q":q,"hl":"zh-TW","gl":"TW","ceid":"TW:zh-Hant"})
     try:
@@ -23,9 +32,17 @@ for kind,q in QUERIES.items():
             items.append({"title":title,"url":link,"published":pub,"source":source})
             if len(items)>=5:break
         out["categories"][kind]=items
+        categories_health.append({"kind":kind,"status":"success","count":len(items)})
     except Exception as exc:
         print(kind,exc)
         out["categories"][kind]=previous.get("categories",{}).get(kind,[])
+        categories_health.append({"kind":kind,"status":"error","count":len(out["categories"][kind]),"error":str(exc)[:180]})
+# Record source health explicitly: a fallback to yesterday's categories must
+# not look like a fresh successful fetch.
+_ok=sum(1 for x in categories_health if x["status"]=="success")
+out["categoriesHealth"]={"checkedAt":NOW.isoformat(timespec="minutes"),
+"status":"success" if _ok==len(categories_health) else "partial" if _ok else "failed",
+"sources":categories_health}
 # Share the same validated updater with the hourly sports refresh.
 from cpbl import refresh as refresh_cpbl
 out.update(refresh_cpbl(previous, NOW))
