@@ -1,22 +1,69 @@
 name: Refresh entertainment news
 on:
   schedule:
-    - cron: '0 22 * * *' # 06:00 Asia/Taipei (UTC+8)
+    # 03:47 and 05:47 Asia/Taipei. GitHub schedules are often delayed by
+    # hours, especially on the hour, so run early and twice: even a long
+    # delay should land before the 08:00 morning check.
+    - cron: '47 19,21 * * *'
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: wecare-entertainment-refresh
+  cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python scripts/update_entertainment.py
-      - name: Commit refreshed news
+      - name: Publish refreshed news with concurrent-write retries
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/entertainment-daily.json
-          git diff --cached --quiet || (git commit -m "chore: refresh daily entertainment news" && git push)
+          snapshot="$RUNNER_TEMP/wecare-entertainment-feed.json"
+          cp public/entertainment-daily.json "$snapshot"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard FETCH_HEAD
+            python3 - "$snapshot" <<'PY'
+          import json,sys
+          from pathlib import Path
+          current=Path("public/entertainment-daily.json")
+          latest=json.loads(current.read_text(encoding="utf-8"))
+          refreshed=json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+          for key in ("categories","chinaDramaNewTitles","weeklyStreaming",
+                      "date","playlistCheckedAt","categoriesHealth"):
+              if key in refreshed:
+                  latest[key]=refreshed[key]
+          # Keep the newest auto-discovered recommendations if the series
+          # discovery workflow published while this refresh was running.
+          manual=[x for x in refreshed.get("recommendations",[]) if not x.get("autoDiscovered")]
+          auto=[x for x in latest.get("recommendations",[]) if x.get("autoDiscovered")]
+          if not auto:
+              auto=[x for x in refreshed.get("recommendations",[]) if x.get("autoDiscovered")]
+          seen=set(); merged=[]
+          for item in manual+auto:
+              key=(item.get("title"),item.get("platform"))
+              if key in seen: continue
+              seen.add(key); merged.append(item)
+          latest["recommendations"]=merged
+          # Weekly topics: keep whichever snapshot was checked later.
+          old_hot=latest.get("weeklyHot") or {}
+          new_hot=refreshed.get("weeklyHot") or {}
+          if str(new_hot.get("checkedAt",""))>=str(old_hot.get("checkedAt","")):
+              latest["weeklyHot"]=new_hot
+          latest["updatedAt"]=max(str(latest.get("updatedAt","")),str(refreshed.get("updatedAt","")))
+          current.write_text(json.dumps(latest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          PY
+            git add public/entertainment-daily.json
+            if git diff --cached --quiet; then break; fi
+            git commit -m "chore: refresh daily entertainment news"
+            if git push origin HEAD:main; then break; fi
+            if [ "$attempt" = 5 ]; then exit 1; fi
+          done
