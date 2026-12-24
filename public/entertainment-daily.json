@@ -6573,15 +6573,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-21",
     "weekEnd": "2026-12-27",
-    "checkedAt": "2026-12-24T13:59:20+08:00",
-    "updatedAt": "2026-12-24T13:59:20+08:00",
-    "lastSuccessfulAt": "2026-12-24T13:59:20+08:00",
+    "checkedAt": "2026-12-25T01:14:59+08:00",
+    "updatedAt": "2026-12-25T01:14:59+08:00",
+    "lastSuccessfulAt": "2026-12-25T01:14:59+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-24T13:59:20+08:00",
+        "checkedAt": "2026-12-25T01:14:59+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -6595,8 +6595,8 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-24T13:59:20+08:00",
-        "itemCount": 1,
+        "checkedAt": "2026-12-25T01:14:59+08:00",
+        "itemCount": 2,
         "provider": "Google News",
         "attempts": [
           {
@@ -6609,7 +6609,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-24T13:59:20+08:00",
+        "checkedAt": "2026-12-25T01:14:59+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -6625,6 +6625,17 @@
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
       {
+        "id": "weekly-890b69b5ff2618d1",
+        "title": "Netflix青春成長台劇《醫學系在幹嘛？》1/28上線！屁孩高材生日常！中二大學生荒謬日常引爆笑！ - 少女心文室 NEWS ROOM",
+        "type": "台劇",
+        "source": "少女心文室 NEWS ROOM",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOanNwOFFsZVlKN3ZTV3VzWTRoYVMzZlRyYXZvc0FFdjlIU1cycUZkZC1iR0w5U00teGFhclpoUDNTM2ZIMUJwUFk5STVEcFlhQmI4Wk5zT2hGTEdSUnhlRWZ4dVJMTzJBbFFXakZ5NGRMZEVkQkMxTHNDZGxpY2VoZWt3cFlmTDZocEVEaGczNW5tVjZGbWc?oc=5",
+        "observedAt": "2026-12-24T14:58:35+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-74b412b307ab950f",
         "title": "《早春晴朗》親密指導成台劇導演！謝盈萱、鍾欣凌超狂陣容曝 - 自由娛樂",
         "type": "台劇",
@@ -6636,22 +6647,11 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-08b478dd62854478",
-        "title": "胡瓜《週末最強大》奪2026年度節目冠軍 淚謝觀眾：找回久違演戲樂趣 - TVBS新聞",
+        "id": "weekly-6c38b8d8d1b9b2ab",
+        "title": "英語學習 App 「Epop」攜手「綜藝天后」小S 在台推出首波品牌廣告 - 品傳媒",
         "type": "綜藝",
-        "source": "TVBS新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMZU5NVVlqQmVaMGJmTEh2eDBFVDFiWmlmVG1kUGhOcHpvN0tIR2R1bEIxTGlfcFAxN2RnTWVXdVdhTzUtNkxERGQ2b0c0bjRtSnNuNElLeVVFR2wzVGtqd1poZ1g?oc=5",
-        "observedAt": "2026-12-23T13:23:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-5a0c6e18d0449c10",
-        "title": "英語學習 App 「Epop」攜手「綜藝天后」小S 在台推出首波品牌廣告 - 商傳媒 - SUN MEDIA",
-        "type": "綜藝",
-        "source": "商傳媒 - SUN MEDIA",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOOVhsZEF3ZVVvSVJxcEVtRjdXeUROaWlHWFdTdGtvS1laWFVJdGI3eS1ZbE8zbUVjdmhtUjBaNGhuVnRSTm02TjZuX2FuYVZqMG1KVGNYUXZPSlJhS1FBQ3J3SW1tQmc1MWlWd0NlZnYyYVNWbFR6bDRReTZHNnM1MS1kNHRzcVBMOGpNT3FULXhYY0VoZFp5VjVseDBWTUZDbTFVYTZxRWZYZEYwZktscDY3VFlqQUZ2dFhLRzhRbjJ5NzFFNXVwYWVZQ2Jlc0Z3YzNicURVRTY4RnJhUnhZMkwtWlBrNUZoaUhpUVRSV001VTBtTXBuTzhaYU5jbE44NDhZcmxRQ1h4YlpSYmlwOWltWDNQYzNvYW5VLVNldnhfSmp6NHdWWGVQdEVVenlFbEEycTlqWl84MTFkUEcxX2hlXzdRd05ZUXpiT2I1d2gzRFlGbThqNUdOcFpQckFMNVZ5WjRPZ1RHZ21fMFJlTU5qTmcyWFdxT3l1MjFIcGlkajFUdlpsMXN6S2pQUXd0U09UbVN5bjFlTW9rT3ZYTFE3ODA1NTVCSkE?oc=5",
+        "source": "品傳媒",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmLTlqTHRVT1hiclJVSVBoMXB1ei1fZDRCZU9UdjZ4dW9mVlN3cVNoQndWUU9MdGpoa2ZWX3hMS1VicTBrTGZ1MmZjUU5ONlk?oc=5",
         "observedAt": "2026-12-23T11:28:06+08:00",
         "isWeiboMention": false,
         "verified": false,
@@ -6719,6 +6719,17 @@
         "source": "鏡週刊Mirror Media",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQ2hIQ0RCY3VpbVlmcUI4RHRlTVJHNmZxejRsNVdSOW9XbUU4OWNYZEMxdERUR2JtTWNGYXdyWUtLTExaZ1VUOXYxaUJIdGR3N3BKVUJzZTV3ZFdh?oc=5",
         "observedAt": "2026-12-21T18:08:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-29aa9b2b095d9e86",
+        "title": "胡先煦交往混血女星2年！被綜藝天王點頭坐實戀情 - 壹蘋新聞網",
+        "type": "綜藝",
+        "source": "壹蘋新聞網",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNUJlQU81WGtTQUxHUXltNGxpMDF5LU5Vd2Q1YVNCNkQ5TVREcEdPUDg4cHlnN3phOTQxZ1g4M21jUE9LQnRIZFVpcURsVXBHcWRlQTRXSlA1bWpudG9pa1Uzbjh3bExlMkJuWWFJZ1BfZi1CSEhfZWhtcExXOXBJV2xZZm5YT3FNMHc?oc=5",
+        "observedAt": "2026-12-21T17:05:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
