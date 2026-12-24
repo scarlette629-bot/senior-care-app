@@ -5681,15 +5681,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-21",
     "weekEnd": "2026-12-27",
-    "checkedAt": "2026-12-24T07:52:28+08:00",
-    "updatedAt": "2026-12-24T07:52:28+08:00",
-    "lastSuccessfulAt": "2026-12-24T07:52:28+08:00",
+    "checkedAt": "2026-12-24T13:59:20+08:00",
+    "updatedAt": "2026-12-24T13:59:20+08:00",
+    "lastSuccessfulAt": "2026-12-24T13:59:20+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-24T07:52:28+08:00",
+        "checkedAt": "2026-12-24T13:59:20+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5703,8 +5703,8 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-24T07:52:28+08:00",
-        "itemCount": 0,
+        "checkedAt": "2026-12-24T13:59:20+08:00",
+        "itemCount": 1,
         "provider": "Google News",
         "attempts": [
           {
@@ -5717,7 +5717,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-24T07:52:28+08:00",
+        "checkedAt": "2026-12-24T13:59:20+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5732,6 +5732,17 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
+      {
+        "id": "weekly-74b412b307ab950f",
+        "title": "《早春晴朗》親密指導成台劇導演！謝盈萱、鍾欣凌超狂陣容曝 - 自由娛樂",
+        "type": "台劇",
+        "source": "自由娛樂",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qNGpUZXZDQVBRa1FyVElPYnYxNFRMVUJ5R1hScE1IMnc1NE1XNHJWWmZiRnVtUFF6TVpjYWhIblUyVU5TbzN0TlRBM2Z3ODRhallTZ2RLZFY0ZHg20gFiQVVfeXFMUDZ3SkV6cjFNZzFFZTlPUHJaRTd6SDZrTXl5UUZxYUxZbnBKdFA0amZwbTFPWFJoYmJFN29QZWd3azAtQVBjQlJhZVhiT0paTEpFdlotNzJWeU1iMlFaRkxUdHc?oc=5",
+        "observedAt": "2026-12-24T11:31:30+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
       {
         "id": "weekly-08b478dd62854478",
         "title": "胡瓜《週末最強大》奪2026年度節目冠軍 淚謝觀眾：找回久違演戲樂趣 - TVBS新聞",
