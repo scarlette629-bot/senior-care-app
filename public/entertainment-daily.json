@@ -5779,15 +5779,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-21",
     "weekEnd": "2026-12-27",
-    "checkedAt": "2026-12-25T07:48:20+08:00",
-    "updatedAt": "2026-12-25T07:48:20+08:00",
-    "lastSuccessfulAt": "2026-12-25T07:48:20+08:00",
+    "checkedAt": "2026-12-25T13:56:03+08:00",
+    "updatedAt": "2026-12-25T13:56:03+08:00",
+    "lastSuccessfulAt": "2026-12-25T13:56:03+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-25T07:48:20+08:00",
+        "checkedAt": "2026-12-25T13:56:03+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5801,8 +5801,8 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-25T07:48:20+08:00",
-        "itemCount": 2,
+        "checkedAt": "2026-12-25T13:56:03+08:00",
+        "itemCount": 3,
         "provider": "Google News",
         "attempts": [
           {
@@ -5815,7 +5815,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-25T07:48:20+08:00",
+        "checkedAt": "2026-12-25T13:56:03+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5897,6 +5897,17 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
+        "id": "weekly-5fcbc7d3e35bf778",
+        "title": "改編自台劇！《CODE 魔鬼交易》南柱赫化身律師，下載許願app卻付恐怖代價 - Kdaily 韓粉日常",
+        "type": "台劇",
+        "source": "Kdaily 韓粉日常",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tZkY3X2xDSW9BcUNhbllGUnZDVVgwVnV4X1BjTDI5ZWJzYkxQaU1KUXVrdU12eUJKM3ozeVRSU1Nrb1lSLVNJd011cHdOT3laQWlSUjhPVVNTNjdtWnluWHJ5NWFZaENtS1RTRGZrcjF1NkZMc2pqZw?oc=5",
+        "observedAt": "2026-12-22T16:00:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-9c1b17eb7e55a680",
         "title": "星光大賞秒變吃瓜局！綜藝天王「1動作」，《現在就出發》男星戀情疑實錘了？ - 造咖",
         "type": "綜藝",
@@ -5908,12 +5919,12 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-540b698e10057129",
-        "title": "混血女星「秘戀圈內人2年」沒認愛！綜藝天王1舉動意外洩戀情 - Yahoo新聞",
+        "id": "weekly-ffb09932b6ad2a24",
+        "title": "混血女星「秘戀圈內人2年」沒認愛！綜藝天王1舉動意外洩戀情 - 娛樂星聞",
         "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQOUhVV012dTl6QVhnU3JYZE9YZ0NQaVdoazZDR3lLZkh3R0V0cHhOYllaRGt0d3BDNk52WDlTRWpRSHZOWVNpMTRHS1pqRTBnLVpBcXlSUVpHdHlobzNlZmg3LXZEZmRTTEZfWi1yZUlJOE52YTRvOWtWdVdZbXVpM2cyNUFpSllNSHBDMWlPR0hCVDM3cTdDalNJVTZnUE03TWJSWEdZMW5HWHBqcGVjUlZ5WmMzdUhSZmdZSUFxM21FSFhEREVTY3UzVU5RMUU2cU8wRjdUX25SbWdmdTZIS2lMdngtSmR2bzRKMXMwbUZiWk9RSkFYaVRETTBGM3hFTm1XSjhyazNyUksyQ2NZemJ6LXotS3lYSVpjX05qcnpVWEJ4VEtPeTFwc0NfbFhieUVTLWlfck90TDY1T05RbDA3VEczTXk3dHRteEM0UzZDak5CQTU1Um4xUkZLamt1bjdVc0MwMGJBQjZ5b2FLdnNCS2QyMHRJenc?oc=5",
-        "observedAt": "2026-12-21T18:13:00+08:00",
+        "source": "娛樂星聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9CVnk3Ulc3SFd0cDFZZmtDdnhNcmdMOS1sU1Z0Y1ppTzRDNEowb0lWQlFTUXNDUTNmQ2lfSkNheFNnOVB4WnpBYTV30gFfQVVfeXFMTkZnTGFlY2R3a1lidlVNOVo4eGd4Uk5ycUxmNndtSFA5SGRuRlcwUFFnOEhMckltLVNiT2pkOFBHZHhQVXdHQzZydzRIVnQ5NmluT25VVmJDYzRBQWUyRlk?oc=5",
+        "observedAt": "2026-12-21T18:08:34+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
