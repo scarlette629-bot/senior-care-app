@@ -6684,16 +6684,16 @@
   "weeklyHot": {
     "weekStart": "2026-12-21",
     "weekEnd": "2026-12-27",
-    "checkedAt": "2026-12-25T13:56:03+08:00",
-    "updatedAt": "2026-12-25T13:56:03+08:00",
-    "lastSuccessfulAt": "2026-12-25T13:56:03+08:00",
+    "checkedAt": "2026-12-26T01:13:59+08:00",
+    "updatedAt": "2026-12-26T01:13:59+08:00",
+    "lastSuccessfulAt": "2026-12-26T01:13:59+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-25T13:56:03+08:00",
-        "itemCount": 0,
+        "checkedAt": "2026-12-26T01:13:59+08:00",
+        "itemCount": 1,
         "provider": "Google News",
         "attempts": [
           {
@@ -6706,8 +6706,8 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-25T13:56:03+08:00",
-        "itemCount": 3,
+        "checkedAt": "2026-12-26T01:13:59+08:00",
+        "itemCount": 4,
         "provider": "Google News",
         "attempts": [
           {
@@ -6720,7 +6720,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-25T13:56:03+08:00",
+        "checkedAt": "2026-12-26T01:13:59+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -6735,6 +6735,39 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
+      {
+        "id": "weekly-46bc83e7dcbdb57f",
+        "title": "謝金燕生日自稱「永遠21歲」！蠟燭洩52歲 當場綜藝摔 - newsdaily.tw",
+        "type": "綜藝",
+        "source": "newsdaily.tw",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pQXdoN1lJTUpXQlMxZUtpSUl0bUE0RW9paVhPalVVYTM3Tk5mdW9vRFMwWk9ubGhUWUkxMkZJVkdzTlZNLUozLTJqUENmZw?oc=5",
+        "observedAt": "2026-12-25T23:39:38+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-ea9d88b5099c2d28",
+        "title": "周渝民《我們的藍調時光》Netflix收視奪冠「這數據」超越張凌赫《逐玉》 陸網讚台劇天花板 - 上報Up Media",
+        "type": "台劇",
+        "source": "上報Up Media",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTGFhS0FPU3BWcEVvZWtRWUlBcWg5YzVGald5SFA4WHVWZmZrR0lnNlZzZE9xMWJJMTc0YVhYSDBxejYyQW10ZHlfaXhMT1RjQ0VPNFdQSzFHT3dheHVSVFlrSFY5TGZwZ0E?oc=5",
+        "observedAt": "2026-12-25T15:23:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-70afc6f586f67648",
+        "title": "2026陸劇推薦60部必追片單！虞書欣《雲初令》、朱珠《此刻的生活》必看，播出平台與劇情整理 - ELLE",
+        "type": "陸劇",
+        "source": "ELLE",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTG5mb2R3RlhqSXBINFFLcTBnNUkzTGY2ZTNSTkpzczFRWjVtbFhBNnFibl8wXy1LaU9YVElPNDhtOTdianh6amIxa1hhZS1sT3VrQzlseW8wblAxUVdyUlFqczVYbjdxc1VHU280ZGpQNHVVQWdVNldyNVpLdnJzZGlNaw?oc=5",
+        "observedAt": "2026-12-24T16:00:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
       {
         "id": "weekly-890b69b5ff2618d1",
         "title": "Netflix青春成長台劇《醫學系在幹嘛？》1/28上線！屁孩高材生日常！中二大學生荒謬日常引爆笑！ - 少女心文室 NEWS ROOM",
@@ -6786,17 +6819,6 @@
         "source": "鏡週刊Mirror Media",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HbUl2SC1OaVFYTTFIay1fVEl2WWdUcTlkakRzNm16ZnZXR1pnN1dYVjNMUlZpbVNNbWxjdkJEZk1TU3pjbXhhX2NpV2Y5WG0tc0thdURmVnVqaXpKN2c?oc=5",
         "observedAt": "2026-12-22T21:27:00+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-2d4b9bca57629b43",
-        "title": "曾说“没想过”再做综艺 贾玲惊喜回归《王牌》第10季 - 娱乐 - 国外娱乐 - 中港台 - Sin Chew",
-        "type": "綜藝",
-        "source": "Sin Chew",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQzRwVlJBdC1UTGQ4OUVUblNsMDlURXktbmlzODFjNmlWNk1zS3YtaV9NUGVuUmhHUjVfS0VpX2IySkJvRy13enc5Zy1IOFNmZzFnUUFFQXJxVWVCLVBodXZNLWhBMDJhUkZMQWpYcFhZOEJsemZxNlpLTVBMWERXb0h2cGs?oc=5",
-        "observedAt": "2026-12-22T19:15:30+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
