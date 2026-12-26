@@ -5698,15 +5698,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-21",
     "weekEnd": "2026-12-27",
-    "checkedAt": "2026-12-26T07:35:47+08:00",
-    "updatedAt": "2026-12-26T07:35:47+08:00",
-    "lastSuccessfulAt": "2026-12-26T07:35:47+08:00",
+    "checkedAt": "2026-12-26T13:48:54+08:00",
+    "updatedAt": "2026-12-26T13:48:54+08:00",
+    "lastSuccessfulAt": "2026-12-26T13:48:54+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-26T07:35:47+08:00",
+        "checkedAt": "2026-12-26T13:48:54+08:00",
         "itemCount": 1,
         "provider": "Google News",
         "attempts": [
@@ -5720,7 +5720,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-26T07:35:47+08:00",
+        "checkedAt": "2026-12-26T13:48:54+08:00",
         "itemCount": 4,
         "provider": "Google News",
         "attempts": [
@@ -5734,7 +5734,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-26T07:35:47+08:00",
+        "checkedAt": "2026-12-26T13:48:54+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5749,17 +5749,6 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
-      {
-        "id": "weekly-2701ed78fe7a8285",
-        "title": "謝金燕生日插21歲蠟燭！見蛋糕「真實數字」秒變臉尖叫 綜藝摔出鏡頭外 - Yahoo新聞",
-        "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNR2Y1Q1E3dzJXdWRRVHVsVkJ1bVhFUjlULWVCOHB4a2xLOGFQNTJrTGRqRUM1RmlKeTBzbThkck92QUtrcl95bXIweXduSG1BYnZrQVhBR1dVT2l6RFR4ZXJBcEFzdDNsQlp3c2tDekVib25KUTFnTE14cW53UUwxNWw2SWlkMlhWN2l5d2lmZTVTUjZ0dGRndXlGcEhMcWdrU3dvZDlpVF9LNDRUbERONE10WXhuOFpPNkhQelZ0cVNDSmkwUDZOVlNic2ZydDNYYzhmVWlxR0h4eUhERVJqWTloRUY0NzZWMUI1VDRoVndKYVMzTzlrb3R6RTNUM011UjJHd3o5LXE3S2N4TWFlX05LcmxnYS1CQlBjVXc0VHljTTNqZVBoVGx2M3pybVBzSDNWVHJaZ2tvUWNkSWt1cmltUEptU0xOb0NNNkZnZDVRVVFucWJLdDhxZndlcGZhOC1udmgzTlhfMGdJZjRKSGJCTy1oN1V1dDkzVDlRUXZfeFhVSHgxTjBTeXo0NzNPU2V0T2NyR0RHQjNmNTdDcVlXTzltLTRWcFRZ?oc=5",
-        "observedAt": "2026-12-26T05:50:40+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
       {
         "id": "weekly-ea9d88b5099c2d28",
         "title": "周渝民《我們的藍調時光》Netflix收視奪冠「這數據」超越張凌赫《逐玉》 陸網讚台劇天花板 - 上報Up Media",
@@ -5805,11 +5794,11 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-5a0c6e18d0449c10",
-        "title": "英語學習 App 「Epop」攜手「綜藝天后」小S 在台推出首波品牌廣告 - 商傳媒 - SUN MEDIA",
+        "id": "weekly-6c38b8d8d1b9b2ab",
+        "title": "英語學習 App 「Epop」攜手「綜藝天后」小S 在台推出首波品牌廣告 - 品傳媒",
         "type": "綜藝",
-        "source": "商傳媒 - SUN MEDIA",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOOVhsZEF3ZVVvSVJxcEVtRjdXeUROaWlHWFdTdGtvS1laWFVJdGI3eS1ZbE8zbUVjdmhtUjBaNGhuVnRSTm02TjZuX2FuYVZqMG1KVGNYUXZPSlJhS1FBQ3J3SW1tQmc1MWlWd0NlZnYyYVNWbFR6bDRReTZHNnM1MS1kNHRzcVBMOGpNT3FULXhYY0VoZFp5VjVseDBWTUZDbTFVYTZxRWZYZEYwZktscDY3VFlqQUZ2dFhLRzhRbjJ5NzFFNXVwYWVZQ2Jlc0Z3YzNicURVRTY4RnJhUnhZMkwtWlBrNUZoaUhpUVRSV001VTBtTXBuTzhaYU5jbE44NDhZcmxRQ1h4YlpSYmlwOWltWDNQYzNvYW5VLVNldnhfSmp6NHdWWGVQdEVVenlFbEEycTlqWl84MTFkUEcxX2hlXzdRd05ZUXpiT2I1d2gzRFlGbThqNUdOcFpQckFMNVZ5WjRPZ1RHZ21fMFJlTU5qTmcyWFdxT3l1MjFIcGlkajFUdlpsMXN6S2pQUXd0U09UbVN5bjFlTW9rT3ZYTFE3ODA1NTVCSkE?oc=5",
+        "source": "品傳媒",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmLTlqTHRVT1hiclJVSVBoMXB1ei1fZDRCZU9UdjZ4dW9mVlN3cVNoQndWUU9MdGpoa2ZWX3hMS1VicTBrTGZ1MmZjUU5ONlk?oc=5",
         "observedAt": "2026-12-23T11:28:06+08:00",
         "isWeiboMention": false,
         "verified": false,
@@ -5833,6 +5822,17 @@
         "source": "娛樂星聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAyV21VRlF0WlVPSGhOa3QtQkVMbTRFa2JxNkZMdDVmbGlEQ1NFdzJPZnpPZHVOQmxyRTNFd2Y0MFlIbTlEM0hIaVhR0gFfQVVfeXFMT1hkVXkyYWtVMHNEQzZibVBxeGZzQ0g2OGZYalFKOXJvVUJWbGlXbk4xaF9yNF9CRm5sLVB6V0s0RjJlUC16SmI5dWJyaWhaT1poMGtXLTNfSWE0WXpGUG8?oc=5",
         "observedAt": "2026-12-22T21:28:29+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-2d4b9bca57629b43",
+        "title": "曾说“没想过”再做综艺 贾玲惊喜回归《王牌》第10季 - 娱乐 - 国外娱乐 - 中港台 - Sin Chew",
+        "type": "綜藝",
+        "source": "Sin Chew",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQzRwVlJBdC1UTGQ4OUVUblNsMDlURXktbmlzODFjNmlWNk1zS3YtaV9NUGVuUmhHUjVfS0VpX2IySkJvRy13enc5Zy1IOFNmZzFnUUFFQXJxVWVCLVBodXZNLWhBMDJhUkZMQWpYcFhZOEJsemZxNlpLTVBMWERXb0h2cGs?oc=5",
+        "observedAt": "2026-12-22T19:15:30+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
