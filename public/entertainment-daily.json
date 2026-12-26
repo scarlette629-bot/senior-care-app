@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.04",
-  "updatedAt": "2026-12-26T08:32:44+08:00",
+  "updatedAt": "2026-12-26T10:23:49+08:00",
   "categories": {
     "陸劇": [
       {
@@ -112,22 +112,22 @@
         "source": "TVBS新聞"
       },
       {
-        "title": "OTT 列強入侵：中國視頻網登台之騰訊 WeTv 也來了，真正剉咧等是誰？ - 立報傳媒",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqS1ktNzFlaF9BZ1FVY1R4TGlScXpqbk1jeng0UGJpaFZ3X09jTm1jSmJ0YU1YdGpZQ2ZEd3ZfUkZ6LVpaQTBKZ9IBSEFVX3lxTFBqS1ktNzFlaF9BZ1FVY1R4TGlScXpqbk1jeng0UGJpaFZ3X09jTm1jSmJ0YU1YdGpZQ2ZEd3ZfUkZ6LVpaQTBKZw?oc=5",
-        "published": "Mon, 20 May 2019 07:00:00 GMT",
-        "source": "立報傳媒"
-      },
-      {
-        "title": "紅果短劇到底在紅什麼？一堆人看到天亮 連Netflix都退訂了 | 戲劇 | 娛樂 - NOWnews今日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sLW05ZGl5SWVVY3llRXdYejFVZk00cWpDeUdEVW55S3E1WTFNYi1JY09lanl2Z1lWaDhNYXo5SzRlX2Y0TUhYdmZwcGE?oc=5",
-        "published": "Tue, 20 Oct 2026 07:00:00 GMT",
-        "source": "NOWnews今日新聞"
-      },
-      {
         "title": "全球掀起燒腦綜藝狂潮！《魔鬼的計謀》不夠看？中韓推理綜藝5大熱門節目榜單| 生活娛樂 - udn 女子漾",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kbTZCeTg1V2JVZTNhSzFwMjdTdmRvaldNTDk5TDdydnQ1dERESnRnTUtLVDdRMXVpTXVaVzVlbXZUbFU1U3loVTBlZVhWZFBPOXJDOGtCYUttV3hrc0ktaGhRMk8yelVweV9TMkZDMVpBelY3SVRodkxaUDJKZw?oc=5",
         "published": "Tue, 10 Jun 2025 07:03:46 GMT",
         "source": "udn 女子漾"
+      },
+      {
+        "title": "大陸短劇APP登榜雙平台榜首，台灣網友直呼“太上頭” - www.hkcna.hk",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54LXJhX0VhSzRBZVlDVHluZ1M3NlRhT09xOXBQTEhUcEt5eHQtMi1Bd0w5eDN6T3VKWnpmR0R0MkZXdTA5UjV2UmxQeXJfMWNMSzdadldqRHNsbEtrLXVueWQxSGVGVFVVaFg3MVdwbw?oc=5",
+        "published": "Wed, 21 Oct 2026 07:00:00 GMT",
+        "source": "www.hkcna.hk"
+      },
+      {
+        "title": "OTT 列強入侵：中國視頻網登台之騰訊 WeTv 也來了，真正剉咧等是誰？ - 立報傳媒",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqS1ktNzFlaF9BZ1FVY1R4TGlScXpqbk1jeng0UGJpaFZ3X09jTm1jSmJ0YU1YdGpZQ2ZEd3ZfUkZ6LVpaQTBKZ9IBSEFVX3lxTFBqS1ktNzFlaF9BZ1FVY1R4TGlScXpqbk1jeng0UGJpaFZ3X09jTm1jSmJ0YU1YdGpZQ2ZEd3ZfUkZ6LVpaQTBKZw?oc=5",
+        "published": "Mon, 20 May 2019 07:00:00 GMT",
+        "source": "立報傳媒"
       }
     ],
     "日劇": [
@@ -1900,50 +1900,6 @@
       "verificationStale": true
     },
     {
-      "id": "netflix-auto-80176931",
-      "title": "拜託冰箱",
-      "type": "綜藝",
-      "platform": "Netflix",
-      "cast": "金成柱、安貞桓",
-      "description": "韓國頂尖主廚正面交鋒，利用在明星來賓的冰箱中找到的食材，即興創造出各種菜色。",
-      "source": "Netflix 台灣官方作品頁（自動核對）",
-      "url": "https://www.netflix.com/tw/title/80176931",
-      "verified": true,
-      "verifiedAt": "2026-12-19T09:18:33+08:00",
-      "autoDiscovered": true,
-      "releasePrecision": "year",
-      "releaseWindow": "2026 年作品；確切上架日未核實",
-      "releaseStatus": "catalogue-listed",
-      "releaseSourceUrl": "https://www.netflix.com/tw/title/80176931",
-      "catalogueYear": 2026,
-      "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
-      "platformAvailabilityVerified": false,
-      "firstSeenAt": "2026-12-19T09:18:33+08:00",
-      "verificationStale": true
-    },
-    {
-      "id": "netflix-auto-82010399",
-      "title": "加州陽光少女",
-      "type": "歐美劇",
-      "platform": "Netflix",
-      "cast": "阿爾瑪馬利安、Erin Rose Park、伊莎貝拉福勒、迪倫凱特、卡爾托倫蒂諾",
-      "description": "積極進取的奧莉維亞突然從紐約市搬到加州，也轉學進山谷高中，認識了網紅萊莉和愛馬的泰勒，讓她的高一生活掀起波瀾。",
-      "source": "Netflix 台灣官方作品頁（自動核對）",
-      "url": "https://www.netflix.com/tw/title/82010399",
-      "verified": true,
-      "verifiedAt": "2026-12-19T09:18:33+08:00",
-      "autoDiscovered": true,
-      "releasePrecision": "year",
-      "releaseWindow": "2026 年作品；確切上架日未核實",
-      "releaseStatus": "catalogue-listed",
-      "releaseSourceUrl": "https://www.netflix.com/tw/title/82010399",
-      "catalogueYear": 2026,
-      "availabilityNote": "Netflix 台灣官方公開片庫列出；實際可播放情況請開啟平台確認",
-      "platformAvailabilityVerified": false,
-      "firstSeenAt": "2026-12-16T03:32:10+08:00",
-      "verificationStale": true
-    },
-    {
       "id": "mango-auto-822501",
       "title": "你好，星期六 2026",
       "type": "綜藝",
@@ -3455,7 +3411,7 @@
   "cpblDataMode": "official",
   "cpblValidUntil": "2026-12-26T09:44:14+08:00",
   "chinaDramaNewTitles": {
-    "checkedAt": "2026-12-26T07:35+08:00",
+    "checkedAt": "2026-12-26T10:23+08:00",
     "items": [
       {
         "title": "逐玉",
@@ -3546,7 +3502,7 @@
         "headline": "陸劇《雲初令》改編有多大？劇版與小說5大差異一次看，虞書欣首集陷死亡循環，男主角戲份增加藏關鍵伏筆 - ELLE"
       }
     ],
-    "lastSuccessfulAt": "2026-12-26T07:35+08:00",
+    "lastSuccessfulAt": "2026-12-26T10:23+08:00",
     "status": "success",
     "sources": [
       {
@@ -3590,7 +3546,7 @@
         "status": "success"
       }
     ],
-    "freshCount": 10,
+    "freshCount": 9,
     "method": "最近14天新聞提及的劇名，待官方核實後才能視為已開播"
   },
   "seriesDiscovery": {
@@ -5941,7 +5897,7 @@
   "weeklyStreaming": {
     "weekStart": "2026-12-21",
     "weekEnd": "2026-12-27",
-    "updatedAt": "2026-12-26T07:35+08:00",
+    "updatedAt": "2026-12-26T10:23+08:00",
     "market": "台灣關注的三大串流平台",
     "method": "官方新公告或本週新上架優先；其餘為當週相關消息，不宣稱平台排行",
     "items": [
@@ -6004,9 +5960,9 @@
     ]
   },
   "date": "2026-12-26",
-  "playlistCheckedAt": "2026-12-26T07:35+08:00",
+  "playlistCheckedAt": "2026-12-26T10:23+08:00",
   "categoriesHealth": {
-    "checkedAt": "2026-12-26T07:35+08:00",
+    "checkedAt": "2026-12-26T10:23+08:00",
     "status": "success",
     "sources": [
       {
