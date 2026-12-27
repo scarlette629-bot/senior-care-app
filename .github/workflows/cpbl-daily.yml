@@ -24,12 +24,27 @@ jobs:
         run: python scripts/cpbl.py
       - name: Publish refreshed schedule
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/entertainment-daily.json
-          git diff --cached --quiet || git commit -m "data: refresh official CPBL schedule"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          # entertainment-daily.json is also rewritten by other workflows (news, series,
+          # China drama). Keep only the CPBL fields, then re-apply them on the newest main
+          # so a concurrent push can never leave this job stuck in a rebase conflict.
+          keys="cpblGames cpblLastAttemptAt cpblAsOfDate cpblLastSuccessAt cpblSyncError cpblDataMode cpblValidUntil"
+          snapshot="$RUNNER_TEMP/cpbl-state.json"
+          python -c 'import json,sys;from pathlib import Path;f=json.loads(Path("public/entertainment-daily.json").read_text());Path(sys.argv[1]).write_text(json.dumps({k:f[k] for k in sys.argv[2:] if k in f},ensure_ascii=False))' "$snapshot" $keys
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git reset --hard FETCH_HEAD
+            python -c 'import json,sys;from pathlib import Path;p=Path("public/entertainment-daily.json");f=json.loads(p.read_text());f.update(json.loads(Path(sys.argv[1]).read_text()));p.write_text(json.dumps(f,ensure_ascii=False,indent=2)+"\\n")' "$snapshot"
+            git add public/entertainment-daily.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "data: refresh official CPBL schedule"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 5))
+          done
+          echo "::error::Could not publish CPBL schedule after 4 concurrent-update retries"
+          exit 1
       - name: Report source failure after publishing safe state
         if: steps.fetch.outcome == 'failure'
         run: exit 1
