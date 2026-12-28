@@ -5610,15 +5610,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-28",
     "weekEnd": "2027-01-03",
-    "checkedAt": "2026-12-28T14:20:28+08:00",
-    "updatedAt": "2026-12-28T14:20:28+08:00",
-    "lastSuccessfulAt": "2026-12-28T14:20:28+08:00",
+    "checkedAt": "2026-12-29T04:48:09+08:00",
+    "updatedAt": "2026-12-29T04:48:09+08:00",
+    "lastSuccessfulAt": "2026-12-29T04:48:09+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-28T14:20:28+08:00",
+        "checkedAt": "2026-12-29T04:48:09+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5632,7 +5632,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-28T14:20:28+08:00",
+        "checkedAt": "2026-12-29T04:48:09+08:00",
         "itemCount": 1,
         "provider": "Google News",
         "attempts": [
@@ -5646,8 +5646,8 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-28T14:20:28+08:00",
-        "itemCount": 0,
+        "checkedAt": "2026-12-29T04:48:09+08:00",
+        "itemCount": 4,
         "provider": "Google News",
         "attempts": [
           {
@@ -5661,6 +5661,50 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
+      {
+        "id": "weekly-2e0b66fcb2b4a80b",
+        "title": "才喊不屑賺中國錢！游詩璟微博被挖出 還高喊：希望大家沒忘記我 | 綜藝 | 娛樂 - NOWnews今日新聞",
+        "type": "綜藝",
+        "source": "NOWnews今日新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKUDRfZ2pEbk1DOUVMRldwaTdpVm9pXzRHUXloRzhZSHpuT2FmR1FEdWVMTFRyRl9rOTJPMUNFbDRnRWRFRWVoMzZ4RE0?oc=5",
+        "observedAt": "2026-12-28T17:54:23+08:00",
+        "isWeiboMention": true,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-84a32be4a46aff13",
+        "title": "林玉書是誰？《全明星》走紅卻爆隊內排擠 昔認團體生活比運動難 | 綜藝 | 娛樂 - NOWnews今日新聞",
+        "type": "綜藝",
+        "source": "NOWnews今日新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92ZDNhYS1Gclgtdzl0V0VQWmZlM3pzOWVQVG1zX0JOLWMwQXA1UmFsaGFTSW9KOUlyX1ZkRkpvSHVmTXQ1N3Z4N3E1TVo?oc=5",
+        "observedAt": "2026-12-28T20:00:51+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-a45a52da1d42a8b8",
+        "title": "「綜藝玩很大」喜迎12週年 (圖) - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZy1TVzQ3Qlk4aEx0QnBxSkQxUnVBTFJZR3RWQW1hZE5lLW1meGJhSTdDUlBjcUg2VjFtcXdPckNnYmp5Z2RVRzYyZVRiYnlSUU9FNUdmSEdwZVROUTl4alZaTUZicjFwa3c5Tmc5OWFGMF9QZktRUUdSYzctVmZvUFU4RXBoQ2pNV2FWbEdjYVE5LUhBbEdGSXo1UFVnQi1lR2hzSEdvRnVlS2FEZDgtT19GejIxWlBEcHFUTlByeEo5d2Vvc1B6emMtaTZ3QXlo?oc=5",
+        "observedAt": "2026-12-28T19:07:45+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-212eeceb9c0338ff",
+        "title": "自由時報娛樂頻道. . 小鬼竟然把道具搬回家練習\n#綜藝玩很大 #吳宗憲 #KID - Facebook",
+        "type": "綜藝",
+        "source": "Facebook",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOOE9YRUtMWG9wS1NpUmtkemNkQ0JOc2tZSXRNbmFQOFNYb0h5SkRNOHpadWVjckVFT3o0UXJsa3FMNm96RFRfdlNBNFJDdEtjVkVDQjJZN2VFREtqVzh2X3ZUa1lPdGRWblpKV2QycEpRaFRuakY2WktpSXRLczBmQ0ZkTTI2aUhXem1QUzMwczdLYml2T3BrdVl5VUw4ZUJzWlJiT0hMc1p5YUFpUkFDQXNWVHZka3VaX0dvS25DX2lsaHl5MEpxbU0ySHBQWTV6bjFzNEZNZ2dJTUg5Ty1ITnMtYkR1OXVFcWFYZzhJQWFiLVlGZTh5cEhLcTRMWE03UGNiZ2RoanlaWnlpdGlaZWxBY0F1UjNZU0dmRlRfTTFueVlxWmJPM1U3Mm5MbUhwTDVxNkFpYkRfdmU1WWVuTDlsa2J2bmk3Q0JTdVRCbWFRVTdDNlBwbWU5UmFuWldRUnU3bjNR?oc=5",
+        "observedAt": "2026-12-28T16:48:20+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
       {
         "id": "weekly-ced990afb28cd1f6",
         "title": "年度壓軸！盤點冬季熱播4大台劇，周渝民《我們的藍調時光》笑淚交織、李國毅《微醺大飯店1980s》華麗復古！ - udn 女子漾",
