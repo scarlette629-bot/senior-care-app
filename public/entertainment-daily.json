@@ -5527,15 +5527,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-28",
     "weekEnd": "2027-01-03",
-    "checkedAt": "2026-12-28T07:19:39+08:00",
-    "updatedAt": "2026-12-28T07:19:39+08:00",
-    "lastSuccessfulAt": "2026-12-28T07:19:39+08:00",
+    "checkedAt": "2026-12-28T14:20:28+08:00",
+    "updatedAt": "2026-12-28T14:20:28+08:00",
+    "lastSuccessfulAt": "2026-12-28T14:20:28+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-28T07:19:39+08:00",
+        "checkedAt": "2026-12-28T14:20:28+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5549,8 +5549,8 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-28T07:19:39+08:00",
-        "itemCount": 0,
+        "checkedAt": "2026-12-28T14:20:28+08:00",
+        "itemCount": 1,
         "provider": "Google News",
         "attempts": [
           {
@@ -5563,7 +5563,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-28T07:19:39+08:00",
+        "checkedAt": "2026-12-28T14:20:28+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5577,7 +5577,19 @@
     ],
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
-    "items": []
+    "items": [
+      {
+        "id": "weekly-ced990afb28cd1f6",
+        "title": "年度壓軸！盤點冬季熱播4大台劇，周渝民《我們的藍調時光》笑淚交織、李國毅《微醺大飯店1980s》華麗復古！ - udn 女子漾",
+        "type": "台劇",
+        "source": "udn 女子漾",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YdmUwR0wtLU5YbVdBTC1qMFVoZkFUdGkzVkUxa1NtQmFkcHJtMkhsdV9qU1VsNTNROXRmT3MzSlJOSURKd1NOZXprd0YtbU92Y29kcmhlc2F1TzByM0dDZ2lB0gFiQVVfeXFMTVh2ZTBHTC0tTlhtV0FMLWowVWhmQVR0aTNWRTFrU21CYWRwcm0ySGx1X2pTVWw1M1E5dGZPczNKUk5JREp3U05lemt3Ri1tT3Zjb2RyaGVzYXVPMHIzR0NnaUE?oc=5",
+        "observedAt": "2026-12-28T11:02:38+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      }
+    ]
   },
   "weeklyStreaming": {
     "weekStart": "2026-12-28",
