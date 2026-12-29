@@ -6073,15 +6073,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-28",
     "weekEnd": "2027-01-03",
-    "checkedAt": "2026-12-29T15:00:20+08:00",
-    "updatedAt": "2026-12-29T15:00:20+08:00",
-    "lastSuccessfulAt": "2026-12-29T15:00:20+08:00",
+    "checkedAt": "2026-12-30T01:57:33+08:00",
+    "updatedAt": "2026-12-30T01:57:33+08:00",
+    "lastSuccessfulAt": "2026-12-30T01:57:33+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-29T15:00:20+08:00",
+        "checkedAt": "2026-12-30T01:57:33+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -6095,8 +6095,8 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-29T15:00:20+08:00",
-        "itemCount": 1,
+        "checkedAt": "2026-12-30T01:57:33+08:00",
+        "itemCount": 2,
         "provider": "Google News",
         "attempts": [
           {
@@ -6109,7 +6109,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-29T15:00:20+08:00",
+        "checkedAt": "2026-12-30T01:57:33+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -6136,23 +6136,34 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
+        "id": "weekly-ef10959e12c5e1cb",
+        "title": "《新任教練Kim Yeon-koung2》奪2026 MBC演藝大賞年度綜藝節目獎 - 스타뉴스",
+        "type": "綜藝",
+        "source": "스타뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVF3QV9aalpyWVAyU0x5Zk0wQnpLUHhPM0dmT3BoLXN5VjFKUW9hcm4yUF84UGd1dnB6djFrVnlBdEZDZXYxWVhReHJidU5QN1hYUmVfQTE4Yk1TU016RF9MSVFrVG9uLWlrcC1VZWRBWWtJYzNfeGRCdUwwY2sxOVJTVGVfcHhRR0RF?oc=5",
+        "observedAt": "2026-12-30T00:59:59+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-9c9fb83c792ead3c",
+        "title": "Netflix台劇《重生密碼》評價+劇情5討論+結局(全15集)：你確定我是沈素英嗎？ - NETFLIX追劇筆記本",
+        "type": "台劇",
+        "source": "NETFLIX追劇筆記本",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nbnFMemc0MjFwYWhqZFF2dmhGQUtTOUgxWlJjZE1ubWVaSTBkMGhPTnJKZWxCUG9idjkwcGVEZnZrQTNLaVZwLXZnY0Z3d005OXdEc3ZmOFFzOHdUQUNhWA?oc=5",
+        "observedAt": "2026-12-30T00:06:09+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-438b114c99540e2f",
         "title": "AI 生成的綜藝節目正在中國流行起來 - Business Insider Taiwan",
         "type": "綜藝",
         "source": "Business Insider Taiwan",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBubGRfNjg4WXZ3ajhYOWUzWWVadlluQzBybUgwVVdqdG1nUHloc2oxUjdYaC1ESlgyN2lmcjYwdTUyUVdDbHY3dnFsM216WEprQy13aDdtbw?oc=5",
         "observedAt": "2026-12-29T13:01:01+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-d6b07cff918bb6e0",
-        "title": "Viu 年末節目｜好搭檔 2 收視 20.1%、Just Makeup 2 冠軍及鄉村戀曲 - KONGGOK",
-        "type": "綜藝",
-        "source": "KONGGOK",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjlZd3RWYjctTEFrZ3BlTy1Vcjl1ekNVcGhCajJKQWF5dFhOcW1jWng4SHd6ZlpROFBMeU9kMzdjLWJGSjhfRm5kTVRTMlVRTzM5VTRtMTFpODk2TDQ4UWFhdnlEOFhaSnJBYnZKOG1ISldYTzhoNEpBREFQMW9rUVNxa3Q?oc=5",
-        "observedAt": "2026-12-29T10:43:14+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
