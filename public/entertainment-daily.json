@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.04",
-  "updatedAt": "2026-12-29T11:14:19+08:00",
+  "updatedAt": "2026-12-29T12:14:26+08:00",
   "categories": {
     "陸劇": [
       {
@@ -184,7 +184,7 @@
       {
         "title": "2026美劇必看片單推薦！預告＆開播日期＆播出平台一次看，放假追劇靠這篇 - Marie Claire 美麗佳人",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yTXpZYXNXVlBjRVl2cm5vcVB2SmJvcGI5aFlaZ09jamdwYVFjblVUSlFmeDJRZlA0ekh5elUwUk1lWWphelktVFJMSDN1S1ZHT1JkNE1ZUzdfeEgtZ1NicXZ1ZjlMRUZ6?oc=5",
-        "published": "Thu, 01 Jan 1970 00:00:00 GMT",
+        "published": "Tue, 05 May 2026 07:00:00 GMT",
         "source": "Marie Claire 美麗佳人"
       },
       {
@@ -3370,11 +3370,19 @@
   "cpblDataMode": "official",
   "cpblValidUntil": "2026-12-29T11:58:03+08:00",
   "chinaDramaNewTitles": {
-    "checkedAt": "2026-12-29T10:37+08:00",
+    "checkedAt": "2026-12-29T12:14+08:00",
     "items": [
       {
+        "title": "紫色大麗花",
+        "publishedAt": "2026-12-29T11:03+08:00",
+        "source": "上報Up Media",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11Slh2QjJqcHlJUDNiaUYxQXF2QUtRdk5DZUFvSXBRblRoakNBWV9aZ0ZxbGNMd0JUYnM0UUFlY0E3QmdSb0tGNy1JM1BRVFl0cWw3QVhrbXZTQ2d2aE9WT1l0SUpXNUROUWc?oc=5",
+        "status": "新聞提及（尚未核實正式開播）",
+        "headline": "【1月份陸劇搶先看】《紫色大麗花》陳靖可新劇熱戀陳都靈 同檔對決趙露思、章若楠新作 - 上報Up Media"
+      },
+      {
         "title": "十日終焉",
-        "publishedAt": "2026-12-28T18:22+08:00",
+        "publishedAt": "2026-12-28T18:43+08:00",
         "source": "UHK 港生活",
         "sourceUrl": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQTENPekpidjZMRXljX2RqOExvY3p0Qjc2M3VfUlBxRXZGYTN0aElaaTV1TVpiQm9wcVE2ZlNNUmxuM09WZ3UzT3NpZVQtVmNtWGw4Q2hzZFV5WFFHNFBZYjdIY2FVaURZd1JmbzRPU2ZpemZ3dldsVXdGNjdMRFB4U3RVakJ5UWdZS0hmVnY1cUE2OVRzUzNCNGMySlp3MTNkNzFRLXJJelBoLVBtRGRQQk03eFpYZGg5ZlJ1M2tWeEhUUVdSYnhpOVRzeDU3U0lDbHpuWkJFdS0yM1BpY3J2OEk3X1FxTVhZOTB5UFdCdnhCbzZBb2NVd3dJRVREaDE2aHZyd3Zkb2JaR0xsTVBHeUFtcThRcS03MWkwSkhXTXo?oc=5",
         "status": "新聞提及（尚未核實正式開播）",
@@ -3445,14 +3453,6 @@
         "headline": "陸劇《家在澳門》12 月 15 日愛奇藝開播｜吳宣儀、趙志偉主演，老街「四小福」在大灣區各自追夢的 28 集青春故事 - Cyber Revue"
       },
       {
-        "title": "紫色大麗花",
-        "publishedAt": "2026-12-21T14:39+08:00",
-        "source": "Cyber Revue",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xYUI2TDdmdWRJNXJPV2c2aVh5VlRaRG9RV2llYktKYUJ2R1IycXY2X1BDbDUxQ3lQVjByN2tjdlYtSUd0ajN0QTUzaXdJLWpEUXJDTUNQUHJGdw?oc=5",
-        "status": "新聞提及（尚未核實正式開播）",
-        "headline": "陸劇《紫色大麗花》12 月 24 日優酷上線｜賈靜雯、陳靖可上演年下禁忌戀，12 集都市情感劇從謊言走向救贖 - Cyber Revue"
-      },
-      {
         "title": "心訴",
         "publishedAt": "2026-12-18T22:19+08:00",
         "source": "singtao.ca",
@@ -3477,8 +3477,8 @@
         "headline": "陸劇《雲初令》改編有多大？劇版與小說5大差異一次看，虞書欣首集陷死亡循環，男主角戲份增加藏關鍵伏筆 - ELLE"
       }
     ],
-    "lastSuccessfulAt": "2026-12-29T04:52+08:00",
-    "status": "partial",
+    "lastSuccessfulAt": "2026-12-29T12:14+08:00",
+    "status": "success",
     "sources": [
       {
         "query": "愛奇藝 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
@@ -3490,8 +3490,7 @@
       },
       {
         "query": "騰訊視頻 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "success"
       },
       {
         "query": "優酷 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
@@ -3522,7 +3521,7 @@
         "status": "success"
       }
     ],
-    "freshCount": 11,
+    "freshCount": 12,
     "method": "最近14天新聞提及的劇名，待官方核實後才能視為已開播"
   },
   "seriesDiscovery": {
@@ -5694,15 +5693,30 @@
   "weeklyStreaming": {
     "weekStart": "2026-12-28",
     "weekEnd": "2027-01-03",
-    "updatedAt": "2026-12-29T10:37+08:00",
+    "updatedAt": "2026-12-29T12:14+08:00",
     "market": "台灣關注的三大串流平台",
     "method": "官方新公告或本週新上架優先；其餘為當週相關消息，不宣稱平台排行",
-    "items": []
+    "items": [
+      {
+        "id": "rss-韓劇-0-20261229",
+        "title": "【韓劇週榜】張娜拉《好搭檔2》衝上17.5%霸氣奪冠！新劇《重返你的球場》登場 | 太報 - LINE TODAY",
+        "type": "韓劇",
+        "interests": [
+          "韓劇"
+        ],
+        "platform": "HBO Max",
+        "eventAt": "2026-12-29T11:15+08:00",
+        "eventLabel": "本週媒體消息（非官方熱度榜）",
+        "source": "LINE TODAY",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12MFI2Z2cyY1VTZkxxVWMyTm5KdVRPak1hNEprRDR5NWJqaXVfYUVyWkZONUg3ZVVValZoTklCbmJURTFjNGkzcm9kUTFFdUlWaklQVVJR?oc=5",
+        "evidenceType": "本週新聞"
+      }
+    ]
   },
   "date": "2026-12-29",
-  "playlistCheckedAt": "2026-12-29T10:37+08:00",
+  "playlistCheckedAt": "2026-12-29T12:14+08:00",
   "categoriesHealth": {
-    "checkedAt": "2026-12-29T10:37+08:00",
+    "checkedAt": "2026-12-29T12:14+08:00",
     "status": "success",
     "sources": [
       {
