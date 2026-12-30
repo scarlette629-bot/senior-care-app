@@ -5756,15 +5756,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-28",
     "weekEnd": "2027-01-03",
-    "checkedAt": "2026-12-30T14:16:08+08:00",
-    "updatedAt": "2026-12-30T14:16:08+08:00",
-    "lastSuccessfulAt": "2026-12-30T14:16:08+08:00",
+    "checkedAt": "2026-12-31T01:39:49+08:00",
+    "updatedAt": "2026-12-31T01:39:49+08:00",
+    "lastSuccessfulAt": "2026-12-31T01:39:49+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-30T14:16:08+08:00",
+        "checkedAt": "2026-12-31T01:39:49+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -5778,7 +5778,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-30T14:16:08+08:00",
+        "checkedAt": "2026-12-31T01:39:49+08:00",
         "itemCount": 2,
         "provider": "Google News",
         "attempts": [
@@ -5792,7 +5792,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-30T14:16:08+08:00",
+        "checkedAt": "2026-12-31T01:39:49+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -5808,13 +5808,13 @@
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
       {
-        "id": "weekly-2e0b66fcb2b4a80b",
-        "title": "才喊不屑賺中國錢！游詩璟微博被挖出 還高喊：希望大家沒忘記我 | 綜藝 | 娛樂 - NOWnews今日新聞",
+        "id": "weekly-8a500adc81c70e67",
+        "title": "金軟景首奪「MBC演藝大賞」力壓劉在石 節目《新人導演金軟景2》狂擸4獎 - singtao.ca",
         "type": "綜藝",
-        "source": "NOWnews今日新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKUDRfZ2pEbk1DOUVMRldwaTdpVm9pXzRHUXloRzhZSHpuT2FmR1FEdWVMTFRyRl9rOTJPMUNFbDRnRWRFRWVoMzZ4RE0?oc=5",
-        "observedAt": "2026-12-28T17:54:23+08:00",
-        "isWeiboMention": true,
+        "source": "singtao.ca",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMizANBVV95cUxQRXhZWE1NWmlvdmtQeWxnRnNKcHZSNUJ4UjV2STEwamNrNXBkYlFON200R0d6dVRNY0tmSXNraDBCNHRmVUFORDBzXzJXOWVYV3pZMTYwV0UyUWlaUVVtcElFMk1fOVZZT3JvME9pZURrZTkxMlI1aWF2U0s5aVU1UXFRbjVjekYyOWM0WGJPcTNObFRJUUFjaWFZMnVHbm5rN01xQkJkTGhDVlBFMjlVSm9QSndMMXJOckN1bnhRRmVJVjROUTBCVFJPT0pxQlZxQ1ctMTRRRFV4c2NDV2xCenlNNVhZNWdPYllGMDRGS0xGYllESkdRQjJMU1FySkpKQk9ZOUtOOW9QSlFpa20ybENNTk1Pbk1zR0QzN1F1NEFiakowWTh2b0ZtUkFDa3Jfb2tCYTZyZFNYWVhBS01QRXJxUnR2TkZSQ0h3MEUtakMxa3dzQUJCRFlIVnZOdnJvcU1WUDJScEU4ODZ3UjBFUjdhUmhwVld5Vng3bW52VHVGNkRzaWhDY3lyWVhKb0c4MkhpSDR1bC1XWGlDSllxYzYwa2s5T2RJbUphVUgycXpLU0xhSmt3OVhqWEpReEVCX2dUcmhvcHlXUVdr0gGKAUFVX3lxTFAzREx4alRMeFRRQldJb3lCUURyWGNrWnA3MFVza1k2b0tJcEdxeUh3UDVxRnpoSER0SE5WbG8zWUpJcFZqQ3lxQ1paWHg5YlBBNHFLOGxMWGVXODJDRlpkZVJiRGpqcDVRWDdtV1M5SEJuNkQ4bVhRWXNrS0lOLWJ2RlJwRG9NR3lZdw?oc=5",
+        "observedAt": "2026-12-30T17:45:25+08:00",
+        "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
@@ -5841,6 +5841,17 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
+        "id": "weekly-d056dd0f7a923974",
+        "title": "尷尬了！《綜藝大集合》男星玩遊戲「褲子破大洞」 臀部大走光全被拍 - Yahoo新聞",
+        "type": "綜藝",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMikANBVV95cUxNeU5BeU5SeUxRVnNmRHlFTVM4YklrbE1WUTZkaVduY1NWRjNqbUFuU2t6Z3JuTTJfNlVBSG5wVDc1QUJwUTJNbFdFaDItQVZDV0V1X2FVczN3VGNjOFlvUHZtSF9TTVlTbUVzSVc3X0ZMV1RVYUE4ME9KdzlwQkYzdnN4RXJiVTNTVDVRTVZwVm1uV3VwbU5KMk1hRHF4SlhDVFM1WmVmdWQ2cWpwU3NVdmo1ZVZFMnZ2YTlWQm1oV1IyQV9tZUZYcC1EeGE0ZXZScXFHNHQ1T1BuajVfeERfQmVBXzI1VFBKM2pmc01mY3ZLZGhvTmJiSXVSWFV2QU5EVmVxQm9mbTVTcnp6VzJKUUZfTTRDSWU2b1RjZF9tcnc0MHZic3MwdWpVNm4xOWlodkNqS3MxQkxYUGVXV25iRHFpS0ZUcXNMRGpiWDZmQ2NzUngxbEtzNkpMZ3RnNjN0emFfYXRoSUJLTkNyeURkaXpOelVuQ2pxQUxDLXZwTEpYeHk3YlNNLThjVmxsNHc5?oc=5",
+        "observedAt": "2026-12-29T16:00:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-438b114c99540e2f",
         "title": "AI 生成的綜藝節目正在中國流行起來 - Business Insider Taiwan",
         "type": "綜藝",
@@ -5858,17 +5869,6 @@
         "source": "品傳媒",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwNTJ2NEIzeFRTSFQ3MjRsN2JLUF8ta3Rjc2wzdi1yaWVOT21XLXo3M0hReW9Kcl9ZcGFUSTF1cEVQVl9vWUhOUm5uNnRrQm8?oc=5",
         "observedAt": "2026-12-29T10:14:48+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-c346e49bc849e1f8",
-        "title": "才被爆做陰莖增大術！王鶴棣玩人體呼啦圈上下頂 眾看呆：太荒謬 | 綜藝 | 娛樂 - NOWnews今日新聞",
-        "type": "綜藝",
-        "source": "NOWnews今日新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HLWQ3Q1JDb2kyamgzc3dqMnE1Yk5pN1ZXLUY4M0xLSW5uSmpsQkZ6R3ViTDlGc3cxMUp3MEZzaTJuNzFwdG1laW5RWEw?oc=5",
-        "observedAt": "2026-12-29T06:00:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
