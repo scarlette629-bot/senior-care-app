@@ -6706,15 +6706,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-28",
     "weekEnd": "2027-01-03",
-    "checkedAt": "2026-12-31T14:13:59+08:00",
-    "updatedAt": "2026-12-31T14:13:59+08:00",
-    "lastSuccessfulAt": "2026-12-31T14:13:59+08:00",
+    "checkedAt": "2027-01-01T01:52:33+08:00",
+    "updatedAt": "2027-01-01T01:52:33+08:00",
+    "lastSuccessfulAt": "2027-01-01T01:52:33+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2026-12-31T14:13:59+08:00",
+        "checkedAt": "2027-01-01T01:52:33+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -6728,8 +6728,8 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2026-12-31T14:13:59+08:00",
-        "itemCount": 2,
+        "checkedAt": "2027-01-01T01:52:33+08:00",
+        "itemCount": 3,
         "provider": "Google News",
         "attempts": [
           {
@@ -6742,7 +6742,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2026-12-31T14:13:59+08:00",
+        "checkedAt": "2027-01-01T01:52:33+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -6758,6 +6758,39 @@
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
       {
+        "id": "weekly-e45bc3f6f37ff80e",
+        "title": "《綜藝新時代》苗栗探訪200年龍貓土地公！檸檬口誤鬧笑話 李雅英被讚中文進步放得開 - LIFE 生活網",
+        "type": "綜藝",
+        "source": "LIFE 生活網",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNY2pmN1doZDN1MDRxNEZ2NzVPZ3dFamhBSVJ1U2ZpQmZzWktCMExadGRVSmx3RDZiOENaR0V3UEljT2xKeVdPd2lVQjhxQjZ5MmcxdzN1ME5tY19pTGQwSXYtVFN1VHBCd2lGSzUzRVlWOVI5MW1QSVV6LW1Qb3BtRlVPRG1WSTc3VF9xaXVSUU5acXk0M1VDd2dFVVBOQU9UcWUxSWx2dFZRWkJZQ1dUSUNaVG83X3BZTG5kRHp0SnUxX2xaYnRlNjd2aE1zX1pFYjBxM0FXcm4wSHpNMXFuQWxJTUNGUlphVHY3T1ZObjdPOXgxZ2VDQ2FXVERKYUJvanR4aFJWeDBUazd2VVB0MzZUUFZkYVQwV3pZeC0yLWlUZDZ4SVN4UEhlc1BTWTRHTUIydjhuTzZBUG5IRWJsZkZhbDBjbGoxdDRaaHdhZjluVVpGeTJsbXhWN2RRUU9vb1FpaW9zalU3ZVo2eWpv?oc=5",
+        "observedAt": "2027-01-01T00:41:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-f3d9f25edd15882d",
+        "title": "萬千星輝2026｜最佳綜藝節目五強預測！《女神配對計劃2》曝光破億撼《中4》一節目收視更高 - New Monday",
+        "type": "綜藝",
+        "source": "New Monday",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQUEhQYnF5ek1rZURqYURHd0lKdk96cC13TzBuVURLcWxLSE5MbDhXanhBVHRVamZSWWZ0X0NjRG5va1NmSHA3cFlGMHVld3U4aXBWbkoxd1NZay1JdzRPMDRtQmhERFlqYVZHV2UzWG9TMlZKVllOLVlyeUZEc2lsQmd5SWtvS2MxZXRUcldVTjJhdGprRWF5Z2ZJVnVNU00zdTNvMFVrSVV2RjEtZ1NQZlQ5LUpyY3FkVVJSUUlnN1lWNVFQWXV5ZHNSQ0NOOEYwcmRCWlNmdUVhQU55R3JfZ0xWbkh0MGxwNUtZWFRlSHVzUzhuV3Q0ek5wSEk1d1N6NkpDcW5iN19OWEg3TEt0SjMzYVJ6bkI1OEVJZnJfMTFUaTdNOGxOMFVmRURxUQ?oc=5",
+        "observedAt": "2026-12-31T21:00:41+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-7ff98d49c2bd1dd2",
+        "title": "周渝民張鈞甯《我們的藍調時光》輸了！2026年Netflix最強台劇TOP10， 冠軍把婚姻遺憾拍到哭 - 風傳媒",
+        "type": "台劇",
+        "source": "風傳媒",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxMktObzF5eGpGdzY4Q0NnbzRhdzJ2cWJLZXhsVHVIV1BkcW1lRUg5MWZhVXI0U0VGY05wTE1Kb1BpUk84ZXBDanU3cHg4RkpR?oc=5",
+        "observedAt": "2026-12-31T16:30:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-8a500adc81c70e67",
         "title": "金軟景首奪「MBC演藝大賞」力壓劉在石 節目《新人導演金軟景2》狂擸4獎 - singtao.ca",
         "type": "綜藝",
@@ -6769,12 +6802,23 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-d1d458be7b0fcaf5",
-        "title": "《MBC演藝大賞》Kim Yeon-koung首度奪綜藝大賞【綜合】 - 스타뉴스",
+        "id": "weekly-5382e58f56691230",
+        "title": "2026 SBS演藝大賞登場 季播與長壽綜藝全年表現亮眼【明星話題】 - 스타뉴스",
         "type": "綜藝",
         "source": "스타뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYjUwZXRNeE1MUHZEYzRvVVV0WWp0ckNuUnBVd3lSdnVhaWZPckdWZFM1aVFKVTlqeURWSVVfNDlzQXgtaVRoN25kb0JXNTV1UjFsYmp5dWE1aDY4Z1RsNVBMOXpCVF9IZXdQQjViZ2k2XzJVcENLR0dia21yVUZSeEN3VHg1NFFQM2pz?oc=5",
-        "observedAt": "2026-12-30T07:55:25+08:00",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVJYR2d1WUdlX056WXVicmE5TTRZeHF1MkpndC0zemJzUkxQcVdJc0hmdHRsYUY1YnVMR1JMY2xUY245WVIxNDVPMVdRMnN0bEd5STc1WENobEdMdGFmVUdaU0RQVXN0SWVka0lUWElnMWhjN2ptUHBfNFR5eHpzSXZGcGFQMDZPVzQ4?oc=5",
+        "observedAt": "2026-12-30T13:47:17+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-ef10959e12c5e1cb",
+        "title": "《新任教練Kim Yeon-koung2》奪2026 MBC演藝大賞年度綜藝節目獎| STARNEWS - 스타뉴스",
+        "type": "綜藝",
+        "source": "스타뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVF3QV9aalpyWVAyU0x5Zk0wQnpLUHhPM0dmT3BoLXN5VjFKUW9hcm4yUF84UGd1dnB6djFrVnlBdEZDZXYxWVhReHJidU5QN1hYUmVfQTE4Yk1TU016RF9MSVFrVG9uLWlrcC1VZWRBWWtJYzNfeGRCdUwwY2sxOVJTVGVfcHhRR0RF?oc=5",
+        "observedAt": "2026-12-30T00:59:59+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -6791,11 +6835,11 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-d056dd0f7a923974",
-        "title": "尷尬了！《綜藝大集合》男星玩遊戲「褲子破大洞」 臀部大走光全被拍 - Yahoo新聞",
+        "id": "weekly-3549be0d91966f6d",
+        "title": "陳亞蘭歌仔戲實境綜藝《女俠俱樂部》首播 拜師儀式數度哽咽 - 品傳媒",
         "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMikANBVV95cUxNeU5BeU5SeUxRVnNmRHlFTVM4YklrbE1WUTZkaVduY1NWRjNqbUFuU2t6Z3JuTTJfNlVBSG5wVDc1QUJwUTJNbFdFaDItQVZDV0V1X2FVczN3VGNjOFlvUHZtSF9TTVlTbUVzSVc3X0ZMV1RVYUE4ME9KdzlwQkYzdnN4RXJiVTNTVDVRTVZwVm1uV3VwbU5KMk1hRHF4SlhDVFM1WmVmdWQ2cWpwU3NVdmo1ZVZFMnZ2YTlWQm1oV1IyQV9tZUZYcC1EeGE0ZXZScXFHNHQ1T1BuajVfeERfQmVBXzI1VFBKM2pmc01mY3ZLZGhvTmJiSXVSWFV2QU5EVmVxQm9mbTVTcnp6VzJKUUZfTTRDSWU2b1RjZF9tcnc0MHZic3MwdWpVNm4xOWlodkNqS3MxQkxYUGVXV25iRHFpS0ZUcXNMRGpiWDZmQ2NzUngxbEtzNkpMZ3RnNjN0emFfYXRoSUJLTkNyeURkaXpOelVuQ2pxQUxDLXZwTEpYeHk3YlNNLThjVmxsNHc5?oc=5",
+        "source": "品傳媒",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oV3RVZThpT25PVkwwR1daVmFZVW9FODljWW42YXJmeXQtVlhYMDZCMi1UdUdvVFdfNnFwaG9iaEdlUlc3RVdhY2MzZng4YzA?oc=5",
         "observedAt": "2026-12-29T16:00:00+08:00",
         "isWeiboMention": false,
         "verified": false,
@@ -6813,17 +6857,6 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-f82d446a3873792e",
-        "title": "三立《綜藝玩很大》迎12週年！移師日本豪斯登堡吳宗憲笑憶老爸像三船敏郎「75歲還能交女友」 莎莎睽違3年回歸驚呼：大逃殺時，KID像鬼一樣追著，陰魂不散。 - 品傳媒",
-        "type": "綜藝",
-        "source": "品傳媒",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwNTJ2NEIzeFRTSFQ3MjRsN2JLUF8ta3Rjc2wzdi1yaWVOT21XLXo3M0hReW9Kcl9ZcGFUSTF1cEVQVl9vWUhOUm5uNnRrQm8?oc=5",
-        "observedAt": "2026-12-29T10:14:48+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
         "id": "weekly-84a32be4a46aff13",
         "title": "林玉書是誰？《全明星》走紅卻爆隊內排擠 昔認團體生活比運動難 | 綜藝 | 娛樂 - NOWnews今日新聞",
         "type": "綜藝",
@@ -6835,33 +6868,11 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-a45a52da1d42a8b8",
-        "title": "「綜藝玩很大」喜迎12週年 (圖) - Yahoo新聞",
-        "type": "綜藝",
-        "source": "Yahoo新聞",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZy1TVzQ3Qlk4aEx0QnBxSkQxUnVBTFJZR3RWQW1hZE5lLW1meGJhSTdDUlBjcUg2VjFtcXdPckNnYmp5Z2RVRzYyZVRiYnlSUU9FNUdmSEdwZVROUTl4alZaTUZicjFwa3c5Tmc5OWFGMF9QZktRUUdSYzctVmZvUFU4RXBoQ2pNV2FWbEdjYVE5LUhBbEdGSXo1UFVnQi1lR2hzSEdvRnVlS2FEZDgtT19GejIxWlBEcHFUTlByeEo5d2Vvc1B6emMtaTZ3QXlo?oc=5",
-        "observedAt": "2026-12-28T19:07:45+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-212eeceb9c0338ff",
-        "title": "自由時報娛樂頻道. . 小鬼竟然把道具搬回家練習\n#綜藝玩很大 #吳宗憲 #KID - Facebook",
-        "type": "綜藝",
-        "source": "Facebook",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOOE9YRUtMWG9wS1NpUmtkemNkQ0JOc2tZSXRNbmFQOFNYb0h5SkRNOHpadWVjckVFT3o0UXJsa3FMNm96RFRfdlNBNFJDdEtjVkVDQjJZN2VFREtqVzh2X3ZUa1lPdGRWblpKV2QycEpRaFRuakY2WktpSXRLczBmQ0ZkTTI2aUhXem1QUzMwczdLYml2T3BrdVl5VUw4ZUJzWlJiT0hMc1p5YUFpUkFDQXNWVHZka3VaX0dvS25DX2lsaHl5MEpxbU0ySHBQWTV6bjFzNEZNZ2dJTUg5Ty1ITnMtYkR1OXVFcWFYZzhJQWFiLVlGZTh5cEhLcTRMWE03UGNiZ2RoanlaWnlpdGlaZWxBY0F1UjNZU0dmRlRfTTFueVlxWmJPM1U3Mm5MbUhwTDVxNkFpYkRfdmU1WWVuTDlsa2J2bmk3Q0JTdVRCbWFRVTdDNlBwbWU5UmFuWldRUnU3bjNR?oc=5",
-        "observedAt": "2026-12-28T16:48:20+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-ced990afb28cd1f6",
+        "id": "weekly-0fdff561aa7a8c1a",
         "title": "年度壓軸！盤點冬季熱播4大台劇，周渝民《我們的藍調時光》笑淚交織、李國毅《微醺大飯店1980s》華麗復古！ - udn 女子漾",
         "type": "台劇",
         "source": "udn 女子漾",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YdmUwR0wtLU5YbVdBTC1qMFVoZkFUdGkzVkUxa1NtQmFkcHJtMkhsdV9qU1VsNTNROXRmT3MzSlJOSURKd1NOZXprd0YtbU92Y29kcmhlc2F1TzByM0dDZ2lB0gFiQVVfeXFMTVh2ZTBHTC0tTlhtV0FMLWowVWhmQVR0aTNWRTFrU21CYWRwcm0ySGx1X2pTVWw1M1E5dGZPczNKUk5JREp3U05lemt3Ri1tT3Zjb2RyaGVzYXVPMHIzR0NnaUE?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa0x3TXlPNDRyVjhfeVd3N2MxbzJRSjNyUE93YWpKc2psR2VJc3JDNFhqSFBSbHd3YVdRZUM0NGF0WVNCTWxaVUNidkw1T2hRaFh0UVBJeVhHMHVBZVVweW5lekRHTEIzRzVReTExcEJUU2hhelg4YlRNd3U1V2ppeVRkb9IBYkFVX3lxTE1YdmUwR0wtLU5YbVdBTC1qMFVoZkFUdGkzVkUxa1NtQmFkcHJtMkhsdV9qU1VsNTNROXRmT3MzSlJOSURKd1NOZXprd0YtbU92Y29kcmhlc2F1TzByM0dDZ2lB?oc=5",
         "observedAt": "2026-12-28T11:02:38+08:00",
         "isWeiboMention": false,
         "verified": false,
