@@ -1,1150 +1,1048 @@
 {
-  "checkedAt": "2027-01-01T17:53:54+08:00",
+  "checkedAt": "2027-01-02T06:19:36+08:00",
   "sources": [
     {
       "url": "https://www.netflix.com/tw/browse/genre/434295",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "titleCount": 47
     },
     {
       "url": "https://www.netflix.com/tw/browse/genre/83",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 68
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "titleCount": 69
     },
     {
       "url": "https://www.netflix.com/tw/browse/genre/2173895",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 63
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "titleCount": 61
     },
     {
       "url": "https://www.netflix.com/tw/browse/genre/83222507",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(851968 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83172503",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/82027980",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(802816 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/83027995",
+      "url": "https://www.netflix.com/tw/title/83087495",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83286958",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/82687356",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(638976 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/82711657",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/82687356",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83124329",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/83089697",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81939587",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81927215",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81729682",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/82912092",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/83077409",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/81477955",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(818292 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/82821547",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81766274",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "IncompleteRead(770048 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/81705519",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/82162575",
+      "url": "https://www.netflix.com/tw/title/83027995",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/83077166",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(770048 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/82635638",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/82630592",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81461539",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81715542",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81639911",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(868352 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81556755",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81477952",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(851968 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83223274",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/81779129",
+      "url": "https://www.netflix.com/tw/title/83077409",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/82698956",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(770048 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81682696",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81781166",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(770048 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/81227121",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/80233859",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/83159283",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(737280 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81477611",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "IncompleteRead(770048 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/81032957",
+      "url": "https://www.netflix.com/tw/title/81351497",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/82698976",
+      "url": "https://www.netflix.com/tw/title/83077166",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/83089697",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81639911",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81939587",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(770048 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81779129",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81729682",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81927215",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83101758",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81477952",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(770048 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81715542",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(819200 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/82162575",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81592470",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/82074498",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81461539",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(802816 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/82706229",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(638976 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81968814",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81731767",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81655481",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(818292 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/82698976",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/83159283",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83159320",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83159317",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83159335",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83223266",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(737280 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83223287",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(737280 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83159252",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/81987919",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(834676 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81037371",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(884736 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83132023",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/82706180",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81947300",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(834676 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/83067197",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "IncompleteRead(770048 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/83112729",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(818292 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/83150089",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/82682433",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(753664 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/83150089",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/82706180",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83342112",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/82682379",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(753664 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/83067197",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81697769",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(802816 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/80057281",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(868352 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81568842",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "IncompleteRead(770048 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/82682338",
+      "url": "https://www.netflix.com/tw/title/81518991",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "IncompleteRead(770048 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83112494",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/81697769",
+      "url": "https://www.netflix.com/tw/title/70155590",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(770048 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/83399892",
+      "url": "https://www.netflix.com/tw/title/82071131",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(622592 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/81568842",
+      "url": "https://www.netflix.com/tw/title/70177057",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81956912",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81518991",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/83073236",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81444051",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(851968 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/82024852",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(834676 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81519223",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(851060 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81739044",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81681535",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "IncompleteRead(770048 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/81323551",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(770048 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/81012510",
+      "url": "https://www.netflix.com/tw/title/81633699",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(770048 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/80987077",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/80176893",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/70143836",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81444051",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(851060 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/81914565",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/82975569",
+      "url": "https://www.netflix.com/tw/title/82024804",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81473182",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81678166",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81707549",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81739042",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "IncompleteRead(770048 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/80090370",
+      "url": "https://www.netflix.com/tw/title/82050339",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(884736 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/81911782",
+      "url": "https://www.netflix.com/tw/title/81024821",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(819200 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/82661952",
+      "url": "https://www.netflix.com/tw/title/80994082",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(868352 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81159258",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(770048 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/83150252",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/83073236",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81237994",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(819200 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/82911782",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83393989",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/83334959",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/80014749",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/83030819",
+      "url": "https://www.netflix.com/tw/title/83334959",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(770048 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/82661952",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81748580",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(835584 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/80026226",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/83078443",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/82082996",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/81699678",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "IncompleteRead(802816 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/81551819",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(850954 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/81748580",
+      "url": "https://www.netflix.com/tw/title/81911782",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(819200 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/82082996",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(786432 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/83303562",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83196705",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/81701412",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(851968 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81717936",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "IncompleteRead(770048 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/81273085",
+      "url": "https://www.netflix.com/tw/title/83030819",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "IncompleteRead(786432 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/83078443",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(802816 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/81711034",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(835584 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(850954 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81273085",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(770048 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81504299",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(786432 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83704620",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(850954 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/82853188",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/81665880",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(867444 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83704625",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(786432 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/83297415",
+      "url": "https://www.netflix.com/tw/title/81446288",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/81037371",
+      "url": "https://www.netflix.com/tw/title/80090370",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(834675 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/81666165",
+      "url": "https://www.netflix.com/tw/title/81653386",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(868352 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(786432 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/81991076",
+      "url": "https://www.netflix.com/tw/title/81707549",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83236062",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/82071131",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(834570 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81633699",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81954670",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(770048 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/82876073",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/81705641",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/82055473",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(834676 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(622592 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/82071208",
+      "url": "https://www.netflix.com/tw/title/81622849",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(770048 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/83073203",
+      "url": "https://www.netflix.com/tw/title/83399892",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(818292 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/82095676",
+      "url": "https://www.netflix.com/tw/title/82095689",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/81678236",
+      "url": "https://www.netflix.com/tw/title/81954670",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(818292 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/81919479",
+      "url": "https://www.netflix.com/tw/title/82982925",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(770048 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81956912",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(638976 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/82788167",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/82116162",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/83150252",
+      "url": "https://www.netflix.com/tw/title/81760073",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(622592 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/82911782",
+      "url": "https://www.netflix.com/tw/title/81950758",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/81400646",
+      "url": "https://www.netflix.com/tw/title/82071208",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(819200 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/82055520",
+      "url": "https://www.netflix.com/tw/title/81900131",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(770048 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/82706141",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81678166",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81954820",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81325395",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/83073203",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/81954716",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/82086601",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81305296",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(720896 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/82687282",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(770048 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/80166224",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(770048 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81735675",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/81927382",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83097271",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/83395697",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/82835068",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/82832036",
+      "url": "https://www.netflix.com/tw/title/83395697",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/82134955",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(851968 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83159322",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(737280 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/82134955",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83159297",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(737280 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/83159289",
+      "url": "https://www.netflix.com/tw/title/82832036",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(737280 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
-      "url": "https://www.netflix.com/tw/title/83159356",
+      "url": "https://www.netflix.com/tw/title/83159250",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/82012086",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/83159276",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83159355",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(753664 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/83159356",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/83159289",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83324358",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(737280 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/83159326",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(671744 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83159354",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(737280 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83159278",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(818292 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/83159248",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(737280 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83223234",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(737280 bytes read)"
-    },
-    {
-      "url": "https://www.netflix.com/tw/title/83220961",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(606208 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83159332",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(786432 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/82169677",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
+    },
+    {
+      "url": "https://www.netflix.com/tw/title/83220961",
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://www.netflix.com/tw/title/83146539",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "IncompleteRead(802816 bytes read)"
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "IncompleteRead(655360 bytes read)"
     },
     {
       "url": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 43
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "titleCount": 41
     },
     {
       "url": "https://wetv.vip/zh-tw",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 19
+      "status": "error",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "error": "WeTV catalogue layout unavailable or empty"
     },
     {
       "url": "https://wetv.vip/zh-tw/play/3spckqfxno9qpkz",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "titleCount": 0
     },
     {
       "url": "https://wetv.vip/zh-tw/play/nmrrmu3fs9sldn4",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "WeTV catalogue year missing; official metadata has no reliable year"
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/kqbw2nykncmi390",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "WeTV catalogue year missing; official metadata has no reliable year"
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/0qgqd4kcd9ajxrs",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "titleCount": 0
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/94jt6sxiwsjw5n6",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 0
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/19q8yj9d3bzqfqk",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "WeTV catalogue year missing; official metadata has no reliable year"
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/lyq6l6wc4nncrky",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "WeTV catalogue year missing; official metadata has no reliable year"
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/z506bchzh793iok",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 0
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/oz5ppkfjx9niv57",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "WeTV catalogue year missing; official metadata has no reliable year"
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/qjw2nif9f1sfbwb",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "WeTV catalogue year missing; official metadata has no reliable year"
     },
     {
       "url": "https://wetv.vip/zh-tw/play/qkpx9wjrpg8stmu",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "WeTV catalogue year missing; official metadata has no reliable year"
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/s2sg099pkvsatka",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "WeTV catalogue year missing; official metadata has no reliable year"
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/muwcee1kgrqey6w",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "WeTV catalogue year missing; official metadata has no reliable year"
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/pzk4qf2zu5td6gr",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 0
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/vtj6oydkwttx1pa",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 0
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/v66iqojhv5h9ou4",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 0
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/z4yv3o4pjmito2a",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "WeTV catalogue year missing; official metadata has no reliable year"
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/z4ucwnxm3vrddoa",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 0
     },
     {
       "url": "https://wetv.vip/zh-tw/play/i6yekmap7cxnuy9",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "WeTV catalogue year missing; official metadata has no reliable year"
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/feag2shxw6mx76l",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 0
     },
     {
       "url": "https://wetv.vip/zh-tw/play/eun194q2fs065xo",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "WeTV catalogue year missing; official metadata has no reliable year"
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/54g83eqg0at2i31",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 0
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/mela7x5p6zp0jig",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 0
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/87xnux3717qqg4n",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 0
     },
     {
       "url": "https://wetv.vip/zh-tw/play/0yf1xqwjihzjm2g",
-      "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "error": "WeTV catalogue year missing; official metadata has no reliable year"
+      "status": "success",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "titleCount": 0
     },
     {
       "url": "https://wetv.vip/zh-tw/play/3d44qbh524we6qu",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "WeTV catalogue year missing; official metadata has no reliable year"
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/hjujfj96i2j38zy",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 0
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/hw9ymzz69c97jrb",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 0
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/ufwt2snwolhdfof",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 0
-    },
-    {
-      "url": "https://wetv.vip/zh-tw/play/x64eljf72bee88s",
-      "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 0
     },
     {
       "url": "https://www.sbs.co.kr/",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "titleCount": 12
     },
     {
       "url": "https://programs.sbs.co.kr/drama/doctorx/main",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "translated": true
     },
     {
       "url": "https://programs.sbs.co.kr/drama/goodpartner2/main",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "translated": true
     },
     {
       "url": "https://programs.sbs.co.kr/drama/ninetosix/main",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "translated": true
     },
     {
       "url": "https://programs.sbs.co.kr/drama/nightmare/about/89868",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "translated": true
     },
     {
       "url": "https://news.sbs.co.kr/amp/news.amp?news_id=N1008869856",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "translated": true
     },
     {
       "url": "https://programs.sbs.co.kr/drama/fullcount/main",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "SBS official programme metadata unavailable"
     },
     {
       "url": "https://programs.sbs.co.kr/drama/lureofthebloom/main",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "SBS official programme metadata unavailable"
     },
     {
       "url": "https://programs.sbs.co.kr/drama/virtuallove/main",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "SBS official programme metadata unavailable"
     },
     {
       "url": "https://programs.sbs.co.kr/drama/pyramid/main",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "SBS official programme metadata unavailable"
     },
     {
       "url": "https://programs.sbs.co.kr/drama/mrbarcode/main",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "SBS official programme metadata unavailable"
     },
     {
       "url": "https://programs.sbs.co.kr/drama/thejudgefromhell2/main",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "translated": false
     },
     {
       "url": "https://programs.sbs.co.kr/drama/deadlyrich/main",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "SBS official programme metadata unavailable"
     },
     {
       "url": "https://programs.sbs.co.kr/drama/awakening/main",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "translated": false
     },
     {
@@ -1152,7 +1050,7 @@
       "platform": "WeTV",
       "kind": "release-news",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "titleCount": 0
     },
     {
@@ -1160,7 +1058,7 @@
       "platform": "愛奇藝",
       "kind": "release-news",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "titleCount": 0
     },
     {
@@ -1168,7 +1066,7 @@
       "platform": "騰訊視頻",
       "kind": "release-news",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "titleCount": 0
     },
     {
@@ -1176,7 +1074,7 @@
       "platform": "優酷",
       "kind": "release-news",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "titleCount": 1
     },
     {
@@ -1184,7 +1082,7 @@
       "platform": "芒果TV",
       "kind": "release-news",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "titleCount": 0
     },
     {
@@ -1192,7 +1090,7 @@
       "platform": "Netflix",
       "kind": "release-news",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "titleCount": 8
     },
     {
@@ -1200,44 +1098,44 @@
       "platform": "HBO Max",
       "kind": "release-news",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "titleCount": 8
     },
     {
       "url": "https://news.google.com/rss/search?q=%E5%8F%B0%E5%8A%87+%28%E6%96%B0%E5%8A%87+OR+%E6%96%B0%E4%B8%8A%E6%9E%B6+OR+%E9%96%8B%E6%92%AD+OR+%E9%A6%96%E6%92%AD+OR+%E5%AE%9A%E6%AA%94%29+%28Netflix+OR+Disney+OR+HBO+OR+%E6%84%9B%E5%A5%87%E8%97%9D+OR+%E9%A8%B0%E8%A8%8A+OR+WeTV+OR+%E8%8A%92%E6%9E%9CTV%29+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
       "type": "台劇",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00"
+      "checkedAt": "2027-01-02T06:19:36+08:00"
     },
     {
       "url": "https://news.google.com/rss/search?q=%E9%9F%93%E5%8A%87+%28%E6%96%B0%E5%8A%87+OR+%E6%96%B0%E4%B8%8A%E6%9E%B6+OR+%E9%96%8B%E6%92%AD+OR+%E9%A6%96%E6%92%AD+OR+%E5%AE%9A%E6%AA%94%29+%28Netflix+OR+Disney+OR+HBO+OR+%E6%84%9B%E5%A5%87%E8%97%9D+OR+%E9%A8%B0%E8%A8%8A+OR+WeTV+OR+%E8%8A%92%E6%9E%9CTV%29+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
       "type": "韓劇",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00"
+      "checkedAt": "2027-01-02T06:19:36+08:00"
     },
     {
       "url": "https://news.google.com/rss/search?q=%E9%99%B8%E5%8A%87+%28%E6%96%B0%E5%8A%87+OR+%E6%96%B0%E4%B8%8A%E6%9E%B6+OR+%E9%96%8B%E6%92%AD+OR+%E9%A6%96%E6%92%AD+OR+%E5%AE%9A%E6%AA%94%29+%28Netflix+OR+Disney+OR+HBO+OR+%E6%84%9B%E5%A5%87%E8%97%9D+OR+%E9%A8%B0%E8%A8%8A+OR+WeTV+OR+%E8%8A%92%E6%9E%9CTV%29+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
       "type": "陸劇",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00"
+      "checkedAt": "2027-01-02T06:19:36+08:00"
     },
     {
       "url": "https://news.google.com/rss/search?q=%E6%97%A5%E5%8A%87+%28%E6%96%B0%E5%8A%87+OR+%E6%96%B0%E4%B8%8A%E6%9E%B6+OR+%E9%96%8B%E6%92%AD+OR+%E9%A6%96%E6%92%AD+OR+%E5%AE%9A%E6%AA%94%29+%28Netflix+OR+Disney+OR+HBO+OR+%E6%84%9B%E5%A5%87%E8%97%9D+OR+%E9%A8%B0%E8%A8%8A+OR+WeTV+OR+%E8%8A%92%E6%9E%9CTV%29+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
       "type": "日劇",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00"
+      "checkedAt": "2027-01-02T06:19:36+08:00"
     },
     {
       "url": "https://news.google.com/rss/search?q=%E6%AD%90%E7%BE%8E%E5%8A%87+%28%E6%96%B0%E5%8A%87+OR+%E6%96%B0%E4%B8%8A%E6%9E%B6+OR+%E9%96%8B%E6%92%AD+OR+%E9%A6%96%E6%92%AD+OR+%E5%AE%9A%E6%AA%94%29+%28Netflix+OR+Disney+OR+HBO+OR+%E6%84%9B%E5%A5%87%E8%97%9D+OR+%E9%A8%B0%E8%A8%8A+OR+WeTV+OR+%E8%8A%92%E6%9E%9CTV%29+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
       "type": "歐美劇",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00"
+      "checkedAt": "2027-01-02T06:19:36+08:00"
     },
     {
       "url": "https://news.google.com/rss/search?q=%E7%B6%9C%E8%97%9D+%28%E6%96%B0%E5%8A%87+OR+%E6%96%B0%E4%B8%8A%E6%9E%B6+OR+%E9%96%8B%E6%92%AD+OR+%E9%A6%96%E6%92%AD+OR+%E5%AE%9A%E6%AA%94%29+%28Netflix+OR+Disney+OR+HBO+OR+%E6%84%9B%E5%A5%87%E8%97%9D+OR+%E9%A8%B0%E8%A8%8A+OR+WeTV+OR+%E8%8A%92%E6%9E%9CTV%29+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
       "type": "綜藝",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00"
+      "checkedAt": "2027-01-02T06:19:36+08:00"
     }
   ],
   "verified": [
@@ -1660,6 +1558,24 @@
       "verificationStale": true
     },
     {
+      "id": "mango-auto-927203",
+      "title": "先出发再说",
+      "type": "綜藝",
+      "platform": "芒果TV",
+      "description": "花少姐弟“马思纯、李沁、张晚意”三人组限时组队出发，延续花少经典自驾公路质感，开启一场真正的“随机旅行”，除了感受旅行途中带来的美好之外，将以“游戏决定谁出钱”作为串接旅行的玩法。看三五好友一路随机穿梭于国内宝藏旅行地，在互帮互助中，来一场说走就走的真实旅行。",
+      "cast": "請見官方節目頁",
+      "url": "https://www.mgtv.com/b/927203/24943185.html",
+      "source": "芒果TV 官方最新綜藝片庫",
+      "verified": true,
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
+      "autoDiscovered": true,
+      "latestEpisodeDate": "2027-01-01",
+      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
+      "releasePrecision": "unknown",
+      "releaseStatus": "catalogue-listed",
+      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
+    },
+    {
       "id": "mango-auto-916176",
       "title": "后会友期 沉浸版",
       "type": "綜藝",
@@ -1669,7 +1585,7 @@
       "url": "https://www.mgtv.com/b/916176/24942410.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2027-01-01",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1687,61 +1603,7 @@
       "url": "https://www.mgtv.com/b/918293/24943115.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2027-01-01",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-931060",
-      "title": "等你下班",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "《等你下班》是一档陪你下班、陪你回家的城市人文纪实综艺，主持人走进嘉宾工作现场，接TA下班；沿真实归途走进生活空间。从轻松聊天到内心独白，以一份专属惊喜完成情感表达。",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/931060/24936881.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2027-01-01",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-934741",
-      "title": "你好，星期六 2027",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "《你好，星期六》节目以全新打造的好六街街区为背景，将平凡生活的烟火气搬进演播厅，展现市井生活人间百态。深度挖掘好6团和飞行嘉宾们的艺能，对当下最具热点的社会话题以及正能量价值观导向进行引导和输出。",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/934741/24943130.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2027-01-01",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-914227",
-      "title": "后会友期",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "《后会友期》延续真实生活的叙事，针对当代人际疏离的普遍现象，拟邀请四组许久未见的朋友，进行集体旅行。在旅途中共同经历极致的美景，极限的体验，在不同的人生境遇中，重新面对友情的课题，找寻与朋友，与自我，与时间的相处，领悟友谊的价值和意义。",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/914227/24786521.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2027-01-01",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1759,7 +1621,61 @@
       "url": "https://www.mgtv.com/b/930640/24942419.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
+      "autoDiscovered": true,
+      "latestEpisodeDate": "2027-01-01",
+      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
+      "releasePrecision": "unknown",
+      "releaseStatus": "catalogue-listed",
+      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
+    },
+    {
+      "id": "mango-auto-931060",
+      "title": "等你下班",
+      "type": "綜藝",
+      "platform": "芒果TV",
+      "description": "《等你下班》是一档陪你下班、陪你回家的城市人文纪实综艺，主持人走进嘉宾工作现场，接TA下班；沿真实归途走进生活空间。从轻松聊天到内心独白，以一份专属惊喜完成情感表达。",
+      "cast": "請見官方節目頁",
+      "url": "https://www.mgtv.com/b/931060/24936881.html",
+      "source": "芒果TV 官方最新綜藝片庫",
+      "verified": true,
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
+      "autoDiscovered": true,
+      "latestEpisodeDate": "2027-01-01",
+      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
+      "releasePrecision": "unknown",
+      "releaseStatus": "catalogue-listed",
+      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
+    },
+    {
+      "id": "mango-auto-934741",
+      "title": "你好，星期六 2027",
+      "type": "綜藝",
+      "platform": "芒果TV",
+      "description": "《你好，星期六》节目以全新打造的好六街街区为背景，将平凡生活的烟火气搬进演播厅，展现市井生活人间百态。深度挖掘好6团和飞行嘉宾们的艺能，对当下最具热点的社会话题以及正能量价值观导向进行引导和输出。",
+      "cast": "請見官方節目頁",
+      "url": "https://www.mgtv.com/b/934741/24943130.html",
+      "source": "芒果TV 官方最新綜藝片庫",
+      "verified": true,
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
+      "autoDiscovered": true,
+      "latestEpisodeDate": "2027-01-01",
+      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
+      "releasePrecision": "unknown",
+      "releaseStatus": "catalogue-listed",
+      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
+    },
+    {
+      "id": "mango-auto-914227",
+      "title": "后会友期",
+      "type": "綜藝",
+      "platform": "芒果TV",
+      "description": "《后会友期》延续真实生活的叙事，针对当代人际疏离的普遍现象，拟邀请四组许久未见的朋友，进行集体旅行。在旅途中共同经历极致的美景，极限的体验，在不同的人生境遇中，重新面对友情的课题，找寻与朋友，与自我，与时间的相处，领悟友谊的价值和意义。",
+      "cast": "請見官方節目頁",
+      "url": "https://www.mgtv.com/b/914227/24786521.html",
+      "source": "芒果TV 官方最新綜藝片庫",
+      "verified": true,
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2027-01-01",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1777,7 +1693,7 @@
       "url": "https://www.mgtv.com/b/922060/24932118.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-31",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1795,7 +1711,7 @@
       "url": "https://www.mgtv.com/b/910415/24939721.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-31",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1813,25 +1729,7 @@
       "url": "https://www.mgtv.com/b/922465/24935800.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2026-12-31",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-934335",
-      "title": "京东陪你看跨晚",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "依托《2026-2027湖南卫视芒果TV跨年演唱会》打造第二现场沉浸式超长跨年陪看聚会。好友团组队游戏，嘉宾轮番串门、独家话题、趣味挑战解锁京东跨年夜惊喜福利。",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/934335/24942211.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-31",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1849,7 +1747,25 @@
       "url": "https://www.mgtv.com/b/915166/24913730.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
+      "autoDiscovered": true,
+      "latestEpisodeDate": "2026-12-31",
+      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
+      "releasePrecision": "unknown",
+      "releaseStatus": "catalogue-listed",
+      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
+    },
+    {
+      "id": "mango-auto-934335",
+      "title": "京东陪你看跨晚",
+      "type": "綜藝",
+      "platform": "芒果TV",
+      "description": "依托《2026-2027湖南卫视芒果TV跨年演唱会》打造第二现场沉浸式超长跨年陪看聚会。好友团组队游戏，嘉宾轮番串门、独家话题、趣味挑战解锁京东跨年夜惊喜福利。",
+      "cast": "請見官方節目頁",
+      "url": "https://www.mgtv.com/b/934335/24942211.html",
+      "source": "芒果TV 官方最新綜藝片庫",
+      "verified": true,
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-31",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1867,25 +1783,7 @@
       "url": "https://www.mgtv.com/b/910665/24934907.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2026-12-30",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-913972",
-      "title": "当家爸爸的聚会 第二季",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "《当家爸爸的聚会 第二季》旨在展现中国不同地域特色和历史文化，记录家庭温暖群像，见证父母与孩子的成长时光。每季由《爸爸当家》中的一组家庭作为“东道主”发起聚会邀请，邀约全职爸爸互助会中有时间聚会的家庭，开启一段以“来我家聚一聚”为主题的家乡团建和研学之旅。",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/913972/24934236.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-30",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1903,7 +1801,25 @@
       "url": "https://www.mgtv.com/b/913872/24928503.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
+      "autoDiscovered": true,
+      "latestEpisodeDate": "2026-12-30",
+      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
+      "releasePrecision": "unknown",
+      "releaseStatus": "catalogue-listed",
+      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
+    },
+    {
+      "id": "mango-auto-913972",
+      "title": "当家爸爸的聚会 第二季",
+      "type": "綜藝",
+      "platform": "芒果TV",
+      "description": "《当家爸爸的聚会 第二季》旨在展现中国不同地域特色和历史文化，记录家庭温暖群像，见证父母与孩子的成长时光。每季由《爸爸当家》中的一组家庭作为“东道主”发起聚会邀请，邀约全职爸爸互助会中有时间聚会的家庭，开启一段以“来我家聚一聚”为主题的家乡团建和研学之旅。",
+      "cast": "請見官方節目頁",
+      "url": "https://www.mgtv.com/b/913972/24934236.html",
+      "source": "芒果TV 官方最新綜藝片庫",
+      "verified": true,
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-30",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1921,7 +1837,7 @@
       "url": "https://www.mgtv.com/b/872155/24934517.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-30",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1939,7 +1855,7 @@
       "url": "https://www.mgtv.com/b/928981/24934681.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-30",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1957,7 +1873,7 @@
       "url": "https://www.mgtv.com/b/931929/24934824.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-30",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -1975,61 +1891,7 @@
       "url": "https://www.mgtv.com/b/935024/24930248.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2026-12-29",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-927203",
-      "title": "先出发再说",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "花少姐弟“马思纯、李沁、张晚意”三人组限时组队出发，延续花少经典自驾公路质感，开启一场真正的“随机旅行”，除了感受旅行途中带来的美好之外，将以“游戏决定谁出钱”作为串接旅行的玩法。看三五好友一路随机穿梭于国内宝藏旅行地，在互帮互助中，来一场说走就走的真实旅行。",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/927203/24922692.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2026-12-29",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-929769",
-      "title": "地球之极·侣行 第十一季",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "侣行夫妇将以航海为主线，从巴拿马太平洋一侧启航，逆着加利福尼亚洋流一路向北，沿北美西海岸完成一段跨越三国的探索之旅。他们将驾驶修复后的帆船穿越墨西哥、美国，最终抵达加拿大，以海上航行与陆地探访相结合的方式，呈现一幅关于北美大陆当代生活、科技革新与社会结构的多维图景。",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/929769/24930252.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2026-12-29",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-931730",
-      "title": "手信集·重庆篇",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "《手信集・重庆篇》本节目以“限时不心动旅行约会”为模式，每季选址一座城市，由两位素不相识的嘉宾在五天四夜中展开一段不问来处、不留未来的限时约会。在本季重庆篇中，男女嘉宾在见面前各写下了六个想和对方一起完成的“心动瞬间”。他们住在城市的两端，晚上只能靠着邮件交流次日白天的行程。当时间慢下来，当两个人相互靠近，当蓝调拥抱着重庆，一场“老派约会”悄然开启…",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/931730/24930542.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-29",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2047,7 +1909,43 @@
       "url": "https://www.mgtv.com/b/927615/24931832.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
+      "autoDiscovered": true,
+      "latestEpisodeDate": "2026-12-29",
+      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
+      "releasePrecision": "unknown",
+      "releaseStatus": "catalogue-listed",
+      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
+    },
+    {
+      "id": "mango-auto-929769",
+      "title": "地球之极·侣行 第十一季",
+      "type": "綜藝",
+      "platform": "芒果TV",
+      "description": "侣行夫妇将以航海为主线，从巴拿马太平洋一侧启航，逆着加利福尼亚洋流一路向北，沿北美西海岸完成一段跨越三国的探索之旅。他们将驾驶修复后的帆船穿越墨西哥、美国，最终抵达加拿大，以海上航行与陆地探访相结合的方式，呈现一幅关于北美大陆当代生活、科技革新与社会结构的多维图景。",
+      "cast": "請見官方節目頁",
+      "url": "https://www.mgtv.com/b/929769/24930252.html",
+      "source": "芒果TV 官方最新綜藝片庫",
+      "verified": true,
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
+      "autoDiscovered": true,
+      "latestEpisodeDate": "2026-12-29",
+      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
+      "releasePrecision": "unknown",
+      "releaseStatus": "catalogue-listed",
+      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
+    },
+    {
+      "id": "mango-auto-931730",
+      "title": "手信集·重庆篇",
+      "type": "綜藝",
+      "platform": "芒果TV",
+      "description": "《手信集・重庆篇》本节目以“限时不心动旅行约会”为模式，每季选址一座城市，由两位素不相识的嘉宾在五天四夜中展开一段不问来处、不留未来的限时约会。在本季重庆篇中，男女嘉宾在见面前各写下了六个想和对方一起完成的“心动瞬间”。他们住在城市的两端，晚上只能靠着邮件交流次日白天的行程。当时间慢下来，当两个人相互靠近，当蓝调拥抱着重庆，一场“老派约会”悄然开启…",
+      "cast": "請見官方節目頁",
+      "url": "https://www.mgtv.com/b/931730/24930542.html",
+      "source": "芒果TV 官方最新綜藝片庫",
+      "verified": true,
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-29",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2065,7 +1963,7 @@
       "url": "https://www.mgtv.com/b/935251/24929373.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-28",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2083,25 +1981,7 @@
       "url": "https://www.mgtv.com/b/822501/24905932.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2026-12-27",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-918510",
-      "title": "旷野地图加载中",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "《旷野地图加载中》是由芒果TV节目中心晏吉超级工作室打造的户外旅行游戏真人秀。节目设定5位常驻嘉宾是因打碎天庭神灯而被罚下凡渡劫的“小仙”，他们组成“寻灯小队”，须按照“灯灵”的指引完成修复神灯的任务，才能结束“黑灯”的劫难。节目将奔赴江西、福建，开启两站为期3天2夜的沉浸式合宿旅行。白天，嘉宾在旅行中体验在地文化，并完成结合地域特色设计的游戏任务——每完成一次任务，神灯便修复一分；夜晚，全员回到合宿地同吃同住，围坐畅谈，复盘旅行的收获与成长。旅行、游戏与合宿生活相互交织，展开一场融合运气、默契与勇气的趣味发现之旅。",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/918510/24927139.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-27",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2119,7 +1999,25 @@
       "url": "https://www.mgtv.com/b/926355/24924505.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
+      "autoDiscovered": true,
+      "latestEpisodeDate": "2026-12-27",
+      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
+      "releasePrecision": "unknown",
+      "releaseStatus": "catalogue-listed",
+      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
+    },
+    {
+      "id": "mango-auto-918510",
+      "title": "旷野地图加载中",
+      "type": "綜藝",
+      "platform": "芒果TV",
+      "description": "《旷野地图加载中》是由芒果TV节目中心晏吉超级工作室打造的户外旅行游戏真人秀。节目设定5位常驻嘉宾是因打碎天庭神灯而被罚下凡渡劫的“小仙”，他们组成“寻灯小队”，须按照“灯灵”的指引完成修复神灯的任务，才能结束“黑灯”的劫难。节目将奔赴江西、福建，开启两站为期3天2夜的沉浸式合宿旅行。白天，嘉宾在旅行中体验在地文化，并完成结合地域特色设计的游戏任务——每完成一次任务，神灯便修复一分；夜晚，全员回到合宿地同吃同住，围坐畅谈，复盘旅行的收获与成长。旅行、游戏与合宿生活相互交织，展开一场融合运气、默契与勇气的趣味发现之旅。",
+      "cast": "請見官方節目頁",
+      "url": "https://www.mgtv.com/b/918510/24927139.html",
+      "source": "芒果TV 官方最新綜藝片庫",
+      "verified": true,
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-27",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2137,7 +2035,7 @@
       "url": "https://www.mgtv.com/b/923068/24926786.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-27",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2155,7 +2053,7 @@
       "url": "https://www.mgtv.com/b/902732/24924193.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-26",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2173,7 +2071,7 @@
       "url": "https://www.mgtv.com/b/924926/24924527.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-26",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2191,7 +2089,7 @@
       "url": "https://www.mgtv.com/b/905413/24923515.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-25",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2209,7 +2107,7 @@
       "url": "https://www.mgtv.com/b/934239/24922489.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-25",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2227,7 +2125,7 @@
       "url": "https://www.mgtv.com/b/893106/24826036.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-25",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2245,7 +2143,7 @@
       "url": "https://www.mgtv.com/b/908442/24913307.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-24",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2263,7 +2161,7 @@
       "url": "https://www.mgtv.com/b/899395/24594629.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-20",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2281,7 +2179,7 @@
       "url": "https://www.mgtv.com/b/919077/24896765.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-17",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2299,7 +2197,7 @@
       "url": "https://www.mgtv.com/b/928042/24838583.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-15",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2317,7 +2215,7 @@
       "url": "https://www.mgtv.com/b/928086/24838600.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-15",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2335,7 +2233,7 @@
       "url": "https://www.mgtv.com/b/912960/24886399.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-14",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2353,7 +2251,7 @@
       "url": "https://www.mgtv.com/b/906486/24864098.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-08",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2371,7 +2269,7 @@
       "url": "https://www.mgtv.com/b/892774/24517550.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-06",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
@@ -2389,72 +2287,13 @@
       "url": "https://www.mgtv.com/b/928127/24854862.html",
       "source": "芒果TV 官方最新綜藝片庫",
       "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "autoDiscovered": true,
       "latestEpisodeDate": "2026-12-06",
       "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
       "releasePrecision": "unknown",
       "releaseStatus": "catalogue-listed",
       "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-900428",
-      "title": "娜就聊姐姐",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "《娜就聊姐姐》由谢娜主持的女性向视频播客，每期邀请1‑2位姐姐，以松弛的闺蜜围谈形式，打造内核最强的女性聊天局，以“鲜活×有料×真实”为基调，汇聚最敢说的女性故事汇。全方位展现当代女性有态度、有力量的人生观念。",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/900428/24843759.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2026-12-03",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "mango-auto-927868",
-      "title": "大侦探 名侦探的聚会",
-      "type": "綜藝",
-      "platform": "芒果TV",
-      "description": "以“怪盗吉德”突袭绑架为核心触发点，构建『双空间双线并行➕观众联动』的沉浸式限时营救世界观。",
-      "cast": "請見官方節目頁",
-      "url": "https://www.mgtv.com/b/927868/24848123.html",
-      "source": "芒果TV 官方最新綜藝片庫",
-      "verified": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
-      "autoDiscovered": true,
-      "latestEpisodeDate": "2026-12-03",
-      "episodeSourceUrl": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
-      "releasePrecision": "unknown",
-      "releaseStatus": "catalogue-listed",
-      "availabilityNote": "日期為最新一期，非節目首播；播放地區與會員限制以芒果TV為準"
-    },
-    {
-      "id": "wetv-auto-nmrrmu3fs9sldn4",
-      "title": "新聊齋",
-      "aliases": [],
-      "type": "陸劇",
-      "platform": "WeTV",
-      "cast": "張淼怡、常華森、葉祖新、林允、楊仕澤",
-      "description": "市井民間，奇詭異現。人妖神鬼通世故，花木鳥獸皆有靈。人有妖性，妖生人心。東方怪談經典再現，一卷《聊齋》，斷陰陽善惡，繪世間百態。",
-      "url": "https://wetv.vip/zh-tw/play/nmrrmu3fs9sldn4",
-      "source": "WeTV 繁體中文官方作品頁（自動核對）",
-      "verified": true,
-      "verifiedAt": "2026-12-31T17:48:26+08:00",
-      "autoDiscovered": true,
-      "releasePrecision": "year",
-      "releaseWindow": "2026 年作品；確切上架日未核實",
-      "releaseStatus": "catalogue-listed",
-      "catalogueYear": 2026,
-      "releaseSourceUrl": "https://wetv.vip/zh-tw/play/nmrrmu3fs9sldn4",
-      "platformAvailabilityVerified": false,
-      "availabilityNote": "WeTV 官方作品頁列出；日期未明不代表近30天新片，地區及會員限制請見平台。",
-      "firstSeenAt": "2026-12-17T07:57:35+08:00",
-      "verificationStale": true
     },
     {
       "id": "wetv-auto-qkpx9wjrpg8stmu",
@@ -2526,29 +2365,6 @@
       "verificationStale": true
     },
     {
-      "id": "wetv-auto-0yf1xqwjihzjm2g",
-      "title": "我的合租男友有秘密",
-      "aliases": [],
-      "type": "韓劇",
-      "platform": "WeTV",
-      "cast": "請見官方作品頁",
-      "description": "彬娜意外撞見臥室男子與別的女子親熱，對方竟理直氣壯地要趕她走，究竟誰才是外人？",
-      "url": "https://wetv.vip/zh-tw/play/0yf1xqwjihzjm2g",
-      "source": "WeTV 繁體中文官方作品頁（自動核對）",
-      "verified": true,
-      "verifiedAt": "2026-12-30T09:31:40+08:00",
-      "autoDiscovered": true,
-      "releasePrecision": "year",
-      "releaseWindow": "2026 年作品；確切上架日未核實",
-      "releaseStatus": "catalogue-listed",
-      "catalogueYear": 2026,
-      "releaseSourceUrl": "https://wetv.vip/zh-tw/play/0yf1xqwjihzjm2g",
-      "platformAvailabilityVerified": false,
-      "availabilityNote": "WeTV 官方作品頁列出；日期未明不代表近30天新片，地區及會員限制請見平台。",
-      "firstSeenAt": "2026-12-20T08:58:08+08:00",
-      "verificationStale": true
-    },
-    {
       "id": "wetv-auto-3d44qbh524we6qu",
       "title": "三十歲的魔女",
       "aliases": [],
@@ -2589,7 +2405,7 @@
       "source": "SBS 官方節目介紹（繁體中文翻譯）",
       "verified": true,
       "autoDiscovered": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "availabilityNote": "日期為韓國首播；台灣播放平台與上架日請依當地平台公告。",
       "catalogueYear": 2026,
       "releasePrecision": "day",
@@ -2613,7 +2429,7 @@
       "source": "SBS 官方節目介紹（繁體中文翻譯）",
       "verified": true,
       "autoDiscovered": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "availabilityNote": "日期為韓國首播；台灣播放平台與上架日請依當地平台公告。",
       "catalogueYear": 2026,
       "releasePrecision": "day",
@@ -2637,7 +2453,7 @@
       "source": "SBS 官方節目介紹（繁體中文翻譯）",
       "verified": true,
       "autoDiscovered": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "availabilityNote": "日期為韓國首播；台灣播放平台與上架日請依當地平台公告。",
       "catalogueYear": 2026,
       "releasePrecision": "day",
@@ -2666,7 +2482,7 @@
       "source": "SBS 官方節目介紹（繁體中文翻譯）",
       "verified": true,
       "autoDiscovered": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "availabilityNote": "此為韓國官方已公布的待播資訊；台灣上架日請依當地平台公告。",
       "catalogueYear": 2027,
       "releasePrecision": "unknown"
@@ -2695,7 +2511,7 @@
       "source": "SBS 官方新聞公告（繁體中文翻譯）",
       "verified": true,
       "autoDiscovered": true,
-      "verifiedAt": "2027-01-01T17:53:54+08:00",
+      "verifiedAt": "2027-01-02T06:19:36+08:00",
       "availabilityNote": "此為韓國官方已公布的待播資訊；台灣上架日請依當地平台公告。",
       "catalogueYear": 2027,
       "releasePrecision": "unknown"
@@ -2783,16 +2599,6 @@
       "aliases": []
     },
     {
-      "title": "被極道上司愛上後",
-      "type": "待核對",
-      "headline": "日劇《被極道上司愛上後》第 2 季 12 月 17 日開播｜戶塚祥太、紺野彩夏同居後的甜蜜與危險 - Cyber Revue",
-      "source": "Cyber Revue",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PU3E4N2V3NTVvWExDMHdSNmc4X2tDMXdDTDJLYUlrOVJkMXFRTk1IWHV6ZnpxTHBYd0k3YzQ3MFdtUi05Ri1kc3l6aFkwU1NPQ2VIbHF5UEx2ekNjZXg0UFF1T2lfMjBl?oc=5",
-      "publishedAt": "2026-12-31T08:44:25+08:00",
-      "status": "新聞提及，平台與上架日待核對",
-      "aliases": []
-    },
-    {
       "title": "Unmet某腦外科醫的日記",
       "type": "待核對",
       "headline": "日劇《Unmet某腦外科醫的日記》第 2 季 1 月 4 日開播｜杉咲花回到腦外科現場，土屋太鳳加入 - Cyber Revue",
@@ -2813,16 +2619,6 @@
       "aliases": []
     },
     {
-      "title": "超異能族",
-      "type": "韓劇",
-      "headline": "2027韓劇片單｜最受期待的9部待播韓劇盤點：《超異能族》回歸、全智賢將演九尾狐、金宣虎裴秀智新劇 - Tatler Asia",
-      "source": "Tatler Asia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmVhRkVQeG1TZm93ZjZ5bDVmS19HcjZ5bjRzaWEyakJPNjJzNkhLUlRYRUk1T0lLUk5ERDE0TFJqM1dyQ285c25mNmtBTDhvbmJsemNzQ0hJM1FpYWhxMnF6N3NlMnh5NHZWdUNQVUFjc3VteF94NUtWTGhES3hnUFZ5akkzdmlKS2YwVQ?oc=5",
-      "publishedAt": "2027-01-01T14:09:31+08:00",
-      "status": "新聞提及，平台與上架日待核對",
-      "aliases": []
-    },
-    {
       "title": "Virtual Love",
       "type": "韓劇",
       "headline": "李敏鎬新劇《Virtual Love》首支預告曝光！朴圭瑛迷戀的虛擬偶像，竟是討厭的魔鬼上司！ - JUKSY 街星",
@@ -2833,12 +2629,22 @@
       "aliases": []
     },
     {
-      "title": "好搭檔2",
+      "title": "超異能族",
       "type": "韓劇",
-      "headline": "韓孝周新劇首播收視1.6%！《好搭檔2》同時段拿下14.3%！ - JUKSY 街星",
+      "headline": "2027韓劇片單｜最受期待的9部待播韓劇盤點：《超異能族》回歸、全智賢將演九尾狐、金宣虎裴秀智新劇 - Tatler Asia",
+      "source": "Tatler Asia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmVhRkVQeG1TZm93ZjZ5bDVmS19HcjZ5bjRzaWEyakJPNjJzNkhLUlRYRUk1T0lLUk5ERDE0TFJqM1dyQ285c25mNmtBTDhvbmJsemNzQ0hJM1FpYWhxMnF6N3NlMnh5NHZWdUNQVUFjc3VteF94NUtWTGhES3hnUFZ5akkzdmlKS2YwVQ?oc=5",
+      "publishedAt": "2027-01-01T14:09:31+08:00",
+      "status": "新聞提及，平台與上架日待核對",
+      "aliases": []
+    },
+    {
+      "title": "戀愛雲圖",
+      "type": "韓劇",
+      "headline": "韓國KBS 2027韓劇片單曝光！宋仲基、朴智賢《戀愛雲圖》3月6日首播，蔡鍾㶸挑戰古裝！ - JUKSY 街星",
       "source": "JUKSY 街星",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LWWJFZXkyWUlFRG1GVVZPQVRpYU9xamZPSE9ENUJWcUh4ZkVMX04tZGstdTJLMGozc0xPOHJPcUZuSUE3VjJoMEtNWHE?oc=5",
-      "publishedAt": "2026-12-28T08:44:36+08:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96SmtDcnpOUFdhaXU4SXRLLTZOZFh5SUNnbTlyTVdoMWloeGVwa1lha2I2QThtTnlISmxyNWgxQTNvUGxNSElFOFJJa1I?oc=5",
+      "publishedAt": "2027-01-01T19:58:30+08:00",
       "status": "新聞提及，平台與上架日待核對",
       "aliases": []
     },
@@ -2849,6 +2655,16 @@
       "source": "JUKSY 街星",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1SVlUWUlQR082OEJkWUR4cTRtMEpvbWNVNi0wSmFFOGpLTXJxZDhxMDFGUGZoc19TYnBFbE00LWxDbzZsRzJXUk9JdFY?oc=5",
       "publishedAt": "2026-12-31T06:44:25+08:00",
+      "status": "新聞提及，平台與上架日待核對",
+      "aliases": []
+    },
+    {
+      "title": "不速之客",
+      "type": "韓劇",
+      "headline": "韓劇《不速之客》海報曝光！吳允兒環抱率濱卻單手掐喉，母女復仇戰1/18開播！ - JUKSY 街星",
+      "source": "JUKSY 街星",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rNnpIaTYxOTV0WGVOOEZxdHRKZnpLWE1IQTFOTGVRUW42dG9ZTzlYQ1RjQThxMFpNRHZsOE92NWpmUTFPLVZaZUFqWWE?oc=5",
+      "publishedAt": "2027-01-01T05:28:30+08:00",
       "status": "新聞提及，平台與上架日待核對",
       "aliases": []
     },
@@ -2893,26 +2709,6 @@
       "aliases": []
     },
     {
-      "title": "孤獨♪孤獨",
-      "type": "韓劇",
-      "headline": "日劇《孤獨♪孤獨》1 月 4 日開播｜皆川猿時首次主演連續劇，退休後的孤獨與重新連結 - Cyber Revue",
-      "source": "Cyber Revue",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GQUZfWHhaOGI4NGdSUzJpVVl6Qi1pRjN5VU9BR0hNcW5wSnBxYUZBVnF1aTliekRkemt4ejZLd2J4Q0ttekpnczgwNXdLZUhZSm1PN0ozMXgtQ1d4MVFFNmgzaVRKRldZ?oc=5",
-      "publishedAt": "2027-01-01T12:58:36+08:00",
-      "status": "新聞提及，平台與上架日待核對",
-      "aliases": []
-    },
-    {
-      "title": "鄉村戀曲",
-      "type": "韓劇",
-      "headline": "韓劇《鄉村戀曲》1 月 4 日 TV CHOSUN 首播｜金智勳、朴柱炫，債權催收律師與鄉村市場的戀曲 - Cyber Revue",
-      "source": "Cyber Revue",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoUGd0UkhQZUNka0hKeHdnVGVkSGdIeU1QUFNHTXJoTDZuOE9kRnl4ZmZOdlR0R2txMkRERWt4Z0trTU0zVElsRC1QRVBJOFlLRWpIOWZidzNOSmM?oc=5",
-      "publishedAt": "2026-12-31T02:34:58+08:00",
-      "status": "新聞提及，平台與上架日待核對",
-      "aliases": []
-    },
-    {
       "title": "R.P.M. 特務重啟",
       "type": "韓劇",
       "headline": "韓劇《R.P.M. 特務重啟》1 月 4 日 tvN 首播｜車勝元、金度勳，退休要員與降調王牌的兄弟情 - Cyber Revue",
@@ -2929,6 +2725,16 @@
       "source": "香港01",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQSUJtWUEzT0EzWk9MVTFaTzFUOEVQNXNtc1dvb3ZodzFnT3FfRDNMVW1EenB4eWhyWXFCYUdhRTE5WkVaalhsc0NWcEs0alctY0o5UjNEX19CMXFmVFVoamY4NUtoeWZNakRmTE0xaWlDQkVCaEZYemsydXB2V3ZuVjJPeUU5cjdIczJxSEJFaDN6cWE5bU11Y2pxbUI0V3NvcHFqT2xCTGVjaDBGSnJ5VVdtMWdkV1dGNUI0SENfVGJveld0c3FJRC05eTRkcU5FQUJleGg3MlBIUDNZbG95YVZCeGhqSVdDRTU3emR6N0NzeDg2LUpvRXZtQ09JbWZqOFowRi1DS3FwOFdrSzJfbnNwSHhZV3E3WnN5VlNqN0x2TlkzTkg5aWcwaFZlOVRQamFOaXM1WHpBb1ZsMUQwSTZHZ2FJa0NreGw4OC14ZGhTUFR0S2NaN2N2WVowenNpb3F6eG16b2lYTmIzcEdZeWlCOHBoSW1GSWE0bDlR?oc=5",
       "publishedAt": "2026-12-28T17:15:12+08:00",
+      "status": "新聞提及，平台與上架日待核對",
+      "aliases": []
+    },
+    {
+      "title": "好搭檔2",
+      "type": "韓劇",
+      "headline": "【韓劇週榜】張娜拉《好搭檔2》衝上17.5%霸氣奪冠！新劇《重返你的球場》登場 - 太報 TaiSounds",
+      "source": "太報 TaiSounds",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TOHJqdWk5ejhxcXFNY2liZXNHRDNxNXEyekc2MWRhWDhQRjdqa0RGdXdpSEdlMzdGMV9uV0VmdGxmUHloUnpORjN4X0EtcE1kWUo2SjBQTXBEWTNwVmc?oc=5",
+      "publishedAt": "2026-12-29T11:07:09+08:00",
       "status": "新聞提及，平台與上架日待核對",
       "aliases": []
     },
@@ -2953,7 +2759,27 @@
       "aliases": []
     },
     {
+      "title": "SAKAMOTO DAYS 坂本日常",
+      "type": "陸劇",
+      "headline": "《SAKAMOTO DAYS 坂本日常》第2期1月18日開播：潛入JCC，坂本的過去要曝光了 - vocus",
+      "source": "vocus",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Sd3N3cy1YS2h5OWZOU1FyMDdqZ0F2bTBFSFFycURZSXRSWG1taGhhUy1PLXM5RXZIamJXaGplTEVRMFlxZ21hOTI3bmY5bTJQUUwzOFBrd2ljcXlveHfSAWNBVV95cUxNUTY3cUY0SHprYXZ6QTJWeTYtaFk0UkJEZ0xsa2dpaEV5Z3MwS1ZpQ2RwOEJXdllNWWpHOWtXaXVXa215SEhtME1iSUR2aGMzejNnU2RCdXJ6MEV6a1J5a212aWc?oc=5",
+      "publishedAt": "2027-01-01T17:44:49+08:00",
+      "status": "新聞提及，平台與上架日待核對",
+      "aliases": []
+    },
+    {
       "title": "難哄",
+      "type": "陸劇",
+      "headline": "張淼怡一連憑《難哄》、《新聊齋》聲勢狂飆 新劇與《佳偶天成》任嘉倫上演奇幻冒險記 - 上報Up Media",
+      "source": "上報Up Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85eVhsaGw0c3VnOFBJTGFXNHZkcDdyRnRfaDNZUkt1MXFpZ2lBRjlhOVJ4TVloNVBja2IzS1gwckpVVVJVMV8yOU5kUXctWDJFdlZabEQyOGVnYWU5RGIyTkFrVzd0d1R2cVE?oc=5",
+      "publishedAt": "2026-12-27T16:10:00+08:00",
+      "status": "新聞提及，平台與上架日待核對",
+      "aliases": []
+    },
+    {
+      "title": "新聊齋",
       "type": "陸劇",
       "headline": "張淼怡一連憑《難哄》、《新聊齋》聲勢狂飆 新劇與《佳偶天成》任嘉倫上演奇幻冒險記 - 上報Up Media",
       "source": "上報Up Media",
@@ -2975,19 +2801,39 @@
     {
       "title": "花束般的戀愛",
       "type": "日劇",
-      "headline": "【影新聞】《花束般的戀愛》編導組合睽違十年首轉戰 NETFLIX 串流再拍新劇！河合優實、岡田將生領銜主演 - vocus.cc",
-      "source": "vocus.cc",
+      "headline": "【影新聞】《花束般的戀愛》編導組合睽違十年首轉戰 NETFLIX 串流再拍新劇！河合優實、岡田將生領銜主演 - vocus",
+      "source": "vocus",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zQXhMYlBiR0dnd01TWnlDeG9lem5idkVZakp3M1VMVkF3Y1pNMTlnUk13MThJVGdLNGlIcU9XZ1JqWThWcnp6Y2dQUmVHblZUTFNBS3dJWEt0a1FIWkHSAWNBVV95cUxPLVVmbGVqWll4dm9uN2dpdzVqN0pxeFJHOWtFczhSeWt0cnZlQkxwcjdicUhYMHVnUUJGcWIyX1hoaG1Ia0l6ajdZMkZDOGxqa092VDFzTW5FMmFmN3FscTlMRDQ?oc=5",
-      "publishedAt": "2026-12-28T04:48:46+08:00",
+      "publishedAt": "2026-12-26T20:52:06+08:00",
+      "status": "新聞提及，平台與上架日待核對",
+      "aliases": []
+    },
+    {
+      "title": "最後的警笛",
+      "type": "日劇",
+      "headline": "趣里元旦獻聲紀行節目追5大聖地曙光！1月再扛月9新劇《最後的警笛》！ - JUKSY 街星",
+      "source": "JUKSY 街星",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByTFNtTWZ2M0hfcjNPS1d1aVdQWTNyUzBxWHFRc2l0ZDFtUi02NWgyS3BYbTFQQk9BTVJUTng3eWFjckVzYk0xUHI5SFc?oc=5",
+      "publishedAt": "2026-12-31T11:16:59+08:00",
       "status": "新聞提及，平台與上架日待核對",
       "aliases": []
     },
     {
       "title": "DYS CASCADE－連鎖的獵奇殺人－",
       "type": "日劇",
-      "headline": "日劇《DYS CASCADE－連鎖的獵奇殺人－》1 月 5 日開播｜高梨臨追查串連起來的獵奇殺人 - waynesan.com",
-      "source": "waynesan.com",
+      "headline": "日劇《DYS CASCADE－連鎖的獵奇殺人－》1 月 5 日開播｜高梨臨追查串連起來的獵奇殺人 - Cyber Revue",
+      "source": "Cyber Revue",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fY1FVdTEtQjNRX2ExUHJVT2Zzb2xCdEoxY1NwY0hIM09ieEYyS3U3ZjBUSkc0MTU1clA4OGRjYXUtalpiXy05czc5eTdpUWFfN2dJWDB0M0lTb0lqT1E?oc=5",
+      "publishedAt": "2027-01-01T12:58:36+08:00",
+      "status": "新聞提及，平台與上架日待核對",
+      "aliases": []
+    },
+    {
+      "title": "週刊連載F的大罪",
+      "type": "日劇",
+      "headline": "日劇《週刊連載F的大罪》1 月 6 日開播｜山中柔太朗首次單獨主演，一個謊言引出的罪 - Cyber Revue",
+      "source": "Cyber Revue",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aMW1Wbm1VVUY2QmFuSldaVVFlaVdndmNVWm83aWNkM2hVUzBfa2EzVXlNZi1hVEJ5UUlaNHJ3ZkIyQk1zVmg5dnJBNVNONkVlRW55Rk1ZVW8zRUdQa01jNV9ObFhvdDZ5ZXVYWkd1Wm4?oc=5",
       "publishedAt": "2027-01-01T12:58:36+08:00",
       "status": "新聞提及，平台與上架日待核對",
       "aliases": []
@@ -3003,12 +2849,52 @@
       "aliases": []
     },
     {
+      "title": "貓侍 -Beginning-",
+      "type": "日劇",
+      "headline": "日劇《貓侍 -Beginning-》1 月 4 日 BS 朝日開播｜北村一輝與白貓玉之丞的時代劇重啟 - Cyber Revue",
+      "source": "Cyber Revue",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NU1hCRER2UGZrR2NGRU9VN2tqUmpQMHJhYWhTbzNydEI3S1BUeDRNNzlPVlJpLUZpSERScXFIX01Rd0YtTjJLV3JjN3FhWkRVbXJuNl9YQXVrUUx4SWpFOGN1Vm5uNVRUTWtn?oc=5",
+      "publishedAt": "2026-12-31T08:44:25+08:00",
+      "status": "新聞提及，平台與上架日待核對",
+      "aliases": []
+    },
+    {
+      "title": "孤獨♪孤獨",
+      "type": "日劇",
+      "headline": "日劇《孤獨♪孤獨》1 月 4 日開播｜皆川猿時首次主演連續劇，退休後的孤獨與重新連結 - Cyber Revue",
+      "source": "Cyber Revue",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GQUZfWHhaOGI4NGdSUzJpVVl6Qi1pRjN5VU9BR0hNcW5wSnBxYUZBVnF1aTliekRkemt4ejZLd2J4Q0ttekpnczgwNXdLZUhZSm1PN0ozMXgtQ1d4MVFFNmgzaVRKRldZ?oc=5",
+      "publishedAt": "2027-01-01T12:58:36+08:00",
+      "status": "新聞提及，平台與上架日待核對",
+      "aliases": []
+    },
+    {
       "title": "終於能看到你下地獄了",
       "type": "日劇",
-      "headline": "日劇《終於能看到你下地獄了》1 月 4 日開播｜森香澄首次主演日本電視台戲劇，婚禮前的復仇計畫 - waynesan.com",
-      "source": "waynesan.com",
+      "headline": "日劇《終於能看到你下地獄了》1 月 4 日開播｜森香澄首次主演日本電視台戲劇，婚禮前的復仇計畫 - Cyber Revue",
+      "source": "Cyber Revue",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HNDJ2dkFXVjBLT0RoX2R4YTRwUkczNjFtV2R3WVpXTG1OWkdyTlBpZks5M0JVUmZBSVRIXzR0QUZNOHptZTlZaVZGWkZhVjdxS2JLQVg4RXBWbDBWQXZj?oc=5",
       "publishedAt": "2027-01-01T12:58:36+08:00",
+      "status": "新聞提及，平台與上架日待核對",
+      "aliases": []
+    },
+    {
+      "title": "60分的夫妻就好了",
+      "type": "日劇",
+      "headline": "日劇《60分的夫妻就好了》1 月 4 日開播｜關水渚、川島海荷跨越 20 年的不倫復仇 - Cyber Revue",
+      "source": "Cyber Revue",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvaHhucTZEME9uNXRnem9aN0JDeXlKMWh3RExyd1ZlbnFtTlEwbVBfSmJ6dVBENk9Va0Vxd29VUTk5cDRQMVpkUGQza3c1dTZGUHk4QmdsRWhqY0NZdkVsaFNn?oc=5",
+      "publishedAt": "2027-01-01T12:58:36+08:00",
+      "status": "新聞提及，平台與上架日待核對",
+      "aliases": []
+    },
+    {
+      "title": "被極道上司愛上後",
+      "type": "日劇",
+      "headline": "日劇《被極道上司愛上後》第 2 季 12 月 17 日開播｜戶塚祥太、紺野彩夏同居後的甜蜜與危險 - Cyber Revue",
+      "source": "Cyber Revue",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PU3E4N2V3NTVvWExDMHdSNmc4X2tDMXdDTDJLYUlrOVJkMXFRTk1IWHV6ZnpxTHBYd0k3YzQ3MFdtUi05Ri1kc3l6aFkwU1NPQ2VIbHF5UEx2ekNjZXg0UFF1T2lfMjBl?oc=5",
+      "publishedAt": "2026-12-31T08:44:25+08:00",
       "status": "新聞提及，平台與上架日待核對",
       "aliases": []
     },
@@ -3023,32 +2909,12 @@
       "aliases": []
     },
     {
-      "title": "貓侍 -Beginning-",
-      "type": "日劇",
-      "headline": "日劇《貓侍 -Beginning-》1 月 4 日 BS 朝日開播｜北村一輝與白貓玉之丞的時代劇重啟 - Cyber Revue",
+      "title": "慾罷不能：德國篇",
+      "type": "歐美劇",
+      "headline": "Netflix 實境節目《慾罷不能：德國篇》第 3 季 12 月 30 日上架，六對伴侶加上七名單身者，改考驗既有關係 - Cyber Revue",
       "source": "Cyber Revue",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NU1hCRER2UGZrR2NGRU9VN2tqUmpQMHJhYWhTbzNydEI3S1BUeDRNNzlPVlJpLUZpSERScXFIX01Rd0YtTjJLV3JjN3FhWkRVbXJuNl9YQXVrUUx4SWpFOGN1Vm5uNVRUTWtn?oc=5",
-      "publishedAt": "2026-12-31T08:44:25+08:00",
-      "status": "新聞提及，平台與上架日待核對",
-      "aliases": []
-    },
-    {
-      "title": "週刊連載F的大罪",
-      "type": "日劇",
-      "headline": "日劇《週刊連載F的大罪》1 月 6 日開播｜山中柔太朗首次單獨主演，一個謊言引出的罪 - Cyber Revue",
-      "source": "Cyber Revue",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aMW1Wbm1VVUY2QmFuSldaVVFlaVdndmNVWm83aWNkM2hVUzBfa2EzVXlNZi1hVEJ5UUlaNHJ3ZkIyQk1zVmg5dnJBNVNONkVlRW55Rk1ZVW8zRUdQa01jNV9ObFhvdDZ5ZXVYWkd1Wm4?oc=5",
-      "publishedAt": "2027-01-01T12:58:36+08:00",
-      "status": "新聞提及，平台與上架日待核對",
-      "aliases": []
-    },
-    {
-      "title": "被背叛的雙胞胎妻子，要復仇了",
-      "type": "日劇",
-      "headline": "日劇《被背叛的雙胞胎妻子，要復仇了》1 月 6 日開播｜三倉茉奈、三倉佳奈睽違 18 年雙主演 - Cyber Revue",
-      "source": "Cyber Revue",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WNzQxNWRIb2JYOE1kOGVCUnFMTWp0N2NDWXJTcXZDYlBwS3JrLU9QQUExZFBidnROVlJLXzZaRnk1aW5JSW0tazNVZlhfUXRBLUdFdG9wNmdGYTEtOGc?oc=5",
-      "publishedAt": "2027-01-01T12:58:36+08:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45dmd4M0F3ZGN3eWtPSWxoODdybS1EbHRpOUpwLUFsWG4ySy1HOFBTVkR2Wnl3Tmo2ZF9xN1Z3aHE2aEFOaXozWWZMN2VyQkQ1S1Y3Rk9BMGNtOFB0MDFvbk9iU1F5WGlNS0oycG5sR0tJMzJ4Q3JjZg?oc=5",
+      "publishedAt": "2026-12-28T08:13:59+08:00",
       "status": "新聞提及，平台與上架日待核對",
       "aliases": []
     }
@@ -3062,7 +2928,7 @@
       "type": "韓劇",
       "source": "SBS 官方節目頁",
       "sourceUrl": "https://programs.sbs.co.kr/drama/thejudgefromhell2/main",
-      "discoveredAt": "2027-01-01T17:53:54+08:00",
+      "discoveredAt": "2027-01-02T06:19:36+08:00",
       "translationStatus": "待繁體中文翻譯核對"
     },
     {
@@ -3072,7 +2938,7 @@
       "type": "韓劇",
       "source": "SBS 官方節目頁",
       "sourceUrl": "https://programs.sbs.co.kr/drama/awakening/main",
-      "discoveredAt": "2027-01-01T17:53:54+08:00",
+      "discoveredAt": "2027-01-02T06:19:36+08:00",
       "translationStatus": "待繁體中文翻譯核對"
     }
   ],
@@ -3081,29 +2947,29 @@
       "platform": "愛奇藝",
       "url": "https://www.iq.com/drama?lang=zh_tw",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "titleCount": 24
     },
     {
       "platform": "HBO Max",
       "url": "https://www.hbomax.com/tw/zh/series",
       "status": "error",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "error": "/tw/zh/series: HTTP Error 403: Forbidden"
     },
     {
       "platform": "芒果TV・電視劇",
       "url": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?platform=pcweb&channelId=2&pn=1&pc=80&sort=c2",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "titleCount": 30
     },
     {
       "platform": "芒果TV",
       "url": "https://pianku.api.mgtv.com/rider/list/pcweb/v3?allowedRC=1&platform=pcweb&channelId=1&pn=1&pc=80&hudong=1&_support=10000000&kind=a1&chargeInfo=a1&sort=c1",
       "status": "success",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "titleCount": 43
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "titleCount": 41
     }
   ],
   "platformUpdates": [
@@ -3111,378 +2977,378 @@
       "title": "線上看 兩京十五日 帶字幕 中文配音，國語版線上看 兩京十五日 帶字幕 中文配音，國語版26集全TOP 1",
       "sourceUrl": "https://www.iq.com/album/%E5%85%A9%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5-2026-1e54n0qquep?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 在你眉梢種紅豆 帶字幕 中文配音，國語版線上看 在你眉梢種紅豆 帶字幕 中文配音，國語版24集全TOP 2",
       "sourceUrl": "https://www.iq.com/album/%E5%9C%A8%E4%BD%A0%E7%9C%89%E6%A2%A2%E7%A8%AE%E7%B4%85%E8%B1%86-2026-xyh1a8xfrh?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 小城良方 帶字幕 中文配音，國語版線上看 小城良方 帶字幕 中文配音，國語版29集全TOP 3",
       "sourceUrl": "https://www.iq.com/album/%E5%B0%8F%E5%9F%8E%E8%89%AF%E6%96%B9-2026-iwpjbam1wx?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 魅影神捕 帶字幕 中文配音，國語版線上看 魅影神捕 帶字幕 中文配音，國語版30集全TOP 4",
       "sourceUrl": "https://www.iq.com/album/%E9%AD%85%E5%BD%B1%E7%A5%9E%E6%8D%95-2026-27mstpb8t4t?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 御廷謠 帶字幕 中文配音，國語版線上看 御廷謠 帶字幕 中文配音，國語版32集全TOP 5",
       "sourceUrl": "https://www.iq.com/album/%E5%BE%A1%E5%BB%B7%E8%AC%A0-2026-1a7b4mgl9ph?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 熾夏 帶字幕 中文配音，國語版線上看 熾夏 帶字幕 中文配音，國語版29集全TOP 6",
       "sourceUrl": "https://www.iq.com/album/%E7%86%BE%E5%A4%8F-2026-14mg4loc341?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 天才，女友 帶字幕 中文配音，國語版線上看 天才，女友 帶字幕 中文配音，國語版28集全TOP 7",
       "sourceUrl": "https://www.iq.com/album/%E5%A4%A9%E6%89%8D-%E5%A5%B3%E5%8F%8B-2026-28fzrln6il1?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 燦如繁星 帶字幕 中文配音，國語版線上看 燦如繁星 帶字幕 中文配音，國語版32集全TOP 8",
       "sourceUrl": "https://www.iq.com/album/%E7%87%A6%E5%A6%82%E7%B9%81%E6%98%9F-2026-2f3498mxwyx?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 昭陽公主 帶字幕 中文配音，國語版線上看 昭陽公主 帶字幕 中文配音，國語版18集全TOP 9",
       "sourceUrl": "https://www.iq.com/album/%E6%98%AD%E9%99%BD%E5%85%AC%E4%B8%BB-2026-1jnue4y1pol?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 佳偶天成 帶字幕 中文配音，國語版線上看 佳偶天成 帶字幕 中文配音，國語版40集全TOP 10",
       "sourceUrl": "https://www.iq.com/album/%E4%BD%B3%E5%81%B6%E5%A4%A9%E6%88%90-2026-sqb5dpk0vt?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 逐玉 帶字幕 中文配音，國語版線上看 逐玉 帶字幕 中文配音，國語版40集全TOP 11",
       "sourceUrl": "https://www.iq.com/album/%E9%80%90%E7%8E%89-2026-19vub7xxrwd?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 雲秀行 帶字幕 中文配音，國語版線上看 雲秀行 帶字幕 中文配音，國語版36集全TOP 12",
       "sourceUrl": "https://www.iq.com/album/%E9%9B%B2%E7%A7%80%E8%A1%8C-2026-11xjieaye91?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
-      "title": "線上看 知否知否應是綠肥紅瘦 帶字幕 中文配音，國語版線上看 知否知否應是綠肥紅瘦 帶字幕 中文配音，國語版73集全TOP 13",
-      "sourceUrl": "https://www.iq.com/album/%E7%9F%A5%E5%90%A6%E7%9F%A5%E5%90%A6%E6%87%89%E6%98%AF%E7%B6%A0%E8%82%A5%E7%B4%85%E7%98%A6-2018-1zm34gmmj4p?lang=zh_tw",
-      "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
-    },
-    {
-      "title": "線上看 那年花開月正圓 帶字幕 中文配音，國語版線上看 那年花開月正圓 帶字幕 中文配音，國語版74集全TOP 14",
-      "sourceUrl": "https://www.iq.com/album/%E9%82%A3%E5%B9%B4%E8%8A%B1%E9%96%8B%E6%9C%88%E6%AD%A3%E5%9C%93-2017-19gytt410l5?lang=zh_tw",
-      "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
-    },
-    {
-      "title": "線上看 雲初令 帶字幕 中文配音，國語版線上看 雲初令 帶字幕 中文配音，國語版24集全TOP 15",
+      "title": "線上看 雲初令 帶字幕 中文配音，國語版線上看 雲初令 帶字幕 中文配音，國語版24集全TOP 13",
       "sourceUrl": "https://www.iq.com/album/%E9%9B%B2%E5%88%9D%E4%BB%A4-2026-1oof11o9sfx?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
-      "title": "線上看 慾望沉淪 帶字幕 中文配音，國語版線上看 慾望沉淪 帶字幕 中文配音，國語版更新至2集TOP 16",
-      "sourceUrl": "https://www.iq.com/album/%E6%85%BE%E6%9C%9B%E6%B2%89%E6%B7%AA-2026-i4ta39vlqx?lang=zh_tw",
+      "title": "線上看 知否知否應是綠肥紅瘦 帶字幕 中文配音，國語版線上看 知否知否應是綠肥紅瘦 帶字幕 中文配音，國語版73集全TOP 14",
+      "sourceUrl": "https://www.iq.com/album/%E7%9F%A5%E5%90%A6%E7%9F%A5%E5%90%A6%E6%87%89%E6%98%AF%E7%B6%A0%E8%82%A5%E7%B4%85%E7%98%A6-2018-1zm34gmmj4p?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
-      "title": "線上看 你卻愛著一個他 帶字幕 中文配音，國語版線上看 你卻愛著一個他 帶字幕 中文配音，國語版20集全TOP 17",
-      "sourceUrl": "https://www.iq.com/album/%E4%BD%A0%E5%8D%BB%E6%84%9B%E8%91%97%E4%B8%80%E5%80%8B%E4%BB%96-2026-1vby5hezxel?lang=zh_tw",
+      "title": "線上看 朝雪錄 帶字幕 中文配音，國語版線上看 朝雪錄 帶字幕 中文配音，國語版38集全TOP 15",
+      "sourceUrl": "https://www.iq.com/album/%E6%9C%9D%E9%9B%AA%E9%8C%84-2025-159s9otn4ap?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
-      "title": "線上看 記得吻我 帶字幕 中文配音，國語版線上看 記得吻我 帶字幕 中文配音，國語版更新至2集TOP 18",
-      "sourceUrl": "https://www.iq.com/album/%E8%A8%98%E5%BE%97%E5%90%BB%E6%88%91-2026-a5onr9yh5t?lang=zh_tw",
+      "title": "線上看 延禧攻略 帶字幕 中文配音，國語版線上看 延禧攻略 帶字幕 中文配音，國語版70集全TOP 16",
+      "sourceUrl": "https://www.iq.com/album/%E5%BB%B6%E7%A6%A7%E6%94%BB%E7%95%A5-2018-15yrzo9s2o9?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
+    },
+    {
+      "title": "線上看 錦繡安寧 帶字幕 中文配音，國語版線上看 錦繡安寧 帶字幕 中文配音，國語版40集全TOP 17",
+      "sourceUrl": "https://www.iq.com/album/%E9%8C%A6%E7%B9%A1%E5%AE%89%E5%AF%A7-2024-ch7p6kkd4x?lang=zh_tw",
+      "platform": "愛奇藝",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
+    },
+    {
+      "title": "線上看 寧安如夢 帶字幕 中文配音，國語版線上看 寧安如夢 帶字幕 中文配音，國語版38集全TOP 18",
+      "sourceUrl": "https://www.iq.com/album/%E5%AF%A7%E5%AE%89%E5%A6%82%E5%A4%A2-2023-yg33cwbzwl?lang=zh_tw",
+      "platform": "愛奇藝",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 阿爾法共和國 帶字幕 中文配音，國語版 –愛奇藝 iQIYI | iQ.com",
       "sourceUrl": "https://www.iq.com/album/%E9%98%BF%E7%88%BE%E6%B3%95%E5%85%B1%E5%92%8C%E5%9C%8B-2027-1440s5ow0k1?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 曾有一個人，愛我如生命 帶字幕 中文配音，國語版 –愛奇藝 iQIYI | iQ.com",
       "sourceUrl": "https://www.iq.com/album/%E6%9B%BE%E6%9C%89%E4%B8%80%E5%80%8B%E4%BA%BA-%E6%84%9B%E6%88%91%E5%A6%82%E7%94%9F%E5%91%BD-2027-1r3n7fx3z2x?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 朝玉階 帶字幕 中文配音，國語版 –愛奇藝 iQIYI | iQ.com",
       "sourceUrl": "https://www.iq.com/album/%E6%9C%9D%E7%8E%89%E9%9A%8E-2028-1z6moh5tnu5?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 浮生 帶字幕 中文配音，國語版 –愛奇藝 iQIYI | iQ.com",
       "sourceUrl": "https://www.iq.com/album/%E6%B5%AE%E7%94%9F-2027-p5pu3uvgix?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 百妖譜 帶字幕 中文配音，國語版 –愛奇藝 iQIYI | iQ.com",
       "sourceUrl": "https://www.iq.com/album/%E7%99%BE%E5%A6%96%E8%AD%9C-2027-wu9wfug2qt?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "線上看 一枕春華 帶字幕 中文配音，國語版 –愛奇藝 iQIYI | iQ.com",
       "sourceUrl": "https://www.iq.com/album/%E4%B8%80%E6%9E%95%E6%98%A5%E8%8F%AF-2025-m72045pmtx?lang=zh_tw",
       "platform": "愛奇藝",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "官方片庫／官方消息列出；首播日及台灣供應情況尚未核實"
     },
     {
       "title": "不夜港",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/912602/24871825.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "良陈美锦",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/749276/24387028.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "你好，我是警察",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/926374/24883983.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "我的人间烟火",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/509691/19399551.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "着迷",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/857348/24330429.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
-    },
-    {
-      "title": "韶华若锦",
-      "platform": "芒果TV",
-      "sourceUrl": "https://www.mgtv.com/b/648984/22974172.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "她的引力",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/893964/24928584.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
+    },
+    {
+      "title": "韶华若锦",
+      "platform": "芒果TV",
+      "sourceUrl": "https://www.mgtv.com/b/648984/22974172.html",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "以家人之名",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/333900/9578912.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "虚颜",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/457600/17508836.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "以爱为营",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/510466/20062252.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "水龙吟",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/613743/23762072.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "19层",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/465095/20473625.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "好好的时光",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/743674/24243379.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "欢乐家长群2",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/685612/23581159.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "长乐曲",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/642790/21699444.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "深情眼",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/730633/23286474.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "装腔启示录",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/525991/19653816.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "欢乐家长群",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/601001/20552681.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
-    },
-    {
-      "title": "爱的勘探法",
-      "platform": "芒果TV",
-      "sourceUrl": "https://www.mgtv.com/b/480359/19339472.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "私藏浪漫",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/625757/21561195.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
+    },
+    {
+      "title": "爱的勘探法",
+      "platform": "芒果TV",
+      "sourceUrl": "https://www.mgtv.com/b/480359/19339472.html",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "我在他乡挺好的",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/362723/13052354.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "仁心俱乐部",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/631449/22617248.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "少年派2",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/419629/17173456.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "暗格里的秘密",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/363132/13747978.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "同行相轻",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/906338/24888292.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "落花时节又逢君",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/373402/22876347.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "草莽枭雄",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/909293/24684538.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "女神蒙上眼",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/762213/24141497.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
-      "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
-    },
-    {
-      "title": "御灵娘子",
-      "platform": "芒果TV",
-      "sourceUrl": "https://www.mgtv.com/b/909291/24695940.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     },
     {
       "title": "仙尊，您的功德到账了",
       "platform": "芒果TV",
       "sourceUrl": "https://www.mgtv.com/b/927912/24836235.html",
-      "checkedAt": "2027-01-01T17:53:54+08:00",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
+      "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
+    },
+    {
+      "title": "御灵娘子",
+      "platform": "芒果TV",
+      "sourceUrl": "https://www.mgtv.com/b/909291/24695940.html",
+      "checkedAt": "2027-01-02T06:19:36+08:00",
       "status": "芒果TV 電視劇官方片庫列出；實際首播、台灣上架日期待核實"
     }
   ],
@@ -3516,7 +3382,15 @@
       "headline": "Netflix「1神劇」等近3年終於回歸！1月必看3部大作， 完整片單一次看 - 風傳媒",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCQ0ltTWlnYkhORWw3NjFrNkJCSUVpS29oZGlzUjV5TFlwdGJ4bWF6SldvV2IwbkdKMXh3OG1JX3dQSGJ4YU1xYmU1bTF0Mm93?oc=5",
       "source": "風傳媒",
-      "publishedAt": "2026-12-24T13:25:00+08:00",
+      "publishedAt": "2026-12-24T16:00:00+08:00",
+      "status": "待核實作品及日期"
+    },
+    {
+      "platform": "Netflix",
+      "headline": "NETFLIX 2027年1月片單！15部強檔接力登場，開年不劇荒 - MilkX Taiwan",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNDVwRDVyRFgyb3J0emhia0gxWThDbzJaTlZxWXMxWTZnMTd1dGp5MXBBWUkxd2hfUzFXVm9DaE1sbV9rbHFLbTBVUjBjVURMc1J1WkZWQmh3VkxTNENGQ1FEYV9nU25WVWxNeXlLMFlIUTcyWU9WcElmSDhnSmdWSThOVHk?oc=5",
+      "source": "MilkX Taiwan",
+      "publishedAt": "2026-12-28T22:41:50+08:00",
       "status": "待核實作品及日期"
     },
     {
@@ -3533,14 +3407,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU2hPNVdBM3VtSm55YXhWaVc2TXhhZUdIYm1RVjZmWFFtdkNvTGtVa3FWcXFYaWZRRlVxVldTTXh6OEcxZ05HRkxyRmZ4bGRtY1dTMnA0bU1Cd3hmRnNRT2FEeUtrLUZFbFRCdjVUeWtrMWwtcHcxWFpiNzVGSXl3UnhSWUZoT2tyV3NRdjJHV2Q?oc=5",
       "source": "Bella.tw儂儂",
       "publishedAt": "2026-12-29T00:16:12+08:00",
-      "status": "待核實作品及日期"
-    },
-    {
-      "platform": "Netflix",
-      "headline": "NETFLIX 2027年1月片單！15部強檔接力登場，開年不劇荒 - MilkX Taiwan",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNDVwRDVyRFgyb3J0emhia0gxWThDbzJaTlZxWXMxWTZnMTd1dGp5MXBBWUkxd2hfUzFXVm9DaE1sbV9rbHFLbTBVUjBjVURMc1J1WkZWQmh3VkxTNENGQ1FEYV9nU25WVWxNeXlLMFlIUTcyWU9WcElmSDhnSmdWSThOVHk?oc=5",
-      "source": "MilkX Taiwan",
-      "publishedAt": "2026-12-28T22:41:50+08:00",
       "status": "待核實作品及日期"
     },
     {
@@ -3588,7 +3454,7 @@
       "headline": "《哈利波特》影集線上看哪裡看？第3集什麼時候上架？HBO Max台灣8集更新時間一次看 - Marie Claire 美麗佳人",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwcUlDQTF3bjduVEdsNDlhTUdRWnIxOHRlaUtWSVVxb2dycnVxMmhEbzJ2Vk0tb3RVZGZLU3lHbWc3ZW8wN014TjRENDJfM3NzSk4tOWg3WWliQjlocGFsdkczQ0tqRTJq?oc=5",
       "source": "Marie Claire 美麗佳人",
-      "publishedAt": "2027-01-01T15:40:40+08:00",
+      "publishedAt": "2026-12-31T16:00:00+08:00",
       "status": "待核實作品及日期"
     },
     {
@@ -3596,7 +3462,7 @@
       "headline": "《哈利波特》影集首播2集，第3集等到1月4日！台灣更新時間、演員與HBO Max月費試算 - maygoddejia.com.tw",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13TXk2ZHZfQ0pYNnk1Z3REc1dXX19UWXBvY2NHaEYzcFZXQmR6eTBHUE50R2FKMlY1aWhWUi1YOVBXTzFyN1J5Ml8wRE5QMS1Wa0ZCdFpxellKUWp1MFNBcllILXQ3cGt1UktZVg?oc=5",
       "source": "maygoddejia.com.tw",
-      "publishedAt": "2026-12-31T00:17:03+08:00",
+      "publishedAt": "2026-12-25T20:55:08+08:00",
       "status": "待核實作品及日期"
     },
     {
