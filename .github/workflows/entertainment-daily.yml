@@ -1,10 +1,9 @@
 name: Refresh entertainment news
 on:
   schedule:
-    # 03:47 and 05:47 Asia/Taipei. GitHub schedules are often delayed by
-    # hours, especially on the hour, so run early and twice: even a long
-    # delay should land before the 08:00 morning check.
-    - cron: '47 19,21 * * *'
+    # 01:07, 03:07, 05:07 and 06:07 Asia/Taipei; staggered early retries
+    # improve the chance of a completed refresh before the 08:00 check.
+    - cron: '7 17,19,21,22 * * *'
   workflow_dispatch:
 permissions:
   contents: write

@@ -8,7 +8,7 @@ on:
       - data/series-release-evidence.json
       - .github/workflows/series-daily.yml
   schedule:
-    - cron: '37 20,22,0,2,4,6,8 * * *' # 04:37, 06:37, 08:37, 10:37, 12:37, 14:37, 16:37 Asia/Taipei (early, off-peak minute: GitHub schedules often run hours late)
+    - cron: '23 16,18,20,22,0,2,4,6,8 * * *' # 00:23, 02:23, 04:23, 06:23, 08:23, 10:23, 12:23, 14:23, 16:23 Asia/Taipei; staggered early retries
   workflow_dispatch:
 permissions:
   contents: write
