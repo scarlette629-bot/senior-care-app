@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.04",
-  "updatedAt": "2027-01-02T06:25:04+08:00",
+  "updatedAt": "2027-01-02T06:40:56+08:00",
   "categories": {
     "陸劇": [
       {
@@ -30,7 +30,7 @@
       {
         "title": "《逐玉》本週完結不怕劇荒！6部古裝陸劇接檔推薦 迪麗熱巴《白日提燈》衝上Disney+ 收視冠軍！ - Yahoo新聞",
         "url": "https://news.google.com/rss/articles/CBMiswRBVV95cUxOMkU0dGRidVVKSUpINDNabWwyZW1RcDVSWWhHdmJsS0lORXJ6NXJ6aWNyZEkweHFvbkZTM1JNSUVhYlZzVGE1MGViRnFCa3BhSDlOTWVuTmJvMm9YR25FZk4yam1uN1hXZkgzcENMR2pzaGVLeDNNM3JBNzM2blpfcDZ2S0RBcGoxT3ZYelE1aDhUQmpnbEY3eWsyckNCSVhUZlduVHZyZjl6SFo0dWZrZVBYYzI1dl8tRHhxTzZRT1lxNmMyS1hkS1hxdHBlbENMQUZtWV9neHRVMWk3eDJ6ejEyNUhTRVE4VTBHMnNOYWJWMzVLS25FRGhVeXRxLXYxMVEzM1V2UDhtZGV4Vnh4elNEVUVVMDRuYnJ6ZzRVTDdjTk5PUlJGUFNxRkVDN2YyVFJReURUX0Nqc294RFZ1WHA2RFBzVGhZc0MwUHZ3TG9jMjVCUEVXbmJHLVdDRDVoaGY1cEZMdUFFcjQwOE5Ob3Q0R0NEcDFFOVdDRXpOZVYxWWtrdm4wQWZpMFV0VnpxbnUwcHdBZ0ZHOEdWNmM0NERyeDNJVWZwQ1BMZGlvU1VoYnlNLVlVdEJwUWFrZGhXYkNyanNxOW5pX1pKZ25rTG1fSG1YTFhmVzU1VXkzRTRyS0hDWVhSY3EzRmt2Skoyek03UDJ6WTNISlV0MF8tV1pnamd2Y091ZUFPdDg1WEdMSThDdC1aSmtwcVNVcnN2QWh2ZVJtQ3FkZ3Znc0Frd296SQ?oc=5",
-        "published": "Thu, 02 Apr 2026 07:00:00 GMT",
+        "published": "Wed, 01 Apr 2026 07:00:00 GMT",
         "source": "Yahoo新聞"
       }
     ],
@@ -1625,7 +1625,7 @@
   "cpblDataMode": "official",
   "cpblValidUntil": "2027-01-02T07:47:57+08:00",
   "chinaDramaNewTitles": {
-    "checkedAt": "2027-01-02T02:27+08:00",
+    "checkedAt": "2027-01-02T06:40+08:00",
     "items": [
       {
         "title": "功夫",
@@ -1717,7 +1717,7 @@
       }
     ],
     "lastSuccessfulAt": "2027-01-02T02:27+08:00",
-    "status": "success",
+    "status": "partial",
     "sources": [
       {
         "query": "愛奇藝 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
@@ -1737,7 +1737,8 @@
       },
       {
         "query": "芒果TV 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "success"
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "query": "Netflix 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
@@ -1760,7 +1761,7 @@
         "status": "success"
       }
     ],
-    "freshCount": 8,
+    "freshCount": 9,
     "method": "最近14天新聞提及的劇名，待官方核實後才能視為已開播"
   },
   "seriesDiscovery": {
@@ -4251,15 +4252,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-28",
     "weekEnd": "2027-01-03",
-    "checkedAt": "2027-01-02T02:11:21+08:00",
-    "updatedAt": "2027-01-02T02:11:21+08:00",
-    "lastSuccessfulAt": "2027-01-02T02:11:21+08:00",
+    "checkedAt": "2027-01-02T06:40:56+08:00",
+    "updatedAt": "2027-01-02T06:40:56+08:00",
+    "lastSuccessfulAt": "2027-01-02T06:40:56+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2027-01-02T02:11:21+08:00",
+        "checkedAt": "2027-01-02T06:40:56+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -4273,7 +4274,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2027-01-02T02:11:21+08:00",
+        "checkedAt": "2027-01-02T06:40:56+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -4287,7 +4288,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2027-01-02T02:11:21+08:00",
+        "checkedAt": "2027-01-02T06:40:56+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -4302,6 +4303,17 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
+      {
+        "id": "weekly-004facc352e16570",
+        "title": "《Wassup Man》停播4年回歸！製作人拚打造長壽網路綜藝！ - JUKSY 街星",
+        "type": "綜藝",
+        "source": "JUKSY 街星",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05OXNIeGIxNzhLSHE4MEJ6MkJSSmw4emo3TjEyR3o3U0dzX2pKb1hZcWV2NHFlR2Z4dDQxMVctTmNhX00tUWl0WlZrTF8?oc=5",
+        "observedAt": "2027-01-02T02:46:06+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
       {
         "id": "weekly-9e25a86a3cbed8f7",
         "title": "討論牆 | 串流收視週榜／台劇《藍調》2連霸！虞書欣「復仇爽劇」空降冠軍 - LINE TODAY",
@@ -4413,17 +4425,6 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-ef10959e12c5e1cb",
-        "title": "《新任教練Kim Yeon-koung2》奪2026 MBC演藝大賞年度綜藝節目獎| STARNEWS - 스타뉴스",
-        "type": "綜藝",
-        "source": "스타뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVF3QV9aalpyWVAyU0x5Zk0wQnpLUHhPM0dmT3BoLXN5VjFKUW9hcm4yUF84UGd1dnB6djFrVnlBdEZDZXYxWVhReHJidU5QN1hYUmVfQTE4Yk1TU016RF9MSVFrVG9uLWlrcC1VZWRBWWtJYzNfeGRCdUwwY2sxOVJTVGVfcHhRR0RF?oc=5",
-        "observedAt": "2026-12-30T00:59:59+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
         "id": "weekly-9c9fb83c792ead3c",
         "title": "Netflix台劇《重生密碼》評價+劇情5討論+結局(全15集)：你確定我是沈素英嗎？ - NETFLIX追劇筆記本",
         "type": "台劇",
@@ -4483,26 +4484,12 @@
   "weeklyStreaming": {
     "weekStart": "2026-12-28",
     "weekEnd": "2027-01-03",
-    "updatedAt": "2027-01-02T02:27+08:00",
+    "updatedAt": "2027-01-02T06:40+08:00",
     "market": "台灣關注的三大串流平台",
     "method": "官方新公告或本週新上架優先；其餘為當週相關消息，不宣稱平台排行",
     "items": [
       {
-        "id": "rss-日劇-0-20261228",
-        "title": "【影新聞】《花束般的戀愛》編導組合睽違十年首轉戰 NETFLIX 串流再拍新劇！河合優實、岡田將生領銜主演 - vocus.cc",
-        "type": "日劇",
-        "interests": [
-          "日劇"
-        ],
-        "platform": "Netflix",
-        "eventAt": "2026-12-28T04:48+08:00",
-        "eventLabel": "本週媒體消息（非官方熱度榜）",
-        "source": "vocus.cc",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zQXhMYlBiR0dnd01TWnlDeG9lem5idkVZakp3M1VMVkF3Y1pNMTlnUk13MThJVGdLNGlIcU9XZ1JqWThWcnp6Y2dQUmVHblZUTFNBS3dJWEt0a1FIWkHSAWNBVV95cUxPLVVmbGVqWll4dm9uN2dpdzVqN0pxeFJHOWtFczhSeWt0cnZlQkxwcjdicUhYMHVnUUJGcWIyX1hoaG1Ia0l6ajdZMkZDOGxqa092VDFzTW5FMmFmN3FscTlMRDQ?oc=5",
-        "evidenceType": "本週新聞"
-      },
-      {
-        "id": "rss-韓劇-1-20261229",
+        "id": "rss-韓劇-0-20261229",
         "title": "【韓劇週榜】張娜拉《好搭檔2》衝上17.5%霸氣奪冠！新劇《重返你的球場》登場 - 太報 TaiSounds",
         "type": "韓劇",
         "interests": [
@@ -4516,7 +4503,7 @@
         "evidenceType": "本週新聞"
       },
       {
-        "id": "rss-歐美劇-2-20261229",
+        "id": "rss-歐美劇-1-20261229",
         "title": "【韓劇週榜】張娜拉《好搭檔2》衝上17.5%霸氣奪冠！新劇《重返你的球場》登場 | 太報 - LINE TODAY",
         "type": "歐美劇",
         "interests": [
@@ -4530,7 +4517,7 @@
         "evidenceType": "本週新聞"
       },
       {
-        "id": "rss-歐美劇-3-20270101",
+        "id": "rss-歐美劇-2-20270101",
         "title": "HBO Max《哈利波特》旋風再起！Netflix《有愛我們床上談》看見台劇大人系戀愛｜2027追劇推薦 - Yahoo新聞",
         "type": "歐美劇",
         "interests": [
@@ -4546,10 +4533,10 @@
     ]
   },
   "date": "2027-01-02",
-  "playlistCheckedAt": "2027-01-02T02:27+08:00",
+  "playlistCheckedAt": "2027-01-02T06:40+08:00",
   "categoriesHealth": {
-    "checkedAt": "2027-01-02T02:27+08:00",
-    "status": "success",
+    "checkedAt": "2027-01-02T06:40+08:00",
+    "status": "partial",
     "sources": [
       {
         "kind": "陸劇",
@@ -4563,8 +4550,9 @@
       },
       {
         "kind": "韓劇",
-        "status": "success",
-        "count": 5
+        "status": "error",
+        "count": 5,
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "kind": "綜藝",
