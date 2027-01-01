@@ -4365,15 +4365,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-28",
     "weekEnd": "2027-01-03",
-    "checkedAt": "2027-01-01T14:48:15+08:00",
-    "updatedAt": "2027-01-01T14:48:15+08:00",
-    "lastSuccessfulAt": "2027-01-01T14:48:15+08:00",
+    "checkedAt": "2027-01-02T02:11:21+08:00",
+    "updatedAt": "2027-01-02T02:11:21+08:00",
+    "lastSuccessfulAt": "2027-01-02T02:11:21+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2027-01-01T14:48:15+08:00",
+        "checkedAt": "2027-01-02T02:11:21+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -4387,8 +4387,8 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2027-01-01T14:48:15+08:00",
-        "itemCount": 6,
+        "checkedAt": "2027-01-02T02:11:21+08:00",
+        "itemCount": 8,
         "provider": "Google News",
         "attempts": [
           {
@@ -4401,7 +4401,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2027-01-01T14:48:15+08:00",
+        "checkedAt": "2027-01-02T02:11:21+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -4417,6 +4417,28 @@
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
       {
+        "id": "weekly-9e25a86a3cbed8f7",
+        "title": "討論牆 | 串流收視週榜／台劇《藍調》2連霸！虞書欣「復仇爽劇」空降冠軍 - LINE TODAY",
+        "type": "台劇",
+        "source": "LINE TODAY",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLbHlxNUp5QV9TaTVDX1phemE1R3Q1WW5UYk1HU0lMX1RlWUtBeHZRR3hxUzlqVHRzcXZqUGg4akt2cHp5aTJ3QzFQRnhHekZoNkNMQTVVcmJYeEVadUt5ZWZKSWM?oc=5",
+        "observedAt": "2027-01-01T19:43:23+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-c5017d3b933b0cab",
+        "title": "HBO Max《哈利波特》旋風再起！Netflix《有愛我們床上談》看見台劇大人系戀愛｜2027追劇推薦 - Yahoo新聞",
+        "type": "台劇",
+        "source": "Yahoo新聞",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigwRBVV95cUxNLXBXdGxRSG1WTUZ3MUJabXlENVpwdDEzQUFsUk00T1Nva3owWlpIV0M3a2NKZFphVl9LZzZ6VlJzbUt3S0RqMGdSZ3l4YmpjZGpMMV9Ka0pWTEJlc2FNSkJIZ2tlZ1JOYzFMWjYzM1NwTEdBd0ZhSFBaSlNScHA2cm9UeDZvMkkxVDJNRXNyZzF4LTBIdzJXUXZMcXh2UUxvNUdraThfcHBUSnFvQmN6dXJWajhXTzJOMWQ2Q18xbjBrQ0VTc3V0S1p1SVE1OWlLVENoWVlPNHA0VVFhSFZPSEhvekpjVlRsU1E2TlFiUUZaeVp5NGlJdjZha3o1ZVhiLWFmdnozY0t4NWNDb0VTV040ZE5Vb3FoLUtxT0pxQndyWmtuOGtTalUxX08ySW1BcUliM1lfSW5TMkJIMVNsejRUS2NUM2JIcDQtdzdYaGZPQ1BTVjhkMlNWYlh0WjZobUl6Sm5Lc2MtVGN3Y1hlUUdWZFhzWlBSR1NUd1BJZUNobS1NVHd1TTFKTm5kbnctM2NObWJSal9VOTk0TUdGMzJWaHAwX3lFMlM2b1hoOV9fRFFvUGgya21mZDNoQ0ZaeVpZNjhfRmQ0Snp5TGhKV1R6Y1htcXJIZjdmY1dYeEwtY1UzSFZJS3BsdVJtS2lCMER1VTkyeHh3bl9tNnV1emxIZw?oc=5",
+        "observedAt": "2027-01-01T17:09:43+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-1e8afdce1fe70662",
         "title": "【台劇推介】《醫學系在幹嘛？》 九把刀柯震東聯手執導 謝盈萱化身怪咖教授 - 明周娛樂",
         "type": "台劇",
@@ -4428,11 +4450,11 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-7ff98d49c2bd1dd2",
+        "id": "weekly-ef34d6d5e8c19c98",
         "title": "周渝民張鈞甯《我們的藍調時光》輸了！2026年Netflix最強台劇TOP10， 冠軍把婚姻遺憾拍到哭 - 風傳媒",
         "type": "台劇",
         "source": "風傳媒",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxMktObzF5eGpGdzY4Q0NnbzRhdzJ2cWJLZXhsVHVIV1BkcW1lRUg5MWZhVXI0U0VGY05wTE1Kb1BpUk84ZXBDanU3cHg4RkpR?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83aFducXhUcWhOSnhBaHRXaW90NjFoWnF3MHUzclkycGF0UW9td0xYRVlyYVF4Y2NLV3dFa0dsZlVUbzdhWDJPajJTM1dTZw?oc=5",
         "observedAt": "2027-01-01T11:25:00+08:00",
         "isWeiboMention": false,
         "verified": false,
@@ -4494,6 +4516,17 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
+        "id": "weekly-5dfedd7ef9dd8a5e",
+        "title": "RESCENE《2026 MBC演藝大賞》奪2獎女子新人獎肯定綜藝表現| STARNEWS - 스타뉴스",
+        "type": "綜藝",
+        "source": "스타뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mMEZDOHkxNE5CTFo3dW1CMnloakcyMTZ5QUpjN25RUFZWZjJTUmo2Xy1uLUV4ZUpkQnlYdnc4U1FUelVIMEhZeUZXcUhobHEyRlA4OWFFdkoxNDBWc1hrN2N0UTNZdk5qUV82YnU5VEVaZnlwTk9LeWhoVnppdw?oc=5",
+        "observedAt": "2026-12-30T06:58:44+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
         "id": "weekly-ef10959e12c5e1cb",
         "title": "《新任教練Kim Yeon-koung2》奪2026 MBC演藝大賞年度綜藝節目獎| STARNEWS - 스타뉴스",
         "type": "綜藝",
@@ -4511,17 +4544,6 @@
         "source": "NETFLIX追劇筆記本",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nbnFMemc0MjFwYWhqZFF2dmhGQUtTOUgxWlJjZE1ubWVaSTBkMGhPTnJKZWxCUG9idjkwcGVEZnZrQTNLaVZwLXZnY0Z3d005OXdEc3ZmOFFzOHdUQUNhWA?oc=5",
         "observedAt": "2026-12-30T00:06:09+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-3549be0d91966f6d",
-        "title": "陳亞蘭歌仔戲實境綜藝《女俠俱樂部》首播 拜師儀式數度哽咽 - 品傳媒",
-        "type": "綜藝",
-        "source": "品傳媒",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oV3RVZThpT25PVkwwR1daVmFZVW9FODljWW42YXJmeXQtVlhYMDZCMi1UdUdvVFdfNnFwaG9iaEdlUlc3RVdhY2MzZng4YzA?oc=5",
-        "observedAt": "2026-12-29T16:00:00+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
@@ -4560,11 +4582,11 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-ad175dc99fb073a0",
+        "id": "weekly-3aacf75beb09a983",
         "title": "年度壓軸！盤點冬季熱播4大台劇，周渝民《我們的藍調時光》笑淚交織、李國毅《微醺大飯店1980s》華麗復古！ - udn 女子漾",
         "type": "台劇",
         "source": "udn 女子漾",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOTlGZXdSeC11Z21pb09ITnNnbmNUa1dlbzFBTHQ5T1NOUk1OeU5IRWhwOV8ycFF0WUpheXc1dWtEdGxabnlnTW9Fd2NPUkxjZVV4Um5OdC02SEl0ZGhOOW5pWDMwejJfN1JLLV9QRWFBbjZndG0yWVdzb2lzeWZfWg?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFWXkzakM0UTREZDY5VEoyOFc1YlVWbldPTXJVS2tiZ19fRHFnNzFuQ2NSYVlKTUJobEdPaFpWeXhGNUFqaWlaOXoyRUNHVFZCYnhONlAzQXozRzVS0gFiQVVfeXFMTVh2ZTBHTC0tTlhtV0FMLWowVWhmQVR0aTNWRTFrU21CYWRwcm0ySGx1X2pTVWw1M1E5dGZPczNKUk5JREp3U05lemt3Ri1tT3Zjb2RyaGVzYXVPMHIzR0NnaUE?oc=5",
         "observedAt": "2026-12-28T11:02:38+08:00",
         "isWeiboMention": false,
         "verified": false,
