@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.04",
-  "updatedAt": "2027-01-02T06:40:56+08:00",
+  "updatedAt": "2027-01-02T08:01:57+08:00",
   "categories": {
     "陸劇": [
       {
@@ -1625,7 +1625,7 @@
   "cpblDataMode": "official",
   "cpblValidUntil": "2027-01-02T07:47:57+08:00",
   "chinaDramaNewTitles": {
-    "checkedAt": "2027-01-02T06:40+08:00",
+    "checkedAt": "2027-01-02T08:01+08:00",
     "items": [
       {
         "title": "功夫",
@@ -1737,8 +1737,7 @@
       },
       {
         "query": "芒果TV 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "success"
       },
       {
         "query": "Netflix 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
@@ -1746,7 +1745,8 @@
       },
       {
         "query": "HBO Max 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "success"
+        "status": "error",
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "query": "陸劇 2027 一月 (新劇 OR 開播 OR 定檔) when:14d",
@@ -1761,7 +1761,7 @@
         "status": "success"
       }
     ],
-    "freshCount": 9,
+    "freshCount": 8,
     "method": "最近14天新聞提及的劇名，待官方核實後才能視為已開播"
   },
   "seriesDiscovery": {
@@ -4484,7 +4484,7 @@
   "weeklyStreaming": {
     "weekStart": "2026-12-28",
     "weekEnd": "2027-01-03",
-    "updatedAt": "2027-01-02T06:40+08:00",
+    "updatedAt": "2027-01-02T08:01+08:00",
     "market": "台灣關注的三大串流平台",
     "method": "官方新公告或本週新上架優先；其餘為當週相關消息，不宣稱平台排行",
     "items": [
@@ -4533,15 +4533,16 @@
     ]
   },
   "date": "2027-01-02",
-  "playlistCheckedAt": "2027-01-02T06:40+08:00",
+  "playlistCheckedAt": "2027-01-02T08:01+08:00",
   "categoriesHealth": {
-    "checkedAt": "2027-01-02T06:40+08:00",
+    "checkedAt": "2027-01-02T08:01+08:00",
     "status": "partial",
     "sources": [
       {
         "kind": "陸劇",
-        "status": "success",
-        "count": 5
+        "status": "error",
+        "count": 5,
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "kind": "台劇",
@@ -4550,9 +4551,8 @@
       },
       {
         "kind": "韓劇",
-        "status": "error",
-        "count": 5,
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "success",
+        "count": 5
       },
       {
         "kind": "綜藝",
