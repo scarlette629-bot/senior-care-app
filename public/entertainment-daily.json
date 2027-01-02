@@ -4312,15 +4312,15 @@
   "weeklyHot": {
     "weekStart": "2026-12-28",
     "weekEnd": "2027-01-03",
-    "checkedAt": "2027-01-02T06:40:56+08:00",
-    "updatedAt": "2027-01-02T06:40:56+08:00",
-    "lastSuccessfulAt": "2027-01-02T06:40:56+08:00",
+    "checkedAt": "2027-01-02T14:03:29+08:00",
+    "updatedAt": "2027-01-02T14:03:29+08:00",
+    "lastSuccessfulAt": "2027-01-02T14:03:29+08:00",
     "status": "success",
     "sources": [
       {
         "type": "陸劇",
         "status": "success",
-        "checkedAt": "2027-01-02T06:40:56+08:00",
+        "checkedAt": "2027-01-02T14:03:29+08:00",
         "itemCount": 0,
         "provider": "Google News",
         "attempts": [
@@ -4334,7 +4334,7 @@
       {
         "type": "台劇",
         "status": "success",
-        "checkedAt": "2027-01-02T06:40:56+08:00",
+        "checkedAt": "2027-01-02T14:03:29+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -4348,7 +4348,7 @@
       {
         "type": "綜藝",
         "status": "success",
-        "checkedAt": "2027-01-02T06:40:56+08:00",
+        "checkedAt": "2027-01-02T14:03:29+08:00",
         "itemCount": 8,
         "provider": "Google News",
         "attempts": [
@@ -4363,6 +4363,28 @@
     "market": "台灣及華語市場",
     "method": "本週發布的娛樂報導；微博相關報導優先，不宣稱官方熱搜或播放排名",
     "items": [
+      {
+        "id": "weekly-ae2200ee86935b98",
+        "title": "胡瓜《綜藝大集合》虎尾錄影遇甘蔗大考驗！媽媽們展現驚人牙口 連主持人也甘拜下風 - LIFE 生活網",
+        "type": "綜藝",
+        "source": "LIFE 生活網",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPaFY2V3pSTG4xN0VXcUhlUTJvYWhuSTBiUmZhT2VvekNiUGhJeGl4b3ZBY0ZTVU9adjVuNjI3TGdETVQyamZXOE1BZVlGWUFIdE5rbWJiMmNVa256djJrYmljRWVHeXpkQjFXbEtseU1PTkhPVFdlRDRVMlZYQWNXVi1IYnMzX3FRQUlLLVlSVmNMM3A5cjVwNEswU09UcE5mWm5RX3IwVW5QVVFfS2FmYlRONlE2YV9tenloTkNSVUpyakRYR0kycHo5bm1remppd0t6OTZCWUNBVEVreFpJaFRkcm45cXNoVWtEUjR6RFU0djZ3Z2RubzRYVXU2emZPREhwOEtOZkd0dm1qckdudnp0MWI0WDZEZ1Y1WXA2WWRkN0IyalpfWFBMM1Q2a3BqQWZxMUFsWWFNMHNrNVhpdjdFOGZERUdvYnVQaGN5ZGs4eGhUX0JWMzdicWFtTmlTbGo0SUVxRkYtbUFCQTZkdmZLbGtpS2FQclhmODh6ZTJkeFU?oc=5",
+        "observedAt": "2027-01-02T12:53:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
+      {
+        "id": "weekly-bd1235b1ebcb527c",
+        "title": "宅家追台劇 大咖陪過連假 - 中時新聞網",
+        "type": "台劇",
+        "source": "中時新聞網",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzQ2hGV202R2p3S29ieWpZN3FkaTZMMkNIRlVrWXBhVk5UQXVGQVdtSVJGdTVndWpaOFVhMGtHWEJ6b1JMM2t0cnJicFNmV21VaHRrMEVjOXViSXNielg3QURVQ3BiWlBQWEhR?oc=5",
+        "observedAt": "2027-01-02T04:10:00+08:00",
+        "isWeiboMention": false,
+        "verified": false,
+        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
+      },
       {
         "id": "weekly-004facc352e16570",
         "title": "《Wassup Man》停播4年回歸！製作人拚打造長壽網路綜藝！ - JUKSY 街星",
@@ -4474,17 +4496,6 @@
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
       },
       {
-        "id": "weekly-5dfedd7ef9dd8a5e",
-        "title": "RESCENE《2026 MBC演藝大賞》奪2獎女子新人獎肯定綜藝表現| STARNEWS - 스타뉴스",
-        "type": "綜藝",
-        "source": "스타뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mMEZDOHkxNE5CTFo3dW1CMnloakcyMTZ5QUpjN25RUFZWZjJTUmo2Xy1uLUV4ZUpkQnlYdnc4U1FUelVIMEhZeUZXcUhobHEyRlA4OWFFdkoxNDBWc1hrN2N0UTNZdk5qUV82YnU5VEVaZnlwTk9LeWhoVnppdw?oc=5",
-        "observedAt": "2026-12-30T06:58:44+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
         "id": "weekly-9c9fb83c792ead3c",
         "title": "Netflix台劇《重生密碼》評價+劇情5討論+結局(全15集)：你確定我是沈素英嗎？ - NETFLIX追劇筆記本",
         "type": "台劇",
@@ -4524,17 +4535,6 @@
         "source": "NOWnews今日新聞",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92ZDNhYS1Gclgtdzl0V0VQWmZlM3pzOWVQVG1zX0JOLWMwQXA1UmFsaGFTSW9KOUlyX1ZkRkpvSHVmTXQ1N3Z4N3E1TVo?oc=5",
         "observedAt": "2026-12-28T20:00:51+08:00",
-        "isWeiboMention": false,
-        "verified": false,
-        "evidenceType": "本週娛樂報導（非官方熱搜排行）"
-      },
-      {
-        "id": "weekly-3aacf75beb09a983",
-        "title": "年度壓軸！盤點冬季熱播4大台劇，周渝民《我們的藍調時光》笑淚交織、李國毅《微醺大飯店1980s》華麗復古！ - udn 女子漾",
-        "type": "台劇",
-        "source": "udn 女子漾",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFWXkzakM0UTREZDY5VEoyOFc1YlVWbldPTXJVS2tiZ19fRHFnNzFuQ2NSYVlKTUJobEdPaFpWeXhGNUFqaWlaOXoyRUNHVFZCYnhONlAzQXozRzVS0gFiQVVfeXFMTVh2ZTBHTC0tTlhtV0FMLWowVWhmQVR0aTNWRTFrU21CYWRwcm0ySGx1X2pTVWw1M1E5dGZPczNKUk5JREp3U05lemt3Ri1tT3Zjb2RyaGVzYXVPMHIzR0NnaUE?oc=5",
-        "observedAt": "2026-12-28T11:02:38+08:00",
         "isWeiboMention": false,
         "verified": false,
         "evidenceType": "本週娛樂報導（非官方熱搜排行）"
