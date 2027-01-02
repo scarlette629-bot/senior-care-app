@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.04",
-  "updatedAt": "2027-01-02T10:50:35+08:00",
+  "updatedAt": "2027-01-02T14:59:03+08:00",
   "categories": {
     "陸劇": [
       {
@@ -138,16 +138,16 @@
         "source": "La Vie | 設計美學"
       },
       {
-        "title": "從《池袋西口公園》到Netflix新劇《有人剛好提起我嗎？》：宮藤官九郎如何成為日本最有趣的鬼才編劇？ - VERSE雜誌",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KTmhtdzVXLXBQejJQN09zTTE0cEJLMW1yTGwtekdhWE53enVmWTh2N1VmX2N2bnZtQ2pKWm5ILU44aU00Y0xjcTVqQmNMWGp1a3dqRWhpVEczOGhQS1dUR0tnZElndw?oc=5",
-        "published": "Sun, 25 Oct 2026 07:00:00 GMT",
-        "source": "VERSE雜誌"
-      },
-      {
         "title": "Netflix日劇《LOST 10》6大看點！橫濱流星、小栗旬主演，北海道山難72小時生死救援藏驚人真相 - ELLE",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeW1tYXc5X19FbnVrbm1sRVB1bjlmSy1Hd3B2eXlDX01qVnh2SnhnbTJCLVhyaFJqN21sNVVvcmJrSzNfV2txMlA1SHpsRHFMLTkzdWVmd1ZkX2tDNWRqTU5HT3NkMEpZS09iVkc4ay1aSVc4THRvMEt2YmFMcEltVVdTMDg2LWhCZlBwalpqekw?oc=5",
         "published": "Thu, 22 Oct 2026 07:00:00 GMT",
         "source": "ELLE"
+      },
+      {
+        "title": "從《池袋西口公園》到Netflix新劇《有人剛好提起我嗎？》：宮藤官九郎如何成為日本最有趣的鬼才編劇？ - VERSE雜誌",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KTmhtdzVXLXBQejJQN09zTTE0cEJLMW1yTGwtekdhWE53enVmWTh2N1VmX2N2bnZtQ2pKWm5ILU44aU00Y0xjcTVqQmNMWGp1a3dqRWhpVEczOGhQS1dUR0tnZElndw?oc=5",
+        "published": "Sun, 25 Oct 2026 07:00:00 GMT",
+        "source": "VERSE雜誌"
       },
       {
         "title": "Netflix 7月追劇片單！5部必看韓劇、日劇：科幻《氣體人第一號》、南柱赫《鬼謎東宮》豪華卡司接力開播 - Marie Claire 美麗佳人",
@@ -1751,7 +1751,7 @@
   "cpblDataMode": "official",
   "cpblValidUntil": "2027-01-02T12:55:16+08:00",
   "chinaDramaNewTitles": {
-    "checkedAt": "2027-01-02T08:01+08:00",
+    "checkedAt": "2027-01-02T14:59+08:00",
     "items": [
       {
         "title": "功夫",
@@ -1842,8 +1842,8 @@
         "headline": "陸劇《家在澳門》12 月 15 日愛奇藝開播｜吳宣儀、趙志偉主演，老街「四小福」在大灣區各自追夢的 28 集青春故事 - Cyber Revue"
       }
     ],
-    "lastSuccessfulAt": "2027-01-02T02:27+08:00",
-    "status": "partial",
+    "lastSuccessfulAt": "2027-01-02T14:59+08:00",
+    "status": "success",
     "sources": [
       {
         "query": "愛奇藝 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
@@ -1871,8 +1871,7 @@
       },
       {
         "query": "HBO Max 陸劇 (新劇 OR 開播 OR 定檔) when:14d",
-        "status": "error",
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "success"
       },
       {
         "query": "陸劇 2027 一月 (新劇 OR 開播 OR 定檔) when:14d",
@@ -4544,7 +4543,7 @@
   "weeklyStreaming": {
     "weekStart": "2026-12-28",
     "weekEnd": "2027-01-03",
-    "updatedAt": "2027-01-02T08:01+08:00",
+    "updatedAt": "2027-01-02T14:59+08:00",
     "market": "台灣關注的三大串流平台",
     "method": "官方新公告或本週新上架優先；其餘為當週相關消息，不宣稱平台排行",
     "items": [
@@ -4593,16 +4592,15 @@
     ]
   },
   "date": "2027-01-02",
-  "playlistCheckedAt": "2027-01-02T08:01+08:00",
+  "playlistCheckedAt": "2027-01-02T14:59+08:00",
   "categoriesHealth": {
-    "checkedAt": "2027-01-02T08:01+08:00",
-    "status": "partial",
+    "checkedAt": "2027-01-02T14:59+08:00",
+    "status": "success",
     "sources": [
       {
         "kind": "陸劇",
-        "status": "error",
-        "count": 5,
-        "error": "HTTP Error 429: Too Many Requests"
+        "status": "success",
+        "count": 5
       },
       {
         "kind": "台劇",
